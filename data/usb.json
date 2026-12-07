@@ -1,0 +1,6612 @@
+{
+ "entries": [
+  {
+   "bDeviceClass": 9,
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProduct": "*",
+   "idVendor": 1507,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "GenesysUSB30Hubs",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bDeviceClass": 9,
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProduct": 1554,
+   "idVendor": 1507,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "GenesysUSB30Hub-GL3520",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bDeviceClass": 9,
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProductArray": [
+    528,
+    8720
+   ],
+   "idVendor": 8457,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "ViaVL210Hubs",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bInterfaceClass": 255,
+   "bInterfaceProtocol": 0,
+   "bInterfaceSubClass": 16,
+   "bcdDevice": 1,
+   "bundle": "com.apple.driver.AppleRemoteIOP",
+   "idProduct": 61464,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleRemoteUSBIOP",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "AppleRemoteUSBIOP",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bInterfaceClass": 255,
+   "bInterfaceProtocol": 1,
+   "bInterfaceSubClass": 253,
+   "bundle": "com.apple.macos.driver.AppleUSBEthernetHost",
+   "idProduct": 4752,
+   "idProductMask": 65520,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBEthernetHostAQM",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBEthernetHost",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bInterfaceClass": 255,
+   "bInterfaceProtocol": 1,
+   "bInterfaceSubClass": 253,
+   "bundle": "com.apple.macos.driver.AppleUSBEthernetHost",
+   "idProduct": 4768,
+   "idProductMask": 65520,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBEthernetHostAQM",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBEthernetHost2",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bInterfaceClass": 3,
+   "bundle": "com.apple.driver.AppleIRController",
+   "idProduct": 33344,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleIRController",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIRController",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bInterfaceClass": 3,
+   "bundle": "com.apple.driver.AppleIRController",
+   "idProduct": 33345,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleIRController",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIRController3",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bInterfaceClass": 3,
+   "bundle": "com.apple.driver.AppleIRController",
+   "idProduct": 33346,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleIRController",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIRController4",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bInterfaceClass": 3,
+   "bundle": "com.apple.driver.AppleIRController",
+   "idProduct": 33347,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleIRController",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIRController5",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bInterfaceClass": 3,
+   "bundle": "com.apple.driver.AppleIRController",
+   "idProduct": 33348,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleIRController",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIRController6",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bInterfaceClass": 3,
+   "bundle": "com.apple.driver.AppleIRController",
+   "idProduct": 5184,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleIRController",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIRController2",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bInterfaceProtocol": 0,
+   "bInterfaceSubClass": 0,
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idVendor": 1435,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleMicrotechMiiZip100Driver",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bInterfaceProtocol": 80,
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1392,
+   "idVendor": 1435,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIOmega_EGo_USB30",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bInterfaceProtocol": 98,
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 4166,
+   "idVendor": 1439,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageUASDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleLacie_FastKey_USB30",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bInterfaceSubClass": 42,
+   "bundle": "com.apple.driver.usb.AppleUSBHostiOSDevice",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "IOUSBHostInterface-Valeria",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bInterfaceSubClass": 82,
+   "bundle": "com.apple.driver.VTLUSB3Transport",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "USB3HostTransportInterface",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "USB3HostTransport",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bcdDevice": 0,
+   "bundle": "com.apple.driver.usb.cdc.acm",
+   "idProduct": 33431,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple-BLTH",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bcdDevice": 1,
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1600,
+   "idVendor": 1944,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Optelec_Alva_BC640",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bcdDevice": 1,
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProduct": 20,
+   "idVendor": 10351,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Bretford Cart 4-port",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bcdDevice": 1,
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProduct": 37149,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBHub37149v1",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bcdDevice": 1,
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProductArray": [
+    37151,
+    37152
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBHub37151v1",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bcdDevice": 1049,
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProduct": 34055,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "Built-in iSight5-0x419",
+   "provider": "IOUSBDevice"
+  },
+  {
+   "bcdDevice": 1061,
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProduct": 32789,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSB20Hub_32789",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSB20Hub_32789",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bcdDevice": 1061,
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProduct": 32789,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSB20Hub_32789_merge",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bcdDevice": 256,
+   "bundle": "com.apple.driver.AppleUSBTDM",
+   "idProduct": 6144,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBTDM_AR_DenyGen2",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bcdDevice": 256,
+   "bundle": "com.apple.iokit.IOBluetoothFamily",
+   "idProduct": 17664,
+   "idVendor": 2652,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "MacPro6_1 BRCM20702B0 Hub",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bcdDevice": 257,
+   "bundle": "com.apple.driver.AppleUSBTDM",
+   "idProduct": 6144,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBTDM_TR_DenyGen2",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bcdDevice": 257,
+   "bundle": "com.apple.driver.usb.AppleUSBiBridge",
+   "idProduct": 34304,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iBridge1,1 Display IOUSBInterface",
+   "provider": "IOUSBInterface"
+  },
+  {
+   "bcdDevice": 257,
+   "bundle": "com.apple.driver.usb.AppleUSBiBridge",
+   "idProduct": 34304,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iBridge1,1 IOUSBDevice",
+   "provider": "IOUSBDevice"
+  },
+  {
+   "bcdDevice": 257,
+   "bundle": "com.apple.driver.usb.AppleUSBiBridge",
+   "idProduct": 34304,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBiBridge",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iBridge1,1 Driver",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bcdDevice": 290,
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 566,
+   "idVendor": 1041,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Buffalo_1041_566",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bcdDevice": 307,
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProduct": 37152,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBHub37152v307",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bcdDevice": 32805,
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProduct": 34064,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "FaceTime HD Camera-0x8510",
+   "provider": "IOUSBDevice"
+  },
+  {
+   "bcdDevice": 513,
+   "bundle": "com.apple.driver.usb.AppleUSBiBridge",
+   "idProduct": 33538,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iBridge2,1 Display IOUSBHostDevice",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bcdDevice": 513,
+   "bundle": "com.apple.driver.usb.AppleUSBiBridge",
+   "idProduct": 33538,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iBridge2,1 Display IOUSBInterface",
+   "provider": "IOUSBInterface"
+  },
+  {
+   "bcdDevice": 537,
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProduct": 34050,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "Built-in iSight2 - 0x219",
+   "provider": "IOUSBDevice"
+  },
+  {
+   "bcdDevice": 537,
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProduct": 34056,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "DisplayiSight - 0x219",
+   "provider": "IOUSBDevice"
+  },
+  {
+   "bcdDevice": 793,
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProduct": 34053,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "Built-in iSight3 - 0x319",
+   "provider": "IOUSBDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProduct": "*",
+   "idVendor": "*",
+   "in_kc": "no",
+   "ioclass": "AppleEmbeddedUSBDeviceSupport",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleEmbeddedUSBDeviceSupport",
+   "provider": "AppleEmbeddedUSBDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProduct": 1826,
+   "idVendor": 1507,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleEmbeddedUSBCardReader",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProduct": 33795,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleEmbeddedUSBCardReaderPrototype",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProduct": 4646,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iOSDFU0-Merge",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProduct": 4646,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "IOService",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iOSDFU0-AppleEmbeddedUSBDevice",
+   "provider": "AppleEmbeddedUSBDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProduct": 4646,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "IOService",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iOSDFU0-IOUSBHostDevice",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProduct": 4647,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iOSDFU1-Merge",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProduct": 4647,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "IOService",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iOSDFU1-AppleEmbeddedUSBDevice",
+   "provider": "AppleEmbeddedUSBDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProduct": 4647,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "IOService",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iOSDFU1-IOUSBHostDevice",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProduct": 4648,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iOSDFU2-Merge",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProduct": 4648,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "IOService",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iOSDFU2-AppleEmbeddedUSBDevice",
+   "provider": "AppleEmbeddedUSBDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProduct": 4648,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "IOService",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iOSDFU2-IOUSBHostDevice",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProduct": 4649,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iOSDFU3-Merge",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProduct": 4649,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "IOService",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iOSDFU3-AppleEmbeddedUSBDevice",
+   "provider": "AppleEmbeddedUSBDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProduct": 4649,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "IOService",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iOSDFU3-IOUSBHostDevice",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProduct": 4737,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iOSRecovery-Merge",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProduct": 4737,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "iOSRecovery-Merge",
+   "provider": "AppleEmbeddedUSBDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
+   "idProductArray": [
+    4646,
+    4647,
+    4648,
+    4649
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "iOSDFU-Merge",
+   "provider": "AppleEmbeddedUSBDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleIRController",
+   "idProduct": 33344,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleIRController",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIRController-composite",
+   "provider": "AppleUSBHostCompositeDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleIRController",
+   "idProduct": 33346,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleIRController",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIRController4-composite",
+   "provider": "AppleUSBHostCompositeDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleIRController",
+   "idProduct": 5184,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleIRController",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIRController2-composite",
+   "provider": "AppleUSBHostCompositeDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idProductArray": [
+    613
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBTopCaseHIDDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBTopCaseHIDDriver Trackpad - DM - TopCase - 613",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idProductArray": [
+    613
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBTopCaseHIDDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBTopCaseHIDDriver Trackpad - MT - TopCase - 613",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idProductArray": [
+    613
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBTopCaseHIDDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBTopCaseHIDDriver Trackpad - TopCase - 613",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idProductArray": [
+    617
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBTopCaseHIDDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBTopCaseHIDDriver Mouse - DM - TopCase - 617",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idProductArray": [
+    617
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBTopCaseHIDDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBTopCaseHIDDriver Mouse - TopCase - 617",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idProductArray": [
+    803
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBTopCaseHIDDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBTopCaseHIDDriver Mouse - DM - TopCase - 803",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idProductArray": [
+    803
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBTopCaseHIDDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBTopCaseHIDDriver Mouse - TopCase - 803",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idProductArray": [
+    804
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBTopCaseHIDDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBTopCaseHIDDriver Trackpad - DM - TopCase - 804",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idProductArray": [
+    804
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBTopCaseHIDDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBTopCaseHIDDriver Trackpad - MT - TopCase - 804",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idProductArray": [
+    804
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBTopCaseHIDDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBTopCaseHIDDriver Trackpad - TopCase - 804",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice - USB Bulk - TopCase - 666",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice - USB Bulk - TopCase - 671",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice - USB Bulk - TopCase - 801",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice - USB Bulk - TopCase - 802",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice Keyboard - DM - TopCase - 666",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice Keyboard - DM - TopCase - 668",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice Keyboard - DM - TopCase - 671",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice Keyboard - DM - TopCase - 800",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice Keyboard - DM - TopCase - 801",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice Keyboard - DM - TopCase - 802",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "AppleUserHIDDevice - DM - MacBookAir8,1",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "AppleUserHIDDevice - DM - MacBookPro15,1",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "AppleUserHIDDevice - DM - MacBookPro15,2",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "AppleUserHIDDevice - DM - MacBookPro15,4",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "AppleUserHIDDevice - DM - TopCase - 638",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "AppleUserHIDDevice - DM - TopCase - 639",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "AppleUserHIDDevice - DM - TopCase - 640",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "AppleUserHIDDevice - DM - TopCase - 832",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "IOUSBHostHIDDevice - DM - MacBookAir8,1",
+   "provider": "IOUSBHostHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "IOUSBHostHIDDevice - DM - MacBookPro15,1",
+   "provider": "IOUSBHostHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "IOUSBHostHIDDevice - DM - MacBookPro15,2",
+   "provider": "IOUSBHostHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "IOUSBHostHIDDevice - DM - MacBookPro15,4",
+   "provider": "IOUSBHostHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "IOUSBHostHIDDevice - DM - TopCase - 638",
+   "provider": "IOUSBHostHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "IOUSBHostHIDDevice - DM - TopCase - 639",
+   "provider": "IOUSBHostHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "IOUSBHostHIDDevice - DM - TopCase - 640",
+   "provider": "IOUSBHostHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "IOUSBHostHIDDevice - DM - TopCase - 832",
+   "provider": "IOUSBHostHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice - DM - TopCase - 835_634",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice - DM - TopCase - 835_640",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice - DM - TopCase - 835_832",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "IOUSBHostHIDDevice - DM - TopCase - 835_634",
+   "provider": "IOUSBHostHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "IOUSBHostHIDDevice - DM - TopCase - 835_640",
+   "provider": "IOUSBHostHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "IOUSBHostHIDDevice - DM - TopCase - 835_832",
+   "provider": "IOUSBHostHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBAudio",
+   "idProduct": 10514,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple LED Display Audio",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBAudio",
+   "idProduct": 4353,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBTrinityAudioDevice",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBTrinityAudioControl",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBAudio",
+   "idProduct": 4359,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "IOService",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "InterfaceDriver",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBAudio",
+   "idProduct": 4363,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "USB-C Earpods",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBAudio",
+   "idProduct": 4372,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple Studio Display",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBAudio",
+   "idProductArray": [
+    39490,
+    39499,
+    39524,
+    39526
+   ],
+   "idVendor": 1086,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "LG LED Display Audio",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBAudio",
+   "idProductArray": [
+    4357,
+    4359
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple LED Display Audio #2",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBCardReader",
+   "idProduct": 33795,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "com_apple_driver_AppleUSBCardReaderDriverNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple_Internal_SD_Card_Reader_1_00_Driver_Nub",
+   "provider": "com_apple_driver_AppleUSBCardReaderInterfaceNub"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBCardReader",
+   "idProduct": 33795,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "com_apple_driver_AppleUSBCardReaderInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple_Internal_SD_Card_Reader_1_00_Interface_Nub",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBCardReader",
+   "idProduct": 33795,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "com_apple_driver_AppleUSBCardReaderUMC",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple_Internal_SD_Card_Reader_1_00",
+   "provider": "com_apple_driver_AppleUSBCardReaderDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBCardReader",
+   "idProduct": 33796,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "com_apple_driver_AppleUSBCardReaderDriverNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple_Internal_SD_Card_Reader_2_00_Driver_Nub",
+   "provider": "com_apple_driver_AppleUSBCardReaderInterfaceNub"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBCardReader",
+   "idProduct": 33796,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "com_apple_driver_AppleUSBCardReaderInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple_Internal_SD_Card_Reader_2_00_Interface_Nub",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBCardReader",
+   "idProduct": 33796,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "com_apple_driver_AppleUSBCardReaderUMC",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple_Internal_SD_Card_Reader_2_00",
+   "provider": "com_apple_driver_AppleUSBCardReaderDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBCardReader",
+   "idProduct": 33798,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "com_apple_driver_AppleUSBCardReaderDriverNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple_Internal_SD_Card_Reader_3_00_Driver_Nub",
+   "provider": "com_apple_driver_AppleUSBCardReaderInterfaceNub"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBCardReader",
+   "idProduct": 33798,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "com_apple_driver_AppleUSBCardReaderInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple_Internal_SD_Card_Reader_3_00_Interface_Nub ",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBCardReader",
+   "idProduct": 33798,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "com_apple_driver_AppleUSBCardReaderUMC",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple_Internal_SD_Card_Reader_3_00",
+   "provider": "com_apple_driver_AppleUSBCardReaderDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBCardReader",
+   "idProduct": 33800,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "com_apple_driver_AppleUSBCardReaderDriverNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple_Internal_SD_Card_Reader_4_00_Driver_Nub",
+   "provider": "com_apple_driver_AppleUSBCardReaderInterfaceNub"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBCardReader",
+   "idProduct": 33800,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "com_apple_driver_AppleUSBCardReaderInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple_Internal_SD_Card_Reader_4_00_Interface_Nub",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBCardReader",
+   "idProduct": 33800,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "com_apple_driver_AppleUSBCardReaderUMC",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple_Internal_SD_Card_Reader_4_00",
+   "provider": "com_apple_driver_AppleUSBCardReaderDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBCardReader",
+   "idProduct": 33801,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "com_apple_driver_AppleUSBCardReaderDriverNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple_Internal_SD_Card_Reader_5_00_Driver_Nub",
+   "provider": "com_apple_driver_AppleUSBCardReaderInterfaceNub"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBCardReader",
+   "idProduct": 33801,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "com_apple_driver_AppleUSBCardReaderInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple_Internal_SD_Card_Reader_5_00_Interface_Nub",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBCardReader",
+   "idProduct": 33801,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "com_apple_driver_AppleUSBCardReaderUMC",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple_Internal_SD_Card_Reader_5_00",
+   "provider": "com_apple_driver_AppleUSBCardReaderDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37376,
+   "idProductMask": 65280,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBDisplays",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-92xx",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37403,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBDisplays",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-921B-0001",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37404,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBDisplays",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-921C-0001",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37405,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBDisplays",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-921D-0001",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37406,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBDisplays",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-921E-0001",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37407,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBDisplays",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-921F-0001",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37408,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBDisplays",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-9220-0001",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37409,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBDisplays",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-9221-0001",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37410,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBDisplays",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-9222-0001",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37411,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBDisplays",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-9223-0001",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37415,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBDisplays",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-9227-0002",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37415,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostCompositeDevice",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-9227-composite",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37424,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBDisplays",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-9230-0001",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37425,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBDisplays",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-9231-0001",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37426,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBDisplays",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-9232-0001",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37427,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBDisplays",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-9233-0001",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37428,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBDisplays",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-9234-0001",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37429,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBDisplays",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-9235-0001",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37430,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBDisplays",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-9236-0002",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBDisplays",
+   "idProduct": 37431,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBDisplays",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "05AC-9237-0001",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHIDMouse",
+   "idProduct": 772,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleHIDMouse",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "WiredMouse-1",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProduct": 257,
+   "idVendor": 2073,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "eLicenser Enable Data Toggle Reset",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProduct": 34058,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "FaceTime Camera (Built-in) 34058",
+   "provider": "IOUSBDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProduct": 4776,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "iPhoneUsbPowerSinkCapability-1000",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProduct": 4776,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "iPhoneUsbPowerSinkCapability-2400",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProduct": 4781,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Lightning Digital AV Adapter",
+   "provider": "IOUSBDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProduct": 4782,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Lightning VGA Adapter",
+   "provider": "IOUSBDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProduct": 616,
+   "idVendor": 1356,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "SIXAXIS controller",
+   "provider": "IOUSBInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    33107
+   ],
+   "idVendor": 3034,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Moshi USB 10/100/1000 LAN",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    33795,
+    33796,
+    33798
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "MacBookPro11,1 Card Reader",
+   "provider": "IOUSBDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    34050,
+    34056,
+    34064
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "Wave Camera Enable Reset",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    37414,
+    37415,
+    37430
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple 0x9226-7 Device",
+   "provider": "IOUSBDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    37414,
+    37415,
+    37430
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple 0x9226-7 Interface",
+   "provider": "IOUSBInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    405
+   ],
+   "idVendor": 10522,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AnkerUsbPowerSinkCapability-3000",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    408
+   ],
+   "idVendor": 1293,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "BelkinUsbPowerSinkCapability-1500",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    4357,
+    4359,
+    10514
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple LED Display Audio Device",
+   "provider": "IOUSBDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    4361
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUsbPowerSinkCapability-2100",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    4364,
+    4375
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUsbPowerSinkCapability-800",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    4372,
+    4374,
+    4376
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple Studio Display",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    4608,
+    4864
+   ],
+   "idProductMask": 65408,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "iPod",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    4615,
+    4616,
+    4617,
+    4705,
+    4752,
+    4753,
+    4754,
+    4755,
+    4756,
+    4759,
+    4761,
+    4764,
+    4766,
+    4768,
+    4778,
+    5010,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUsbPowerSinkCapability-1000",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    4751,
+    4781,
+    4782
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUsbPowerSinkCapability-1500",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    5025,
+    5027,
+    5031
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "AppleUsbPowerSinkCapability-700",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    5025,
+    5027
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "AppleUsbPowerSinkCapability-700",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    523,
+    524,
+    525
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple Acrylic Keyboard",
+   "provider": "IOUSBInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    53505
+   ],
+   "idVendor": 1133,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "LogitechUsbPowerSinkCapability-2400",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    547,
+    548,
+    549,
+    560,
+    561,
+    562,
+    566,
+    567,
+    568,
+    575,
+    576,
+    577,
+    578,
+    579,
+    580,
+    581,
+    582,
+    583,
+    585,
+    586,
+    587,
+    588,
+    589,
+    590,
+    594,
+    595,
+    596,
+    601,
+    602,
+    603,
+    610,
+    611,
+    612
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple WS Device",
+   "provider": "IOUSBDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    547,
+    548,
+    549,
+    560,
+    561,
+    562,
+    566,
+    567,
+    568,
+    575,
+    576,
+    577,
+    578,
+    579,
+    580,
+    581,
+    582,
+    583,
+    585,
+    586,
+    587,
+    588,
+    589,
+    590,
+    594,
+    595,
+    596,
+    601,
+    602,
+    603,
+    610,
+    611,
+    612
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple WS Interface",
+   "provider": "IOUSBInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    613,
+    615,
+    617,
+    620,
+    803,
+    804
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "AppleUsbPowerSinkCapability-1300",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    613,
+    617,
+    803,
+    804
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "AppleUsbPowerSinkCapability-1300",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    615,
+    4610,
+    4613,
+    4618,
+    4704,
+    4706,
+    4707,
+    4709,
+    4710,
+    4711,
+    4866,
+    4867,
+    5011,
+    5028,
+    5029
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "AppleUsbPowerSinkCapability-500",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    615,
+    620,
+    800,
+    801,
+    802,
+    4377,
+    4610,
+    4613,
+    4618,
+    4704,
+    4706,
+    4707,
+    4709,
+    4710,
+    4711,
+    4866,
+    4867,
+    5011,
+    5028,
+    5029
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "AppleUsbPowerSinkCapability-500",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    622,
+    623,
+    1105,
+    1108,
+    1109,
+    1280,
+    1281,
+    1282,
+    5015
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUsbPowerSinkCapability-3000",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    65
+   ],
+   "idVendor": 5041,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Linksys USB3GIGV1",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    666,
+    667,
+    668,
+    671,
+    4116,
+    4117,
+    4762,
+    4767,
+    4770,
+    4771,
+    4772,
+    4773,
+    4774,
+    4777,
+    4779,
+    5008,
+    5013,
+    5014,
+    5016,
+    5017,
+    5124
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "AppleUsbPowerSinkCapability-2400",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
+   "idProductArray": [
+    666,
+    667,
+    668,
+    671,
+    800,
+    801,
+    802,
+    4116,
+    4117,
+    4762,
+    4767,
+    4770,
+    4771,
+    4772,
+    4773,
+    4774,
+    4777,
+    4779,
+    5008,
+    5013,
+    5014,
+    5016,
+    5017,
+    5124
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "AppleUsbPowerSinkCapability-2400",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBLightningAdapter",
+   "idProduct": 5904,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBLightningAdapterBOS",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "A2868-EmbeddedUSB",
+   "provider": "AppleEmbeddedUSBDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBLightningAdapter",
+   "idProduct": 5904,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBLightningAdapterBOS",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "A2868-USB",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBLightningAdapter",
+   "idProduct": 5905,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBLightningAdapterBOS",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "A2869-USB",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 1378,
+   "idVendor": 5421,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_5421_1378",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 1400,
+   "idVendor": 5421,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_5421_1400",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 1408,
+   "idVendor": 5421,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_5421_1408",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 1411,
+   "idVendor": 5421,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_5421_1411",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 1412,
+   "idVendor": 5421,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_5421_1412",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 1743,
+   "idVendor": 8644,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_8644_1743",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 18,
+   "idVendor": 7172,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_7172_18",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 3313,
+   "idVendor": 1356,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_1356_3313",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 3461,
+   "idVendor": 1356,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_1356_3461",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 381,
+   "idVendor": 1211,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_1211_381",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 4096,
+   "idVendor": 12510,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_12510_4096",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 4301,
+   "idVendor": 1439,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_1439_4301",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 4320,
+   "idVendor": 1439,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_1439_4320",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 4326,
+   "idVendor": 1439,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_1439_4326",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 43338,
+   "idVendor": 4703,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_4703_43338",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 43370,
+   "idVendor": 4703,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_4703_43370",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 43386,
+   "idVendor": 5421,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_5421_43386",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 4347,
+   "idVendor": 1439,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_1439_4347",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 4366,
+   "idVendor": 1439,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_1439_4366",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 45376,
+   "idVendor": 1008,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_1008_45376",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 53198,
+   "idVendor": 1921,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_1921_53198",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 6,
+   "idVendor": 10264,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_10264_6",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 727,
+   "idVendor": 1041,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_1041_727",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 742,
+   "idVendor": 1041,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_1041_742",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 745,
+   "idVendor": 1041,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_1041_745",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 798,
+   "idVendor": 1041,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_1041_798",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "idProduct": 9584,
+   "idVendor": 5118,
+   "in_kc": "default",
+   "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "JMicron_5118_9584",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBODD",
+   "idProduct": 5376,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "com_apple_driver_AppleUSBODD",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBODD",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBTDM",
+   "idProduct": 34304,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBTDMMassStorageClass",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBTDMMassStorage_Lifeboat",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBTDM",
+   "idProduct": 6144,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBTDMMassStorageClass",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBTDMMassStorage_Mk1",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBTDM",
+   "idProduct": 6144,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriverNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "IOUSBMassStorageDriverNub_TDM_Personality",
+   "provider": "IOUSBMassStorageInterfaceNub"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBTDM",
+   "idProduct": 6144,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "IOUSBMassStorageInterfaceNub_TDM_Personality",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBTopCaseDriver",
+   "idProductArray": [
+    615,
+    620,
+    626,
+    627,
+    628,
+    656,
+    657
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBTopCaseHIDDriver",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "USBHIDDriver",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBTopCaseDriver",
+   "idProductArray": [
+    615,
+    620
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBTopCaseHIDDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "USBHIDDriver Magic Keyboard - DM",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBTopCaseDriver",
+   "idProductArray": [
+    615,
+    620
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBTopCaseHIDDriver",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "USBHIDDriver",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.AppleUSBTopCaseDriver",
+   "idProductArray": [
+    626,
+    627,
+    628,
+    656,
+    657
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBTopCaseHIDDriver",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "USBHIDDriver - DM",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.DeviceInterface-IOUSBHostFamily",
+   "idProductArray": [
+    6273
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "Debug USB Device Properties",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.DeviceInterface-IOUSBHostFamily",
+   "idProductArray": [
+    6273
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "Debug USB Interface Properties",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": "*",
+   "idVendor": 1435,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIOMega_1435_Multiple",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": "*",
+   "idVendor": 2436,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleApricornUSBProducts",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": "*",
+   "idVendor": 7329,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSymwave_7329_Multiple",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 0,
+   "idVendor": 1604,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageCBIDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleVSTFloppyDrive",
+   "provider": "IOUSBMassStorageCBIDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 0,
+   "idVendor": 6585,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleDrobo",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1,
+   "idVendor": 1254,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleImationUSBSuperDiskDriver",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1,
+   "idVendor": 1435,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIomegaZip100",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1,
+   "idVendor": 3546,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleDazzleUSB20MediaReader2",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1,
+   "idVendor": 3931,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleExcelBioFlash",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1,
+   "idVendor": 5008,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleTomTomGo910_1",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 10241,
+   "idVendor": 1242,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "ApplePanasonicP2CardReader_1242_10241",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1057,
+   "idVendor": 1439,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleLacieBigDisk",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 122,
+   "idVendor": 1435,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIomegaMiniHD",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 12743,
+   "idVendor": 1193,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleCanon_VIXIA_HG20_1193_12743",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 12749,
+   "idVendor": 1193,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleCanon_IVIS_HF11_1193_12749",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1282,
+   "idVendor": 3010,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSeagate_98D868_560",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 12896,
+   "idVendor": 2796,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleLacie8In1MediaReader",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1317,
+   "idVendor": 1439,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleLacieBigDisk_1317",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1337,
+   "idVendor": 5421,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUnitcom_5421_1337",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1344,
+   "idVendor": 5117,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleGenericInitioIHDD_5117_1344",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 149,
+   "idVendor": 1041,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleBuffalo_USB_HS_1041_149",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1539,
+   "idVendor": 2855,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleRiData_1539",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1569,
+   "idVendor": 1921,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSanDiskImageMate_6_in_1_Reader_1569",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 16,
+   "idVendor": 1356,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageCBIDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSonyDSCDriver-Driver",
+   "provider": "IOUSBMassStorageCBIDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 16,
+   "idVendor": 1356,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSonyDSCDriver",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 16,
+   "idVendor": 2284,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleMSystemDiskOnKey",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 17664,
+   "idVendor": 60678,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleChieftec_USB4500_17664",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1794,
+   "idVendor": 1507,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleMelcoDUB-P20G",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1794,
+   "idVendor": 1507,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSmartDriveHD3_U2",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1813,
+   "idVendor": 8457,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "VIA_8457_1813",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1814,
+   "idVendor": 8457,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "VIA_8457_1814",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1912,
+   "idVendor": 4184,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriverNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleWesternDigital_MyPassport_4184_1912",
+   "provider": "IOUSBMassStorageInterfaceNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 1914,
+   "idVendor": 4184,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriverNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleWesternDigital_MyPassport_4184_1914 - 2",
+   "provider": "IOUSBMassStorageInterfaceNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 19728,
+   "idVendor": 6585,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleDrobo_6585_19728",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 2,
+   "idVendor": 1921,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSanDiskImageMate",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 2,
+   "idVendor": 6473,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleAmazonKindle_6473_2",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 2,
+   "idVendor": 6675,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "ApplePlasmonUDO2_2",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 20001,
+   "idVendor": 6353,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Google_Nexus_S_6353_20001",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 2054,
+   "idVendor": 6485,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleDataTale_CR-FD21_6485_2054",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 20545,
+   "idVendor": 1256,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSamsungYP_Z5_20545",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 2055,
+   "idVendor": 6485,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleDataTale_CR-FD21_6485_2055",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 2056,
+   "idVendor": 6485,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleDataTale_CR-FD21_6485_2056",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 20816,
+   "idVendor": 1921,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSanDiskCruiser20816",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 20817,
+   "idVendor": 1921,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSanDiskCruiser20817",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 21510,
+   "idVendor": 1921,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSanDiskCruiser21510",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 21512,
+   "idVendor": 1921,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSanDiskCruiser21512",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 21514,
+   "idVendor": 1921,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSanDiskCruiser21514",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 2173,
+   "idVendor": 1356,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSony_1356_2173",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 22055,
+   "idVendor": 1026,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleAliM5637_1026_22055",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 22071,
+   "idVendor": 1026,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleAliM5637_1026_22071",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 221,
+   "idVendor": 2096,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "ApplePalmLifeDrive_221",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 23,
+   "idVendor": 1041,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleMelcoUSB2-SCSI-Bridge",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 2305,
+   "idVendor": 1242,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "ApplePanasonicUSBSDCameraDriver",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 24613,
+   "idVendor": 516,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleCBM_516_24613",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 24614,
+   "idVendor": 516,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleCBM_516_24614",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 25092,
+   "idVendor": 1037,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleAddLogix_25092",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 25224,
+   "idVendor": 18517,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleMemorex52MAX",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 25442,
+   "idVendor": 1423,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleAlcor21In1Reader_1423_25442",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 25442,
+   "idVendor": 1423,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleDigitalConcepts_CR_70R",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 25444,
+   "idVendor": 1423,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSIIG_1423_25444",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 25446,
+   "idVendor": 1423,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleGenericCFCardReader_25446",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 25638,
+   "idVendor": 8888,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleMotorola_Razr2_v8_8888_25638",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 257,
+   "idVendor": 1254,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSonySpressaCRX100EX",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 26672,
+   "idVendor": 1204,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple_Procaster_PVR_6300C",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 26672,
+   "idVendor": 992,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleMacAllyPHR_100AC",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 267,
+   "idVendor": 1140,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSanyoICRecorderS290RM_267",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 28929,
+   "idVendor": 1921,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSanDiskCruiser28929",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 314,
+   "idVendor": 1211,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIODataPortableHDD_1211_314",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 315,
+   "idVendor": 2276,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "ApplePioneer_Inno_GEX_INNO1_315",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 3182,
+   "idVendor": 1356,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "VIA_1356_3182",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 32768,
+   "idVendor": 1647,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "SwiMP3_32768",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 32772,
+   "idVendor": 4042,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleBlackBerry_4042_32772_inf1",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 32772,
+   "idVendor": 4042,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleBlackBerry_4042_32772_inf2",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 32774,
+   "idVendor": 4042,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleBlackBerry_4042_32774_inf0",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 32775,
+   "idVendor": 4042,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleBlackBerry_4042_32775_inf1",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 32775,
+   "idVendor": 4042,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleBlackBerry_4042_32775_inf2",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 32779,
+   "idVendor": 1604,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleTascam2488_1604_32779",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 32780,
+   "idVendor": 1604,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleTascamDV_RA1000_1604_32780",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 32781,
+   "idVendor": 1604,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleTascamDP01_1604_32781",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 32789,
+   "idVendor": 1604,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleTascamDV_RA1000HD_1604_32789",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 32790,
+   "idVendor": 1604,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleTascam2488mkII_1604_32790",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 32791,
+   "idVendor": 18801,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleGTECH_18801_32791",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 32792,
+   "idVendor": 1604,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleTascamDP02_1604_32792",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 32793,
+   "idVendor": 18801,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleGTECH_18801_32793",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 32795,
+   "idVendor": 1604,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleTascam2488NEO_1604_32795",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 32800,
+   "idVendor": 18801,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleGTECH_18801_32800",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 32816,
+   "idVendor": 18801,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleGTECH_18801_32816",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 32820,
+   "idVendor": 18801,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleGTECH_18801_32820",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 33794,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleGenericFlashDrive_1452_33794",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 35136,
+   "idVendor": 1921,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSanDisk_12_In_1_Reader_35136",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 366,
+   "idVendor": 1273,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleBrother_MFC5840CN_1273_366",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 37,
+   "idVendor": 1356,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSonyNetworkWalkmanMS7",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 39200,
+   "idVendor": 1231,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "StarReader_CS8819A2_110",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 4,
+   "idVendor": 4042,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleBlackBerry_4042_4_inf1",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 4,
+   "idVendor": 4042,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleBlackBerry_4042_4_inf2",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 4,
+   "idVendor": 6473,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleAmazonKindle_6473_4",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 4095,
+   "idVendor": 4505,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSierraWireless_4505_4095",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 4097,
+   "idVendor": 2314,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleStorixAxis",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 4099,
+   "idVendor": 1999,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleCasioExlimEx_S500_4099",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 4099,
+   "idVendor": 4089,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleGB_PicoR_4089_4099",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 41129,
+   "idVendor": 7825,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleOWCExpress_7825_41129",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 4114,
+   "idVendor": 18801,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleHitachi_18801_4114",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 4115,
+   "idVendor": 18801,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleHitachiTouroDeskPro_18801_4115",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 4131,
+   "idVendor": 17798,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple_Duka_2",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 41637,
+   "idVendor": 7825,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageUASDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleOWCExpress_7825_41637",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 4171,
+   "idVendor": 1439,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleLaCieRugged_1439_4171",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 4191,
+   "idVendor": 1439,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageUASDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleLacie2Big_4191",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 42,
+   "idVendor": 1041,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleBuffalo_USB_HS_1041_42",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 42149,
+   "idVendor": 1317,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleGP2XCaanoo_1317_42149",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 42343,
+   "idVendor": 4703,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageUASDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Orico_4703_42343",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 42497,
+   "idVendor": 1439,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageCBIDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleLacieCBIHDD",
+   "provider": "IOUSBMassStorageCBIDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 42538,
+   "idVendor": 4703,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "VIA_4703_42538",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 42826,
+   "idVendor": 4703,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "VIA_4703_42826",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 43,
+   "idVendor": 1041,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleMelcoUSB2-IDE-Bridge",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 4355,
+   "idVendor": 4184,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleWesternDigital_MyBook_4184_4355",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 4359,
+   "idVendor": 16642,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIRiverIFP799",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 44,
+   "idVendor": 1033,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleNECClick40",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 44,
+   "idVendor": 1356,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageUFIDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSonyFloppy_MPF82E_ZL_1356_44",
+   "provider": "IOUSBMassStorageCBIDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 45,
+   "idVendor": 1356,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSonyMSACUS1Reader",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 45080,
+   "idVendor": 1500,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleLexarRW018",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 45154,
+   "idVendor": 16700,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "VIA_16700_45154",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 45453,
+   "idVendor": 1500,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleLexarRW018RevD",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 46,
+   "idVendor": 1356,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSonyPC110",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 4610,
+   "idVendor": 2000,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleDazzleUSB20MediaReader",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 4617,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleGeneric_Device_1452_32774",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 475,
+   "idVendor": 1273,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleBrother_MFC480CN_1273_475",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 4865,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIPodShuffle_1452_4865",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 49153,
+   "idVendor": 7281,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleHumanwareVictorReaderStream_7281_49153",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 544,
+   "idVendor": 2060,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleAgateQUSBHardDrive",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 55,
+   "idVendor": 1356,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSonyMSGCUS10Reader",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 55,
+   "idVendor": 1435,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIomegaUSBZip750",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 55349,
+   "idVendor": 1761,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleADSTechnologies_55349",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 558,
+   "idVendor": 6309,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleVerbatimPortableUSB30Drive",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 5635,
+   "idVendor": 2385,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleGenericFlashDrive_2385_5635",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 5744,
+   "idVendor": 3453,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleVosonic_VP3320",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 5775,
+   "idVendor": 2385,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Kingston_2385_5775",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 585,
+   "idVendor": 1293,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleBelkin_F5U249",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 5912,
+   "idVendor": 1193,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleCanon_MP600_1193_5912",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 5913,
+   "idVendor": 1193,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleCanon_MP600_1193_5913",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 5914,
+   "idVendor": 1193,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleCanon_MP600_1193_5914",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 5926,
+   "idVendor": 1193,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleCanon_MP970_1193_5926",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 6,
+   "idVendor": 4042,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleBlackBerry_4042_6_inf0",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 631,
+   "idVendor": 1435,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIomegaMDHD500_UE",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 64,
+   "idVendor": 1033,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageCBIDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleNECFloppyDrive",
+   "provider": "IOUSBMassStorageCBIDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 65535,
+   "idVendor": 1118,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleMagellanMaestro4250_65535",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 65535,
+   "idVendor": 65535,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleApacerFlashDrive",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 66,
+   "idVendor": 13624,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "ApplePQIU510_66",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 664,
+   "idVendor": 1356,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSonyGPS_CS1KA_7424",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 6656,
+   "idVendor": 5118,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleGenericFlashDrive_5118_6656",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 6659,
+   "idVendor": 6940,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleCorsair_Voyager_6940_6659",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 6912,
+   "idVendor": 1242,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "ApplePanasonicSDCardReader",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 6914,
+   "idVendor": 1242,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Panasonic_SDXC_Reader_1242_6914",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 7,
+   "idVendor": 4042,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleBlackBerry_4042_7_inf1",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 7,
+   "idVendor": 4042,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleBlackBerry_4042_7_inf2",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 70,
+   "idVendor": 1356,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSonyNetworkWalkmanMS9",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 768,
+   "idVendor": 1972,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleOlympusMOS3390",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 768,
+   "idVendor": 3519,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleTDK_USB_DVD_R_768_1",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 768,
+   "idVendor": 3519,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleTDK_USB_DVD_R_768_2",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 7680,
+   "idVendor": 5118,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleGenericFlashDrive_5118_7680",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 769,
+   "idVendor": 1211,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageInterfaceNub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "ApplePanasonicUSBSuperDiskDriver",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 769,
+   "idVendor": 1256,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleSamsungIts80GB_769",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 809,
+   "idVendor": 1211,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIODATAUS2-CFRW",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 810,
+   "idVendor": 1211,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIODATAUS2-SMRW",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 812,
+   "idVendor": 1211,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIODATAUS2-MSRW",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 8197,
+   "idVendor": 3546,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleHama_CompactFlash_8197",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 8668,
+   "idVendor": 2334,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleGarminNuvi350NA",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 885,
+   "idVendor": 1435,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIomegaHDD_885",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 886,
+   "idVendor": 1435,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleIomegaHDD_886",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.USBStorageDeviceSpecifics",
+   "idProduct": 9016,
+   "idVendor": 5421,
+   "in_kc": "no",
+   "ioclass": "IOUSBMassStorageDriver",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "StarTech_InfoSafe_9016",
+   "provider": "IOUSBMassStorageDriverNub"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHostDeviceSupport",
+   "idProductArray": [
+    4111,
+    4113
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostDeviceSupport",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple USB-C Digital AV Multiport Adapter",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHostPlatformProperties",
+   "idProductArray": [
+    32777,
+    32778,
+    32781,
+    32782
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "Mac Internal Hub Properties",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHostPlatformProperties",
+   "idProductArray": [
+    32777,
+    32778
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "Mac Internal Hub Properties",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHostPlatformProperties",
+   "idProductArray": [
+    32779,
+    32780,
+    32783,
+    32784
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "Mac Internal Hub Properties 2",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHostPlatformProperties",
+   "idProductArray": [
+    32779,
+    32780
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "Mac Internal Hub Properties 2",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHostVisionDevice",
+   "idProductArray": [
+    4785
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostVisionDevice",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "AppleUSBHostVisionDevice",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHostiOSDevice",
+   "idProductArray": [
+    4752,
+    4768,
+    4784
+   ],
+   "idProductMask": 65520,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostiOSDevice",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBHostiOSDevice",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProduct": 129,
+   "idVendor": 1523,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Kinesis Keyboard Hub",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProduct": 23,
+   "idVendor": 10351,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Bretford Cart 7-port",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProduct": 37143,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBHub37143",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProduct": 37144,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBHub37144",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProduct": 37158,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBHub37158",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProduct": 37159,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBHub37159",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProduct": 37159,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "ThunderboltDisplay2011-InternalHub",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProduct": 37174,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBHub37174",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProduct": 37395,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Personality1",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProduct": 4104,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple DVI to display port hub",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProduct": 4109,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSB20CameraKitHub",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSB20CameraKitHub",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProduct": 5678,
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleHub5678v1",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProduct": 61699,
+   "idVendor": 8193,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "USBHub8193-61699",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProductArray": [
+    2080,
+    10272,
+    34848
+   ],
+   "idVendor": 8457,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "VIA Labs VL820",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProductArray": [
+    39492,
+    39494,
+    39520,
+    39521
+   ],
+   "idVendor": 1086,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "LG USBC External Hub",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProductArray": [
+    4101,
+    4102
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple Aluminium Keyboard Properties",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProductArray": [
+    4108,
+    4109
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "AppleUSBCameraKitHub",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProductArray": [
+    4110,
+    4111
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple USB-C Digital AV Multiport Adapter Properties V1",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProductArray": [
+    4112,
+    4113
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple USB-C VGA Multiport Adapter Properties",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProductArray": [
+    4119,
+    4120
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple USB-C Digital AV Multiport Adapter Properties V2 4.3.2",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProductArray": [
+    4119,
+    4120
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple USB-C Digital AV Multiport Adapter Properties V2 4.3.3",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProductArray": [
+    4125,
+    4126,
+    32785,
+    32786,
+    32787,
+    32788,
+    37176,
+    37177
+   ],
+   "idVendor": 1452,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple Display Properties",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBHub",
+   "idProductArray": [
+    41873
+   ],
+   "idVendor": 6127,
+   "in_kc": "default",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Lenovo VL820",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBOpticalMouse",
+   "idProduct": 774,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBOpticalMouse",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple 800 DPI Mouse",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBOpticalMouse",
+   "idProduct": 775,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBOpticalMouse",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple 2000FPS Mouse",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBVHCIBCE",
+   "idProduct": 34306,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBVHCIBringupDriver",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "AppleUSBVHCIBringupDriver",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBiBridge",
+   "idProductArray": [
+    0,
+    256,
+    512,
+    768,
+    1024,
+    1280,
+    1536,
+    1792,
+    2048
+   ],
+   "idProductMask": 65280,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iBridge Internal HID IOUSBHostDevice ",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.AppleUSBiBridge",
+   "idProductArray": [
+    33026,
+    33027,
+    33331,
+    33378,
+    33379,
+    33538,
+    34068
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342"
+   ],
+   "personality": "iBridge IOUSBDevice",
+   "provider": "IOUSBDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.IOUSBHostHIDDeviceSafeBoot",
+   "idProduct": 65292,
+   "idVendor": 1699,
+   "in_kc": "default",
+   "ioclass": "IOUSBHostHIDDevice",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "SaitekP2500",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.usb.cdc",
+   "idProduct": 49163,
+   "idVendor": 7563,
+   "in_kc": "no",
+   "ioclass": "AppleUSBCDCCompositeDevice",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Medtronics HeartWare VAD Controller",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.cdc.acm",
+   "idProduct": 61699,
+   "idVendor": 1760,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Multi-Tech MT5634MU Device",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.ethernet.asix",
+   "idProduct": 110,
+   "idVendor": 1041,
+   "in_kc": "no",
+   "ioclass": "AppleUSBEthernetControllerAX88178",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Buffalo LUA-U2-GT",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.usb.ethernet.asix",
+   "idProduct": 110,
+   "idVendor": 1041,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostCompositeDevice",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Buffalo LUA-U2-GT Device",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.ethernet.asix",
+   "idProduct": 20565,
+   "idVendor": 1293,
+   "in_kc": "no",
+   "ioclass": "AppleUSBEthernetControllerAX88178",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Belkin F5D5055",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.usb.ethernet.asix",
+   "idProduct": 20565,
+   "idVendor": 1293,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostCompositeDevice",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Belkin F5D5055 Device",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.ethernet.asix",
+   "idProduct": 2352,
+   "idVendor": 1211,
+   "in_kc": "no",
+   "ioclass": "AppleUSBEthernetControllerAX88178",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "IO-DATA ETG-US2",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.usb.ethernet.asix",
+   "idProduct": 2352,
+   "idVendor": 1211,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostCompositeDevice",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "IO-DATA ETG-US2 Device",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.ethernet.asix",
+   "idProduct": 24,
+   "idVendor": 5041,
+   "in_kc": "no",
+   "ioclass": "AppleUSBEthernetControllerAX88772A",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Linksys USB200M",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.usb.ethernet.asix",
+   "idProduct": 24,
+   "idVendor": 5041,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostCompositeDevice",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Linksys USB200M Device",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.ethernet.asix",
+   "idProduct": 30496,
+   "idVendor": 2965,
+   "in_kc": "no",
+   "ioclass": "AppleUSBEthernetControllerAX88772A",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Asix AX88772",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.usb.ethernet.asix",
+   "idProduct": 30496,
+   "idVendor": 2965,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostCompositeDevice",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Asix AX88772 Device",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.ethernet.asix",
+   "idProduct": 30506,
+   "idVendor": 2965,
+   "in_kc": "no",
+   "ioclass": "AppleUSBEthernetControllerAX88772A",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Asix AX88772a",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.usb.ethernet.asix",
+   "idProduct": 30506,
+   "idVendor": 2965,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostCompositeDevice",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Asix AX88772a Device",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.ethernet.asix",
+   "idProduct": 5122,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBEthernetControllerAX88772A",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple AX88772a",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.usb.ethernet.asix",
+   "idProduct": 5122,
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostCompositeDevice",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Apple AX88772a Device",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.ethernet.asix",
+   "idProduct": 57,
+   "idVendor": 5943,
+   "in_kc": "no",
+   "ioclass": "AppleUSBEthernetControllerAX88178",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Linksys USB1000",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.usb.ethernet.asix",
+   "idProduct": 57,
+   "idVendor": 5943,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostCompositeDevice",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Linksys USB1000 Device",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.ethernet.asix",
+   "idProduct": 6016,
+   "idVendor": 2965,
+   "in_kc": "no",
+   "ioclass": "AppleUSBEthernetControllerAX88178",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Asix AX88178",
+   "provider": "IOUSBHostInterface"
+  },
+  {
+   "bundle": "com.apple.driver.usb.ethernet.asix",
+   "idProduct": 6016,
+   "idVendor": 2965,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostCompositeDevice",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Asix AX88178 Device",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProduct": 1046,
+   "idVendor": 2352,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Toshiba",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProduct": 17,
+   "idVendor": 10007,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Xiaomi",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProduct": 20737,
+   "idVendor": 12506,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Clevo",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProduct": 2559,
+   "idVendor": 2389,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Nvidia",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProduct": 33107,
+   "idVendor": 11548,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Club3D",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProduct": 33107,
+   "idVendor": 3873,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "IOI",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProduct": 37,
+   "idVendor": 3572,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Telaum",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProduct": 41217,
+   "idVendor": 1256,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Samsung",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProduct": 4174,
+   "idVendor": 4133,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Acer",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProduct": 45207,
+   "idVendor": 16700,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Dell",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProduct": 5120,
+   "idVendor": 5375,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Twinhead",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProduct": 53251,
+   "idVendor": 8334,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Luxshare",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProduct": 65,
+   "idVendor": 5041,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Linksys",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProductArray": [
+    1049,
+    1061
+   ],
+   "idVendor": 12531,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "dynabook",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProductArray": [
+    1146,
+    1162
+   ],
+   "idVendor": 1293,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Belkin",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProductArray": [
+    12367,
+    12370,
+    12370,
+    12372,
+    12375,
+    12386,
+    12389,
+    12393,
+    12418,
+    12419,
+    12440,
+    12443,
+    12444,
+    12445,
+    29189,
+    29194,
+    29195,
+    29196,
+    29204,
+    29214,
+    41863,
+    41921
+   ],
+   "idVendor": 6127,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Lenovo",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProductArray": [
+    1537,
+    1538,
+    1539,
+    1540
+   ],
+   "idVendor": 9047,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "TP-Link",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProductArray": [
+    16403,
+    16407,
+    36883
+   ],
+   "idVendor": 1390,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Elecom",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProductArray": [
+    32308,
+    42768,
+    45825,
+    45826
+   ],
+   "idVendor": 8193,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "D-Link",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProductArray": [
+    32848,
+    32851,
+    32854,
+    33106,
+    33107,
+    33109,
+    33110
+   ],
+   "idVendor": 3034,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Realtek",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProductArray": [
+    38937,
+    38944
+   ],
+   "idVendor": 1086,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "LG",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProductArray": [
+    48,
+    49,
+    50
+   ],
+   "idVendor": 11521,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Gopod",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProductArray": [
+    57387,
+    57388
+   ],
+   "idVendor": 8436,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "TRENDnet",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProductArray": [
+    6353,
+    6518
+   ],
+   "idVendor": 2821,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Asus",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProductArray": [
+    7,
+    49
+   ],
+   "idVendor": 11123,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "PioneerDJ",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.driver.usb.realtek8153patcher",
+   "idProductArray": [
+    96,
+    97,
+    98
+   ],
+   "idVendor": 12558,
+   "in_kc": "no",
+   "ioclass": "AppleUSBRealtek8153Patcher",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Satechi",
+   "provider": "IOUSBHostDevice"
+  },
+  {
+   "bundle": "com.apple.iokit.IOBluetoothFamily",
+   "idProductArray": [
+    33292,
+    33293,
+    33294,
+    33295,
+    33296,
+    33299,
+    33300,
+    33301,
+    33302,
+    33303,
+    33304,
+    33306,
+    33307,
+    33308,
+    33309,
+    33310,
+    33311,
+    33408,
+    33409,
+    33414,
+    33415,
+    33416,
+    33417,
+    33418,
+    33419,
+    33420,
+    33421,
+    33422,
+    33423,
+    33424,
+    33425,
+    33426,
+    33428,
+    33429,
+    33430
+   ],
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "25G342",
+    "26C5056a"
+   ],
+   "personality": "Bluetooth Entitlement",
+   "provider": "IOUSBHostDevice"
+  }
+ ],
+ "meta": {
+  "kdks": [
+   "25G342",
+   "26C5056a"
+  ],
+  "note": "ids, names and bundle ids only. in_kc: default = in anathema's default kernel collection, net-optin = only with M27_NET=1, no = not included. A match does not mean it works."
+ }
+}
