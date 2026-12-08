@@ -227,6 +227,7 @@ def report(devs, pci, statuses, out):
             return True
         for b, e in sorted(yes.items()):
             out.write("  matched: %s (%s%s) -> %s\n" % (b, e["personality"], ", class match only" if is_generic(e) else "", KC_TEXT[e["in_kc"]]))
+        lines, generic_maybe = [], 0
         for b, e in sorted(maybe.items()):
             if b in yes:
                 continue
@@ -236,7 +237,17 @@ def report(devs, pci, statuses, out):
                 why = "ids match, only the class prog-if byte is unknown"
             else:
                 why = "needs the full class code" + (" or subsystem id" if "IOPCISecondaryMatch" in e["match"] else "")
-            out.write("  possible: %s (%s) -> %s; %s\n" % (b, e["personality"], KC_TEXT[e["in_kc"]], why))
+            lines.append((is_generic(e), "  possible: %s (%s) -> %s; %s\n" % (b, e["personality"], KC_TEXT[e["in_kc"]], why)))
+        # when something already pins this device's ids, class-only guesses are noise: count them instead
+        pinned = any(not is_generic(e) for e in yes.values()) or any(not g for g, _ in lines)
+        for g, line in lines:
+            if pinned and g:
+                generic_maybe += 1
+            else:
+                out.write(line)
+        if generic_maybe:
+            out.write("  (%d class-only match%s hidden: give the class code to check them)\n"
+                      % (generic_maybe, "" if generic_maybe == 1 else "es"))
         if not yes and not maybe:
             out.write("  no Apple kext in either KDK matches this device\n")
         specific = [e for e in yes.values() if not is_generic(e)]
