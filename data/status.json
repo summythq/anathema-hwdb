@@ -76,8 +76,8 @@
       "ids": [
         "10ec:8168"
       ],
-      "hardware": "no Apple driver",
-      "notes": "no kext in either KDK matches it by id; AppleEthernetRL covers 8124-8127 only. The only other match is AppleUIO's generic Ethernet class match (not in the KC). An unsupported NIC means no network unless a USB adapter with an Apple driver is used.",
+      "hardware": "no Apple driver; third-party driver built, untested",
+      "notes": "no Apple kext matches it; AppleEthernetRL covers 8124-8127 only. The GPLv2 RealtekRTL8111 driver (Mieze) now builds for 27.3 and links into the kext collection with no new unresolved symbols (m27-273 tools/m27/kext/thirdparty-net, 42a6036). It is not on the stick yet and has not run on hardware. Until then use a USB CDC-ECM adapter.",
       "date": "2026-12-07",
       "source": "verified against generated pci.json"
     },
