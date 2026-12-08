@@ -27,9 +27,9 @@ KNOWN = {
         source="https://github.com/SongXiaoXi/AppleIGC", stick="experimental",
         status="builds and links; untested (QEMU has no I225/I226)"),
     "com.amdosx.driver.AppleIGB": dict(
-        name="AppleIGB", author="donatengit (from Shaneee)", license="GPLv2",
-        source="https://github.com/donatengit/AppleIGB", stick="experimental",
-        status="loads on QEMU igb (82576) and brings the link up, but the guest's probe stopped answering with it loaded; not usable yet"),
+        name="AppleIGB", author="ayushere (fork of donatengit, from Shaneee)", license="GPLv2",
+        source="https://github.com/ayushere/AppleIGB", stick="experimental",
+        status="the earlier donatengit build hung the guest on QEMU igb after link up; now built from the ayushere fork (bounded IPv6 walk, TX race fix), not boot-tested yet"),
 }
 
 

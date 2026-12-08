@@ -46,11 +46,11 @@
         "8086:1f45"
       ],
       "name": "AppleIGB",
-      "author": "donatengit (from Shaneee)",
+      "author": "ayushere (fork of donatengit, from Shaneee)",
       "license": "GPLv2",
-      "source": "https://github.com/donatengit/AppleIGB",
+      "source": "https://github.com/ayushere/AppleIGB",
       "stick": "experimental",
-      "status": "loads on QEMU igb (82576) and brings the link up, but the guest's probe stopped answering with it loaded; not usable yet"
+      "status": "the earlier donatengit build hung the guest on QEMU igb after link up; now built from the ayushere fork (bounded IPv6 walk, TX race fix), not boot-tested yet"
     },
     {
       "bundle": "com.sxx.AppleIGC",
