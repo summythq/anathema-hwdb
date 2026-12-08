@@ -1,5 +1,7 @@
 # anathema-hwdb
 
+rift was here
+
 A hardware compatibility database for [Anathema](https://github.com/summythq/anathema), which boots macOS 27.3 on regular x86_64 PCs with its own UEFI loader.
 
 It answers one narrow question: does any Intel-era Apple kext claim this PCI device, and is that kext in Anathema's kernel collection (KC)?
