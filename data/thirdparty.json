@@ -71,6 +71,24 @@
       "status": "builds and links; untested (QEMU has no I225/I226)"
     },
     {
+      "bundle": "com.insanelymac.AtherosE2200Ethernet",
+      "ids": [
+        "1969:1090",
+        "1969:1091",
+        "1969:10a0",
+        "1969:10a1",
+        "1969:e091",
+        "1969:e0a1",
+        "1969:e0b1"
+      ],
+      "name": "AtherosE2200Ethernet",
+      "author": "Laura Mueller (Mieze)",
+      "license": "GPLv2",
+      "source": "https://github.com/Mieze/AtherosE2200Ethernet",
+      "stick": "experimental",
+      "status": "builds and links into a 27.3 collection; untested (QEMU has no Atheros NIC)"
+    },
+    {
       "bundle": "com.insanelymac.IntelMausiEthernet",
       "ids": [
         "8086:0d4c",

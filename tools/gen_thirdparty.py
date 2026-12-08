@@ -30,6 +30,10 @@ KNOWN = {
         name="AppleIGB", author="ayushere (fork of donatengit, from Shaneee)", license="GPLv2",
         source="https://github.com/ayushere/AppleIGB", stick="experimental",
         status="works on QEMU igb (82576) with our MSI patch: DHCP, 16 ms ping, HTTPS, ~16 MB/s; untested on real I210/I211/I350"),
+    "com.insanelymac.AtherosE2200Ethernet": dict(
+        name="AtherosE2200Ethernet", author="Laura Mueller (Mieze)", license="GPLv2",
+        source="https://github.com/Mieze/AtherosE2200Ethernet", stick="experimental",
+        status="builds and links into a 27.3 collection; untested (QEMU has no Atheros NIC)"),
     "com.zxystd.itlwm": dict(
         name="itlwm", author="OpenIntelWireless (zxystd)", license="GPLv2; firmware under Intel's iwlwifi license",
         source="https://github.com/OpenIntelWireless/itlwm", stick="experimental",
