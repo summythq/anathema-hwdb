@@ -77,7 +77,7 @@
         "10ec:8168"
       ],
       "hardware": "no Apple driver; third-party driver built, untested",
-      "notes": "no Apple kext matches it; AppleEthernetRL covers 8124-8127 only. The GPLv2 RealtekRTL8111 driver (Mieze) now builds for 27.3 and links into the kext collection with no new unresolved symbols (m27-273 tools/m27/kext/thirdparty-net, 42a6036). It is not on the stick yet and has not run on hardware. Until then use a USB CDC-ECM adapter.",
+      "notes": "no Apple kext matches it; AppleEthernetRL covers 8124-8127 only. The GPLv2 RealtekRTL8111 driver (Mieze) is in M27_NET=1 sticks since m27-273 13ae594. It links cleanly but has not run on hardware yet; a USB CDC-ECM adapter is the proven fallback.",
       "date": "2026-12-07",
       "source": "verified against generated pci.json"
     },

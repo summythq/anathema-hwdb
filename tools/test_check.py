@@ -87,6 +87,16 @@ class CheckTests(unittest.TestCase):
         check.report(devs, PCI, STATUS, buf)
         self.assertIn("no Apple driver", buf.getvalue())
 
+    def test_thirdparty_driver_listed(self):
+        third = check.load("thirdparty.json")["drivers"]
+        buf = io.StringIO()
+        check.report(check.parse("10ec:8168\n8086:15f3\n"), PCI, STATUS, buf, third)
+        out = buf.getvalue()
+        self.assertIn("third-party: RealtekRTL8111", out)
+        self.assertIn("M27_NET=1", out)
+        self.assertIn("third-party: AppleIGC", out)
+        self.assertIn("experimental build only", out)
+
     def test_malformed_terms_are_skipped(self):
         self.assertEqual(check.terms("zz 0x10ec&0xfffc"), [(0x10EC, 0xFFFC)])
 

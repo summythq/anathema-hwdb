@@ -201,7 +201,7 @@ def vendor_name(vendors, v):
     return vendors.get("%04x" % v, "")
 
 
-def report(devs, pci, statuses, out):
+def report(devs, pci, statuses, out, third=()):
     vendors = pci.get("vendors", {})
     ents = pci["entries"]
     partial = False
@@ -250,6 +250,12 @@ def report(devs, pci, statuses, out):
                       % (generic_maybe, "" if generic_maybe == 1 else "es"))
         if not yes and not maybe:
             out.write("  no Apple kext in either KDK matches this device\n")
+        for t in third:
+            if head in t["ids"]:
+                where = ("on the stick with the network opt-in (M27_NET=1)" if t["stick"] == "net-optin"
+                         else "experimental build only, not on any stick")
+                out.write("  third-party: %s (%s, %s) -> %s\n    status: %s\n    source: %s\n"
+                          % (t["name"], t["license"], t["author"], where, t["status"], t["source"]))
         specific = [e for e in yes.values() if not is_generic(e)]
         if specific:
             best = "default" if any(e["in_kc"] == "default" for e in specific) else \
@@ -284,7 +290,8 @@ def main(argv=None):
         sys.stderr.write("no PCI devices recognised in the input\n")
         return 1
     statuses = load("status.json")["entries"]
-    report(devs, load("pci.json"), statuses, sys.stdout)
+    third = load("thirdparty.json")["drivers"] if os.path.exists(os.path.join(DATA, "thirdparty.json")) else []
+    report(devs, load("pci.json"), statuses, sys.stdout, third)
     return 0
 
 
