@@ -143,10 +143,25 @@ def main():
                 pseudo.add(bid)
             for name, p in personalities(info).items():
                 prov = p.get("IOProviderClass")
-                if any(k in p for k in PCI_KEYS):
+                match = {k: norm(p[k]) for k in PCI_KEYS if k in p}
+                if not match and prov == "IOPCIDevice":
+                    # some PCI drivers (Aquantia, Broadcom 57xx) match on the IOPCIDevice name "pciVVVV,DDDD"
+                    names = p.get("IONameMatch")
+                    names = [names] if isinstance(names, str) else list(names or [])
+                    ids = []
+                    for n in names:
+                        if isinstance(n, str) and n.startswith("pci") and "," in n:
+                            try:
+                                v, d = (int(x, 16) for x in n[3:].split(",", 1))
+                            except ValueError:
+                                continue
+                            ids.append("0x%04x%04x" % (d, v))
+                    if ids:
+                        match = {"IOPCIPrimaryMatch": " ".join(ids)}
+                if match:
                     ent = dict(
                         bundle=bid, personality=name, ioclass=p.get("IOClass"), provider=prov,
-                        match={k: norm(p[k]) for k in PCI_KEYS if k in p},
+                        match=match,
                     )
                     key = json.dumps(ent, sort_keys=True)
                     pci.setdefault(key, (ent, set()))[1].add(kdk)

@@ -1,15 +1,28 @@
 bundle,personality,ioclass,in_kc,kdk,ids,IOPCIMatch,IOPCIPrimaryMatch,IOPCISecondaryMatch,IOPCIClassMatch
 com.apple.driver.Apple16X50Serial,PCI 16X50 Serial Port,com_apple_driver_16X50PCI,no,25G342 26C5056a,,,,,0x07000000&0xFFFF0000
+com.apple.driver.Apple16X50Serial,PCIe UART,com_apple_driver_16X50PCI,no,25G342 26C5056a,1415:c101 1d0f:8250,,0xc1011415 0x82501d0f,,
 com.apple.driver.AppleAHCIPort,ASMedia1062,ASMediaAppleAHCI,default,25G342 26C5056a,,,,,0x01018500&0xffffff00
 com.apple.driver.AppleAHCIPort,AppleSATAExpress,AppleSATAExpress,default,25G342 26C5056a,144d:a801,,0xa801144d,,
 com.apple.driver.AppleAHCIPort,GenericAHCI,AppleAHCI,default,25G342 26C5056a,,,,,0x01060100&0xffffff00
 com.apple.driver.AppleAHCIPort,ICH10AHCI,AppleAHCI,default,25G342 26C5056a,8086:3a22,,0x3a228086,,
 com.apple.driver.AppleAHCIPort,ICH6 ESB2 AHCI,AppleAHCI,default,25G342 26C5056a,8086:2681,,0x26818086,,
 com.apple.driver.AppleAHCIPort,ICH7MAHCI,AppleAHCI,default,25G342 26C5056a,8086:27c5,,0x27c58086,,
+com.apple.driver.AppleAHCIPort,Intel10SeriesAHCI,AppleIntelPchSeriesAHCI,default,25G342 26C5056a,8086:9d03 8086:a102,,0x9d038086 0xa1028086,,
+com.apple.driver.AppleAHCIPort,Intel11SeriesAHCI,AppleIntelPchSeriesAHCI,default,25G342 26C5056a,8086:a352,,0xa3528086,,
+com.apple.driver.AppleAHCIPort,Intel12SeriesAHCI,AppleIntelPchSeriesAHCI,default,25G342 26C5056a,8086:a182,,0xa1828086,,
+com.apple.driver.AppleAHCIPort,Intel5SeriesAHCI,AppleIntelPchSeriesAHCI,default,25G342 26C5056a,8086:3b22 8086:3b29 8086:3b2f,,0x3b298086 0x3b228086 0x3b2f8086,,
+com.apple.driver.AppleAHCIPort,Intel6SeriesAHCI,AppleIntelPchSeriesAHCI,default,25G342 26C5056a,8086:1c02 8086:1c03,,0x1c028086 0x1c038086,,
+com.apple.driver.AppleAHCIPort,Intel7SeriesAHCI,AppleIntelPchSeriesAHCI,default,25G342 26C5056a,8086:1e02 8086:1e03,,0x1e028086 0x1e038086,,
+com.apple.driver.AppleAHCIPort,Intel8SeriesAHCI,AppleIntelPchSeriesAHCI,default,25G342 26C5056a,8086:8c02 8086:8c03 8086:9c03,,0x8c028086 0x8c038086 0x9c038086,,
+com.apple.driver.AppleAHCIPort,Intel9SeriesAHCI,AppleIntelPchSeriesAHCI,default,25G342 26C5056a,8086:8c83 8086:9c83,,0x9c838086 0x8c838086,,
 com.apple.driver.AppleAfterburner,AfterburnerUserClient,AppleAfterburner,no,25G342 26C5056a,106b:0205,0x0205106b,,,
 com.apple.driver.AppleBCMWLANBusInterfacePCIe,IOPCIDevice,AppleBCMWLANBusInterfacePCIe,no,25G342 26C5056a,,0x400014e4&0xf000ffff,,,
+com.apple.driver.AppleBCMWLANBusInterfacePCIeMac,80211PCI,AppleBCMWLANBusInterfacePCIe,no,26C5056a,14e4:4425,,0x442514e4,,
+com.apple.driver.AppleBCMWLANBusInterfacePCIeMac,80211PCI,AppleBCMWLANBusInterfacePCIe,no,25G342,14e4:4425 14e4:4433 14e4:4434 14e4:4464,,0x446414e4 0x442514e4 0x443314e4 0x443414e4,,
 com.apple.driver.AppleCentauriManager,AppleCentauriManagerPCIMatch,AppleCentauriManager,no,25G342 26C5056a,106b:1900,0x1900106b,,,
 com.apple.driver.AppleConvergedPCI,AppleConvergedPCI,AppleConvergedPCI,no,25G342 26C5056a,14e4:5f31 14e4:5f69 14e4:5f71 14e4:5f72 14e4:5f83 14e4:5fa0,0x5fa014e4 0x5f6914e4 0x5f3114e4 0x5f7114e4 0x5f7214e4 0x5f8314e4,,,
+com.apple.driver.AppleEthernetAquantiaAqtion,PCI AQC107 Matching,AppleEthernetAquantiaAqtion107,no,25G342 26C5056a,1d6a:0001 1d6a:07b1 1d6a:80b1 1d6a:87b1 1d6a:88b1 1d6a:89b1 1d6a:91b1 1d6a:92b1 1d6a:d107,,0x00011d6a 0xd1071d6a 0x07b11d6a 0x80b11d6a 0x87b11d6a 0x88b11d6a 0x89b11d6a 0x91b11d6a 0x92b11d6a,,
+com.apple.driver.AppleEthernetAquantiaAqtion,PCI AQC113 Matching,AppleEthernetAquantiaAqtion113,no,25G342 26C5056a,1d6a:00c0 1d6a:04c0 1d6a:34c0 1d6a:93c0 1d6a:94c0,,0x00c01d6a 0x04c01d6a 0x94c01d6a 0x93c01d6a 0x34c01d6a,,
 com.apple.driver.AppleEthernetMLX5,Mellanox mlx5,AppleEthernetMLX5,no,25G342 26C5056a,,0x000015b3&0x0000ffff,,,0x02000000&0xffffff00
 com.apple.driver.AppleEthernetRL,RTL8125,AppleEthernetRL,net-optin,25G342 26C5056a,,0x812410ec&0xfffcffff,,,0x02000000&0xffffff00
 com.apple.driver.AppleGFXHDA,AMD,AppleGFXHDAEGController,no,25G342,1002:aae0 1002:aaf0 1002:aaf8 1002:ab20 1002:ab28 1002:ab38 1002:abf8,0xAAF81002 0xAAF01002 0xABF81002 0xAB201002 0xAAE01002 0xAB381002 0xAB281002,,,
@@ -25,12 +38,24 @@ com.apple.driver.AppleIntelLpssDmac,AppleIntelLpssDmac,AppleIntelLpssDmac,no,25G
 com.apple.driver.AppleIntelLpssGspi,AppleIntelLpssGspi,AppleIntelLpssGspi,no,25G342 26C5056a,,0x80208086&0xc230ffff,,,
 com.apple.driver.AppleIntelLpssI2C,AppleIntelLpssI2C,AppleIntelLpssI2C,no,25G342 26C5056a,,0x80608086&0xc278ffff,,,
 com.apple.driver.AppleIntelLpssUARTv0,LPSS 16X50 Serial Port,AppleIntelLpssUARTv0,no,25G342 26C5056a,8086:9c63 8086:9c64 8086:9ce3 8086:9ce4,0x9c638086 0x9c648086 0x9ce38086 0x9ce48086,,,
+com.apple.driver.AppleIntelPCHPMC,AppleIntelPCHPMC,AppleIntelPCHPMC,no,25G342,8086:9d21 8086:a121 8086:a1a1 8086:a2a1,,0xa1218086 0x9d218086 0xa2a18086 0xa1a18086,,
+com.apple.driver.AppleLPC,AppleLPC,AppleLPC,no,25G342,10de:0aac 10de:0aae 10de:0aaf 10de:0d80 10de:0d81 10de:0d82 10de:0d83 8086:1e44 8086:2670 8086:27b9 8086:27bd 8086:2811 8086:2815 8086:2916 8086:3a18 8086:3b00 8086:3b01 8086:3b02 8086:3b09 8086:8119,,0x28118086 0x28158086 0x27b98086 0x27bd8086 0x26708086 0x81198086 0x29168086 0x3a188086 0x3b008086 0x3b018086 0x3b028086 0x3b098086 0x1e448086 0x0aac10de 0x0aae10de 0x0aaf10de 0x0d8010de 0x0d8110de 0x0d8210de 0x0d8310de,,
+com.apple.driver.AppleLPC,AppleLPC_No_LCTL,AppleLPC,no,25G342,8086:9c43,,0x9c438086,,
+com.apple.driver.AppleLPC,AppleLPC_SB,AppleLPC,no,25G342,8086:1c41 8086:1c42 8086:1c43 8086:1c44 8086:1c46 8086:1c47 8086:1c49 8086:1c4a 8086:1c4b 8086:1c4c 8086:1c4d 8086:1c4e 8086:1c4f 8086:1c50 8086:1c52 8086:1c54 8086:1c56 8086:1c5c 8086:1d41 8086:1e42 8086:1e43 8086:1e55 8086:1e56 8086:1e57 8086:1e58 8086:1e59 8086:1e5d 8086:8c44 8086:8c4b 8086:8cc3 8086:9c43,,0x9c438086 0x8c448086 0x8cc38086 0x8c4b8086 0x1c428086 0x1c448086 0x1c4e8086 0x1c4c8086 0x1c508086 0x1c4a8086 0x1c468086 0x1c5c8086 0x1c528086 0x1c548086 0x1c568086 0x1c438086 0x1c4f8086 0x1c478086 0x1c4b8086 0x1c498086 0x1c418086 0x1c4d8086 0x1d418086 0x1e428086 0x1e558086 0x1e588086 0x1e578086 0x1e598086 0x1e5d8086 0x1e438086 0x1e568086,,
+com.apple.driver.AppleLPC,AppleLPC_WCP,AppleLPC,no,25G342,8086:9cc1 8086:9cc2 8086:9cc3 8086:9cc5 8086:9cc6 8086:9cc7 8086:9cc9,,0x9cc18086 0x9cc28086 0x9cc38086 0x9cc58086 0x9cc68086 0x9cc78086 0x9cc98086,,
+com.apple.driver.AppleLSIFusionMPT,AppleLSIFusionFC,AppleLSIFusionFC,no,25G342 26C5056a,1000:0622 1000:0626 1000:0646,,0x06261000 0x06221000 0x06461000,,
+com.apple.driver.AppleLSIFusionMPT,AppleLSIFusionSAS,AppleLSIFusionSAS,no,25G342 26C5056a,1000:0050 1000:0056 1000:0058,,0x00501000 0x00561000 0x00581000,,
+com.apple.driver.AppleLSIFusionMPT,AppleLSIFusionSCSI,AppleLSIFusionSCSI,no,25G342 26C5056a,1000:0030,,0x00301000,,
 com.apple.driver.AppleM2ScalerParavirtDriver,AppleM2ScalerParavirtDriver Transport,AppleVirtIOPCITransport,no,25G342 26C5056a,106b:1a0b,,0x1a0b106b,,
 com.apple.driver.AppleMCP89RootPortPM,AppleMCP89RootPortPM,AppleMCP89RootPortPM,no,25G342,,,0x0D9810de&0xFFFCFFFF,,
+com.apple.driver.AppleOLYHALMac,80211PCI,AppleOLYHAL,no,25G342 26C5056a,14e4:43dc 14e4:4464,,0x446414e4 0x43dc14e4,,
 com.apple.driver.ApplePM40100MgmtEP,ApplePM40100Bridge,ApplePM40100Bridge,no,25G342 26C5056a,11f8:4000 11f8:4084,0x400011f8 0x408411f8,,,0x06040000&0xffff0000
 com.apple.driver.ApplePM40100MgmtEP,ApplePM40100MgmtEP,ApplePM40100MgmtEP,no,25G342 26C5056a,11f8:4000 11f8:4084,0x400011f8 0x408411f8,,,0x05800000&0xffff0000
 com.apple.driver.AppleParavirtGPU,AppleParavirtGPUControl,AppleParavirtGPUControl,no,25G342,106b:eeee,0xEEEE106B,,,
+com.apple.driver.AppleSDXC,AppleSDXC,AppleSDXC,no,25G342,14e4:16bc 17a0:9755,,0x975517a0 0x16bc14e4,,
+com.apple.driver.AppleSDXC,AppleSDXC,AppleSDXC,no,26C5056a,17a0:9755,,0x975517a0,,
 com.apple.driver.AppleSMBusPCI,PCI SMBus Bridge,AppleSMBusPCI,no,25G342 26C5056a,,,,,0x0C050000
+com.apple.driver.AppleSMCPDRC,AppleSMCPDRC,AppleSMCPDRC,no,25G342 26C5056a,8086:0044 8086:0100 8086:0104 8086:0154 8086:27a0 8086:2a00,,0x27a08086 0x2a008086 0x00448086 0x01008086 0x01048086 0x01548086,,
 com.apple.driver.AppleThunderboltNHI,"AppleThunderboltNHI,PCI",AppleThunderboltHAL,no,25G342 26C5056a,,0x15008086&0xff00ffff,,,0x08800000&0xffff0000
 com.apple.driver.AppleThunderboltNHI,"AppleThunderboltNHI,PCI2",AppleThunderboltHALType4,no,25G342 26C5056a,,0x8A008086&0xff00ffff,,,0x08800000&0xffff0000
 com.apple.driver.AppleUIO,AppleUIOPCI_Ethernet,AppleUIOPCI,no,25G342 26C5056a,,,,,0x02000000&0xffffff00
@@ -45,6 +70,7 @@ com.apple.driver.AppleVirtualPlatform,AppleVirtualPlatformPowerSourceTransport,A
 com.apple.driver.AppleVirtualPlatform,AppleVirtualPlatformProvisioningVirtioMessengerTransport,AppleVirtIOPCITransport,no,26C5056a,106b:1a11,,0x1a11106b,,
 com.apple.driver.AppleVmxnet3Ethernet,PCI Matching,AppleVMXNETController,net-optin,25G342,15ad:07b0,,0x07b015ad&0xffffffff,,0x02000000&0xffff0000
 com.apple.driver.AvpFairPlayDriver,AvpFairPlayDriver Transport,AppleVirtIOPCITransport,no,25G342 26C5056a,106b:1a08,,0x1a08106b,,
+com.apple.driver.NVSMU,NVSMU,NVSMU,no,25G342 26C5056a,10de:0aa3 10de:0d7a,,0x0aa310de 0x0d7a10de,,
 com.apple.driver.ParavirtualizedCoreAI,ParavirtualizedCoreAI Transport,AppleVirtIOPCITransport,no,26C5056a,106b:1a10,,0x1a10106b,,
 com.apple.driver.usb.AppleUSBEHCIPCI,AppleUSBEHCIPCI,AppleUSBEHCIPCI,no,25G342 26C5056a,,,,,0x0c032000
 com.apple.driver.usb.AppleUSBEHCIPCI,AppleUSBEHCIPI7C9X440SL,AppleUSBEHCIPI7C9X440SL,no,25G342 26C5056a,12d8:400f,,0x400f12d8,,
@@ -64,6 +90,7 @@ com.apple.driver.usb.AppleUSBXHCIPCI,AppleUSBXHCISPT,AppleUSBXHCISPT,default,25G
 com.apple.driver.usb.AppleUSBXHCIPCI,AppleUSBXHCISPTLP,AppleUSBXHCISPTLP,default,25G342,8086:9d2f,,0x9d2f8086,,
 com.apple.driver.usb.AppleUSBXHCIPCI,AppleUSBXHCITR,AppleUSBXHCITR,default,25G342 26C5056a,8086:0b27 8086:15e9 8086:15ec 8086:15f0,,0x15e98086 0x15ec8086 0x15f08086 0x0b278086,,
 com.apple.driver.usb.AppleUSBXHCIPCI,AppleUSBXHCIWPT,AppleUSBXHCIWPT,default,25G342,8086:9cb1,,0x9cb18086,,
+com.apple.iokit.AppleBCM5701Ethernet,PCI Matching,BCM5701Enet,no,25G342 26C5056a,14e4:1682 14e4:1684 14e4:1686 14e4:16b0 14e4:16b4,,0x168414e4 0x16b014e4 0x16b414e4 0x168214e4 0x168614e4,,
 com.apple.iokit.AppleVirtIOBiometrics,AppleVirtIOBiometricsTransport,AppleVirtIOPCITransport,no,25G342 26C5056a,106b:1a0a,,0x1a0a106b&0xFFFFFFFF,,
 com.apple.iokit.AppleVirtIONeuralEngineDevice,AppleVirtIOUtilPCITransport,AppleVirtIOPCITransport,no,25G342 26C5056a,106b:1a02,,0x1a02106b&0xFFFFFFFF,,
 com.apple.iokit.AppleVirtIOStorage,AppleVirtIOUtilPCITransport,AppleVirtIOPCITransport,no,25G342 26C5056a,106b:1a00,,0x1a00106b&0xFFFFFFFF,,
