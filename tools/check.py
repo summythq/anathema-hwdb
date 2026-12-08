@@ -2,7 +2,8 @@
 """Check PCI hardware ids against the Anathema hardware database.
 
 Reads `lspci -nn` / `lspci -nnv` output, Windows hardware ids
-(PCI\\VEN_xxxx&DEV_xxxx...) or plain `vvvv:dddd` lists, from files or stdin.
+(PCI\\VEN_xxxx&DEV_xxxx...), macOS `ioreg -r -c IOPCIDevice -l -w0` output
+(also reports which driver attached) or plain `vvvv:dddd` lists, from files or stdin.
 
   python3 tools/check.py devices.txt
   lspci -nnv | python3 tools/check.py
@@ -32,6 +33,9 @@ PROGIF = re.compile(r"prog-if\s+([0-9a-fA-F]{2})")
 WIN_VEN = re.compile(r"PCI\\VEN_([0-9A-Fa-f]{4})&DEV_([0-9A-Fa-f]{4})")
 WIN_SUB = re.compile(r"&SUBSYS_([0-9A-Fa-f]{8})")
 WIN_CC = re.compile(r"&CC_([0-9A-Fa-f]{4,6})")
+IOREG_NODE = re.compile(r"^(?P<prefix>[\s|]*)\+-o\s+(?P<name>.+?)\s+<class\s+(?P<cls>[^,>\s]+)")
+IOREG_DATA = re.compile(r'^[\s|]*"([^"]+)"\s*=\s*<([0-9a-fA-F]+)>\s*$')
+IOREG_GENERIC = ("IOUserService", "IOService")
 PLAIN = re.compile(r"^\s*([0-9a-fA-F]{4}):([0-9a-fA-F]{4})(?:\s+class[= ]([0-9a-fA-F]{4,6}))?\s*$")
 
 
@@ -41,6 +45,8 @@ class Device:
         self.vendor = self.device = None
         self.cls = ""          # known class hex digits: "", 4 (cc ss) or 6 (cc ss pp)
         self.subsys = None     # device<<16 | vendor
+        self.rev = None        # ioreg only
+        self.attached = None   # ioreg only: driver that attached ("none" if nothing did)
 
     @property
     def primary(self):
@@ -50,7 +56,55 @@ class Device:
         return (self.vendor, self.device)
 
 
+def le_value(hexdata):
+    """ioreg data like '6b100000' is little-endian bytes."""
+    return int.from_bytes(bytes.fromhex(hexdata), "little")
+
+
+def parse_ioreg(text):
+    nodes = []
+    for line in text.splitlines():
+        m = IOREG_NODE.match(line)
+        if m:
+            nodes.append({"depth": len(m.group("prefix")), "name": m.group("name"), "cls": m.group("cls"), "props": {}})
+            continue
+        m = IOREG_DATA.match(line)
+        if m and nodes:
+            nodes[-1]["props"][m.group(1)] = m.group(2)
+    devs = []
+    for i, n in enumerate(nodes):
+        p = n["props"]
+        if n["cls"] != "IOPCIDevice" or "vendor-id" not in p or "device-id" not in p:
+            continue
+        try:
+            dev = Device(n["name"])
+            dev.vendor, dev.device = le_value(p["vendor-id"]) & 0xFFFF, le_value(p["device-id"]) & 0xFFFF
+            if "class-code" in p:
+                dev.cls = "%06x" % (le_value(p["class-code"]) & 0xFFFFFF)
+            if "subsystem-vendor-id" in p and "subsystem-id" in p:
+                dev.subsys = ((le_value(p["subsystem-id"]) & 0xFFFF) << 16) | (le_value(p["subsystem-vendor-id"]) & 0xFFFF)
+            if "revision-id" in p:
+                dev.rev = le_value(p["revision-id"]) & 0xFF
+        except ValueError:
+            continue
+        dev.attached = "none"
+        child_depth = None
+        for c in nodes[i + 1:]:
+            if c["depth"] <= n["depth"]:
+                break
+            if child_depth is None:
+                child_depth = c["depth"]
+            if c["depth"] == child_depth and c["cls"] != "IOPCIDevice":
+                dev.attached = c["name"] if c["cls"] in IOREG_GENERIC else c["cls"]
+                dev.attached_name, dev.attached_class = c["name"], c["cls"]
+                break
+        devs.append(dev)
+    return devs
+
+
 def parse(text):
+    if "<class IOPCIDevice" in text:
+        return parse_ioreg(text)
     devs, cur = [], None
     win = {}
     for line in text.splitlines():
@@ -211,6 +265,8 @@ def report(devs, pci, statuses, out, third=()):
         out.write("%s  %s%s%s\n" % (head, dev.label.replace(head, "").strip() or "(no name)",
                                      "  [vendor: %s]" % vn if vn else "",
                                      "  class %s" % dev.cls if dev.cls else ""))
+        if dev.attached is not None:
+            out.write("  attached: %s\n" % dev.attached)
         yes, maybe = {}, {}
         for e in ents:
             r = match(dev, e["match"])

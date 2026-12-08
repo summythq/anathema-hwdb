@@ -26,6 +26,41 @@ def one(text):
     return devs[0]
 
 
+IOREG = """\
++-o pci-bridge0@0  <class IOPCIDevice, id 0x10000068f, registered, matched, active, busy 0 (12995 ms), retain 12>
+  |   "class-code" = <00040600>
+  |   "revision-id" = <01000000>
+  |   "device-id" = <c0290000>
+  |   "vendor-id" = <86800000>
+  +-o IOPP  <class ApplePCIEHostBridge, id 0x10000069e, registered, matched, active, busy 0 (12983 ms), retain 17>
+    +-o ethernet@1  <class IOPCIDevice, id 0x100000b47, registered, matched, active, busy 0 (12941 ms), retain 22>
+    | |   "vendor-id" = <86800000>
+    | |   "class-code" = <00000200>
+    | |   "subsystem-vendor-id" = <f41a0000>
+    | |   "subsystem-id" = <00110000>
+    | |   "device-id" = <c9100000>
+    | |   "revision-id" = <01000000>
+    | +-o AppleIGB  <class AppleIGB, id 0x100000dd7, registered, matched, active, busy 0 (6144 ms), retain 22>
+    |   |   "vendor-id" = "USI"
+    |   +-o CCPipe  <class CCIOService, id 0x100000dd8, registered, matched, active, busy 0 (1 ms), retain 8>
+    +-o ethernet@2  <class IOPCIDevice, id 0x100000b48, registered, matched, active, busy 0 (12941 ms), retain 22>
+    | |   "vendor-id" = <ec100000>
+    | |   "class-code" = <00000200>
+    | |   "device-id" = <68810000>
+    | |   "revision-id" = <15000000>
+    | +-o RealtekRTL8111  <class RealtekRTL8111, id 0x100000dd9, registered, matched, active, busy 0 (6144 ms), retain 22>
+    +-o audio@1f  <class IOPCIDevice, id 0x100000b49, registered, matched, active, busy 0 (12941 ms), retain 22>
+    | |   "vendor-id" = <86800000>
+    | |   "class-code" = <00030400>
+    | |   "device-id" = <70a10000>
+    +-o usb@3  <class IOPCIDevice, id 0x100000b4a, registered, matched, active, busy 0 (12941 ms), retain 22>
+      |   "vendor-id" = <361b0000>
+      |   "class-code" = <30030c00>
+      |   "device-id" = <0d000000>
+      +-o XHC  <class IOUserService, id 0x100000dda, registered, matched, active, busy 0 (6144 ms), retain 22>
+"""
+
+
 class CheckTests(unittest.TestCase):
     def test_rtl8125_matched_by_mask(self):
         # 0x812410ec&0xfffcffff covers 8124..8127; class 0200 + prog-if known makes it decidable
@@ -96,6 +131,30 @@ class CheckTests(unittest.TestCase):
         self.assertIn("M27_NET=1", out)
         self.assertIn("third-party: AppleIGC", out)
         self.assertIn("experimental build only", out)
+
+    def test_ioreg_parse(self):
+        devs = check.parse(IOREG)
+        self.assertEqual([(d.vendor, d.device) for d in devs],
+                         [(0x8086, 0x29C0), (0x8086, 0x10C9), (0x10EC, 0x8168), (0x8086, 0xA170), (0x1B36, 0x000D)])
+        igb, rtl, audio, xhc = devs[1:]
+        self.assertEqual((igb.cls, igb.rev, igb.subsys), ("020000", 1, 0x11001AF4))
+        self.assertEqual((rtl.cls, rtl.rev, rtl.subsys), ("020000", 0x15, None))
+        self.assertEqual(audio.cls, "040300")
+        self.assertEqual((devs[0].cls, xhc.cls), ("060400", "0c0330"))
+        self.assertEqual([d.attached for d in devs[1:]], ["AppleIGB", "RealtekRTL8111", "none", "XHC"])
+        self.assertEqual(devs[0].attached, "ApplePCIEHostBridge")
+
+    def test_ioreg_report(self):
+        buf = io.StringIO()
+        check.report(check.parse(IOREG), PCI, STATUS, buf)
+        out = buf.getvalue()
+        self.assertIn("attached: AppleIGB", out)
+        self.assertIn("attached: none", out)
+
+    def test_lspci_report_has_no_attached(self):
+        buf = io.StringIO()
+        check.report(check.parse("10ec:8168\n"), PCI, STATUS, buf)
+        self.assertNotIn("attached", buf.getvalue())
 
     def test_malformed_terms_are_skipped(self):
         self.assertEqual(check.terms("zz 0x10ec&0xfffc"), [(0x10EC, 0xFFFC)])

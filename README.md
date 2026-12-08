@@ -42,6 +42,14 @@ lspci -nnv > devices.txt
 
 `lspci -nn` is enough for most devices, but it shows only the class and subclass (for example `[0c03]`). Some Apple personalities match on the full class code (xHCI is `0c0330`, AHCI is `010601`, NVMe is `010802`). `-v` adds the `prog-if` byte, and the `Subsystem:` line gives the subsystem id. Without them, `check.py` reports those matches as "possible" and says what is missing.
 
+macOS (a booted Anathema or real Mac):
+
+```
+ioreg -r -c IOPCIDevice -l -w0 > devices.txt
+```
+
+Besides the ids, this shows which driver actually attached to each device, and `check.py` prints it as an `attached:` line next to the match report.
+
 Windows: Device Manager, open the device, Details tab, property "Hardware Ids". Or in a terminal:
 
 ```
