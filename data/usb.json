@@ -5887,7 +5887,7 @@
    "bundle": "com.apple.driver.usb.cdc",
    "idProduct": 49163,
    "idVendor": 7563,
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleUSBCDCCompositeDevice",
    "kdk": [
     "25G342",
@@ -5913,7 +5913,7 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 110,
    "idVendor": 1041,
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleUSBEthernetControllerAX88178",
    "kdk": [
     "25G342",
@@ -5926,7 +5926,7 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 110,
    "idVendor": 1041,
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleUSBHostCompositeDevice",
    "kdk": [
     "25G342",
@@ -5939,7 +5939,7 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 20565,
    "idVendor": 1293,
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleUSBEthernetControllerAX88178",
    "kdk": [
     "25G342",
@@ -5952,7 +5952,7 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 20565,
    "idVendor": 1293,
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleUSBHostCompositeDevice",
    "kdk": [
     "25G342",
@@ -5965,7 +5965,7 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 2352,
    "idVendor": 1211,
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleUSBEthernetControllerAX88178",
    "kdk": [
     "25G342",
@@ -5978,7 +5978,7 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 2352,
    "idVendor": 1211,
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleUSBHostCompositeDevice",
    "kdk": [
     "25G342",
@@ -5991,7 +5991,7 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 24,
    "idVendor": 5041,
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleUSBEthernetControllerAX88772A",
    "kdk": [
     "25G342",
@@ -6004,7 +6004,7 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 24,
    "idVendor": 5041,
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleUSBHostCompositeDevice",
    "kdk": [
     "25G342",
@@ -6017,7 +6017,7 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 30496,
    "idVendor": 2965,
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleUSBEthernetControllerAX88772A",
    "kdk": [
     "25G342",
@@ -6030,7 +6030,7 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 30496,
    "idVendor": 2965,
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleUSBHostCompositeDevice",
    "kdk": [
     "25G342",
@@ -6043,7 +6043,7 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 30506,
    "idVendor": 2965,
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleUSBEthernetControllerAX88772A",
    "kdk": [
     "25G342",
@@ -6056,7 +6056,7 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 30506,
    "idVendor": 2965,
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleUSBHostCompositeDevice",
    "kdk": [
     "25G342",
@@ -6069,7 +6069,7 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 5122,
    "idVendor": 1452,
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleUSBEthernetControllerAX88772A",
    "kdk": [
     "25G342",
@@ -6082,7 +6082,7 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 5122,
    "idVendor": 1452,
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleUSBHostCompositeDevice",
    "kdk": [
     "25G342",
@@ -6095,7 +6095,7 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 57,
    "idVendor": 5943,
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleUSBEthernetControllerAX88178",
    "kdk": [
     "25G342",
@@ -6108,7 +6108,7 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 57,
    "idVendor": 5943,
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleUSBHostCompositeDevice",
    "kdk": [
     "25G342",
@@ -6121,7 +6121,7 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 6016,
    "idVendor": 2965,
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleUSBEthernetControllerAX88178",
    "kdk": [
     "25G342",
@@ -6134,7 +6134,7 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 6016,
    "idVendor": 2965,
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleUSBHostCompositeDevice",
    "kdk": [
     "25G342",

@@ -21,8 +21,8 @@ com.apple.driver.AppleBCMWLANBusInterfacePCIeMac,80211PCI,AppleBCMWLANBusInterfa
 com.apple.driver.AppleBCMWLANBusInterfacePCIeMac,80211PCI,AppleBCMWLANBusInterfacePCIe,no,25G342,14e4:4425 14e4:4433 14e4:4434 14e4:4464,,0x446414e4 0x442514e4 0x443314e4 0x443414e4,,
 com.apple.driver.AppleCentauriManager,AppleCentauriManagerPCIMatch,AppleCentauriManager,no,25G342 26C5056a,106b:1900,0x1900106b,,,
 com.apple.driver.AppleConvergedPCI,AppleConvergedPCI,AppleConvergedPCI,no,25G342 26C5056a,14e4:5f31 14e4:5f69 14e4:5f71 14e4:5f72 14e4:5f83 14e4:5fa0,0x5fa014e4 0x5f6914e4 0x5f3114e4 0x5f7114e4 0x5f7214e4 0x5f8314e4,,,
-com.apple.driver.AppleEthernetAquantiaAqtion,PCI AQC107 Matching,AppleEthernetAquantiaAqtion107,no,25G342 26C5056a,1d6a:0001 1d6a:07b1 1d6a:80b1 1d6a:87b1 1d6a:88b1 1d6a:89b1 1d6a:91b1 1d6a:92b1 1d6a:d107,,0x00011d6a 0xd1071d6a 0x07b11d6a 0x80b11d6a 0x87b11d6a 0x88b11d6a 0x89b11d6a 0x91b11d6a 0x92b11d6a,,
-com.apple.driver.AppleEthernetAquantiaAqtion,PCI AQC113 Matching,AppleEthernetAquantiaAqtion113,no,25G342 26C5056a,1d6a:00c0 1d6a:04c0 1d6a:34c0 1d6a:93c0 1d6a:94c0,,0x00c01d6a 0x04c01d6a 0x94c01d6a 0x93c01d6a 0x34c01d6a,,
+com.apple.driver.AppleEthernetAquantiaAqtion,PCI AQC107 Matching,AppleEthernetAquantiaAqtion107,net-optin,25G342 26C5056a,1d6a:0001 1d6a:07b1 1d6a:80b1 1d6a:87b1 1d6a:88b1 1d6a:89b1 1d6a:91b1 1d6a:92b1 1d6a:d107,,0x00011d6a 0xd1071d6a 0x07b11d6a 0x80b11d6a 0x87b11d6a 0x88b11d6a 0x89b11d6a 0x91b11d6a 0x92b11d6a,,
+com.apple.driver.AppleEthernetAquantiaAqtion,PCI AQC113 Matching,AppleEthernetAquantiaAqtion113,net-optin,25G342 26C5056a,1d6a:00c0 1d6a:04c0 1d6a:34c0 1d6a:93c0 1d6a:94c0,,0x00c01d6a 0x04c01d6a 0x94c01d6a 0x93c01d6a 0x34c01d6a,,
 com.apple.driver.AppleEthernetMLX5,Mellanox mlx5,AppleEthernetMLX5,no,25G342 26C5056a,,0x000015b3&0x0000ffff,,,0x02000000&0xffffff00
 com.apple.driver.AppleEthernetRL,RTL8125,AppleEthernetRL,net-optin,25G342 26C5056a,,0x812410ec&0xfffcffff,,,0x02000000&0xffffff00
 com.apple.driver.AppleGFXHDA,AMD,AppleGFXHDAEGController,no,25G342,1002:aae0 1002:aaf0 1002:aaf8 1002:ab20 1002:ab28 1002:ab38 1002:abf8,0xAAF81002 0xAAF01002 0xABF81002 0xAB201002 0xAAE01002 0xAB381002 0xAB281002,,,
@@ -90,7 +90,7 @@ com.apple.driver.usb.AppleUSBXHCIPCI,AppleUSBXHCISPT,AppleUSBXHCISPT,default,25G
 com.apple.driver.usb.AppleUSBXHCIPCI,AppleUSBXHCISPTLP,AppleUSBXHCISPTLP,default,25G342,8086:9d2f,,0x9d2f8086,,
 com.apple.driver.usb.AppleUSBXHCIPCI,AppleUSBXHCITR,AppleUSBXHCITR,default,25G342 26C5056a,8086:0b27 8086:15e9 8086:15ec 8086:15f0,,0x15e98086 0x15ec8086 0x15f08086 0x0b278086,,
 com.apple.driver.usb.AppleUSBXHCIPCI,AppleUSBXHCIWPT,AppleUSBXHCIWPT,default,25G342,8086:9cb1,,0x9cb18086,,
-com.apple.iokit.AppleBCM5701Ethernet,PCI Matching,BCM5701Enet,no,25G342 26C5056a,14e4:1682 14e4:1684 14e4:1686 14e4:16b0 14e4:16b4,,0x168414e4 0x16b014e4 0x16b414e4 0x168214e4 0x168614e4,,
+com.apple.iokit.AppleBCM5701Ethernet,PCI Matching,BCM5701Enet,net-optin,25G342 26C5056a,14e4:1682 14e4:1684 14e4:1686 14e4:16b0 14e4:16b4,,0x168414e4 0x16b014e4 0x16b414e4 0x168214e4 0x168614e4,,
 com.apple.iokit.AppleVirtIOBiometrics,AppleVirtIOBiometricsTransport,AppleVirtIOPCITransport,no,25G342 26C5056a,106b:1a0a,,0x1a0a106b&0xFFFFFFFF,,
 com.apple.iokit.AppleVirtIONeuralEngineDevice,AppleVirtIOUtilPCITransport,AppleVirtIOPCITransport,no,25G342 26C5056a,106b:1a02,,0x1a02106b&0xFFFFFFFF,,
 com.apple.iokit.AppleVirtIOStorage,AppleVirtIOUtilPCITransport,AppleVirtIOPCITransport,no,25G342 26C5056a,106b:1a00,,0x1a00106b&0xFFFFFFFF,,

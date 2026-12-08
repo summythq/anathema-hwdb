@@ -43,6 +43,19 @@
       "source": "anathema QEMU boot testing"
     },
     {
+      "id": "usb-cdc-ecm",
+      "title": "USB Ethernet, CDC-ECM class (AppleUSBECM)",
+      "bundles": [
+        "com.apple.driver.usb.cdc",
+        "com.apple.driver.usb.cdc.ecm"
+      ],
+      "in_kc": "net-optin",
+      "qemu": "with M27_NET=1: QEMU usb-net comes up as en1, gets DHCP and the internet works (ping, HTTPS). needs the CDC personalities undeferred in the KC and the netdetect daemon from apply.sh (m27-273 ddb9ea8)",
+      "hardware": "untested. many RTL8153 dongles expose CDC-ECM as a second USB configuration, whether AppleUSBCDC picks it is unknown",
+      "date": "2026-12-07",
+      "source": "anathema QEMU boot testing"
+    },
+    {
       "id": "rtl8125",
       "title": "Realtek RTL8125 family 10ec:8125 (AppleEthernetRL)",
       "ids": [

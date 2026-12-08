@@ -394,7 +394,7 @@
     "1d6a:92b1",
     "1d6a:d107"
    ],
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleEthernetAquantiaAqtion107",
    "kdk": [
     "25G342",
@@ -415,7 +415,7 @@
     "1d6a:93c0",
     "1d6a:94c0"
    ],
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleEthernetAquantiaAqtion113",
    "kdk": [
     "25G342",
@@ -1681,7 +1681,7 @@
     "14e4:16b0",
     "14e4:16b4"
    ],
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "BCM5701Enet",
    "kdk": [
     "25G342",

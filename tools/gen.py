@@ -27,6 +27,10 @@ NET_ROOTS = [
     "com.apple.iokit.IONetworkingFamily",
     "com.apple.driver.AppleVmxnet3Ethernet",
     "com.apple.driver.AppleEthernetRL",
+    "com.apple.driver.usb.cdc.ecm",
+    "com.apple.driver.usb.ethernet.asix",
+    "com.apple.driver.AppleEthernetAquantiaAqtion",
+    "com.apple.iokit.AppleBCM5701Ethernet",
 ]
 PCI_KEYS = ("IOPCIMatch", "IOPCIPrimaryMatch", "IOPCISecondaryMatch", "IOPCIClassMatch")
 
