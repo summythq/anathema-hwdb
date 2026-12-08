@@ -160,10 +160,11 @@
         "com.apple.iokit.IOAudioFamily"
       ],
       "in_kc": "no",
-      "qemu": "not booted yet; links into the kext collection with no new unresolved symbols once its IOMatchDefer personalities are undeferred",
+      "qemu": "with M27_AUDIO=1: QEMU usb-audio plays afplay output to the host. Needs AppleUSBAudio undeferred and the IOUSBHostFamily createIOBuffer fix (m27-273 ed05fcf). Use a USB2 port numbered below 8 in QEMU: the xHCI driver only makes 15 ports",
       "hardware": "untested",
       "date": "2026-12-07",
-      "source": "anathema KC link test"
+      "source": "anathema KC link test",
+      "notes": "opt-in, not in the default kext collection"
     }
   ]
 }
