@@ -1171,7 +1171,7 @@
   {
    "bundle": "com.apple.driver.AppleVirtIO",
    "ids": [],
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleVirtIOPCITransport",
    "kdk": [
     "25G342",
@@ -1188,7 +1188,7 @@
    "ids": [
     "106b:1a0d"
    ],
-   "in_kc": "no",
+   "in_kc": "net-optin",
    "ioclass": "AppleVirtIOPCITransport",
    "kdk": [
     "25G342",

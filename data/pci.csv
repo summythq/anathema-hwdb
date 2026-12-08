@@ -60,8 +60,8 @@ com.apple.driver.AppleThunderboltNHI,"AppleThunderboltNHI,PCI",AppleThunderboltH
 com.apple.driver.AppleThunderboltNHI,"AppleThunderboltNHI,PCI2",AppleThunderboltHALType4,no,25G342 26C5056a,,0x8A008086&0xff00ffff,,,0x08800000&0xffff0000
 com.apple.driver.AppleUIO,AppleUIOPCI_Ethernet,AppleUIOPCI,no,25G342 26C5056a,,,,,0x02000000&0xffffff00
 com.apple.driver.AppleVideoToolboxParavirtualization,AppleVideoToolboxParavirtualization Transport,AppleVirtIOPCITransport,no,25G342 26C5056a,106b:1a03,,0x1a03106b,,
-com.apple.driver.AppleVirtIO,AppleVirtIOPCITransport,AppleVirtIOPCITransport,no,25G342 26C5056a,,,0x00001af4&0x0000FFFF,,
-com.apple.driver.AppleVirtIO,AppleVirtIOSocketPrivateTransport,AppleVirtIOPCITransport,no,25G342 26C5056a,106b:1a0d,,0x1a0d106b,,
+com.apple.driver.AppleVirtIO,AppleVirtIOPCITransport,AppleVirtIOPCITransport,net-optin,25G342 26C5056a,,,0x00001af4&0x0000FFFF,,
+com.apple.driver.AppleVirtIO,AppleVirtIOSocketPrivateTransport,AppleVirtIOPCITransport,net-optin,25G342 26C5056a,106b:1a0d,,0x1a0d106b,,
 com.apple.driver.AppleVirtualGraphics,AppleBochVGAFB,AppleBochVGAFB,no,25G342 26C5056a,1234:1111,,0x11111234&0xFFFFFFFF,,
 com.apple.driver.AppleVirtualGraphics,AppleCirrusGD5446FB,AppleCirrusGD5446FB,no,25G342 26C5056a,,,0x00001013&0x0000FFFF,,
 com.apple.driver.AppleVirtualPlatform,AppleVirtIOUSBPCITransport,AppleVirtIOPCITransport,no,25G342 26C5056a,106b:1a01 106b:1a04,,0x1a01106b 0x1a04106b,,

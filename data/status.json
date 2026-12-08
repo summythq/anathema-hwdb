@@ -165,6 +165,27 @@
       "date": "2026-12-07",
       "source": "anathema KC link test",
       "notes": "opt-in, not in the default kext collection"
+    },
+    {
+      "id": "virtio",
+      "title": "virtio devices in VMs (vendor 1af4: net, sound, block, input)",
+      "bundles": [
+        "com.apple.driver.AppleVirtIO"
+      ],
+      "in_kc": "net-optin",
+      "qemu": "QEMU 10: virtio-net works (DHCP, 16 ms ping, HTTPS, ~31 MB/s); virtio-sound plays as Apple Virtual Sound Device; virtio-blk disk appears as IOMedia; virtio-keyboard and virtio-tablet attach but get no IOHIDEventDriver, so no input",
+      "hardware": "n/a (virtual devices)",
+      "notes": "Apple's own driver, written for its Virtualization framework. Matches every 1af4 device (IOPCIPrimaryMatch 0x00001af4&0x0000FFFF).",
+      "date": "2026-12-08",
+      "source": "anathema QEMU boot testing",
+      "ids": [
+        "1af4:1000",
+        "1af4:1041",
+        "1af4:1001",
+        "1af4:1042",
+        "1af4:1059",
+        "1af4:1052"
+      ]
     }
   ]
 }

@@ -31,6 +31,7 @@ NET_ROOTS = [
     "com.apple.driver.usb.ethernet.asix",
     "com.apple.driver.AppleEthernetAquantiaAqtion",
     "com.apple.iokit.AppleBCM5701Ethernet",
+    "com.apple.driver.AppleVirtIO",
 ]
 PCI_KEYS = ("IOPCIMatch", "IOPCIPrimaryMatch", "IOPCISecondaryMatch", "IOPCIClassMatch")
 
