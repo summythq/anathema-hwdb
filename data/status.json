@@ -37,7 +37,7 @@
         "com.apple.driver.AppleVmxnet3Ethernet"
       ],
       "in_kc": "net-optin",
-      "qemu": "with M27_NET=1: en0 gets DHCP, ping, TCP and HTTP to IP addresses work (needs the NECP fix in apply.sh, m27-273 691298f). system DNS through mDNSResponder hangs until the lockdown-mode loader patch (72ff462, not boot tested yet)",
+      "qemu": "with M27_NET=1: en0 gets DHCP and the internet works (DNS, ping, TCP, HTTP, HTTPS). needs the NECP daemon in apply.sh (m27-273 691298f) and the lockdown-mode loader patch (72ff462)",
       "hardware": "not applicable (virtual NIC)",
       "date": "2026-12-07",
       "source": "anathema QEMU boot testing"
