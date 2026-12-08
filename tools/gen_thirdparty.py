@@ -29,7 +29,7 @@ KNOWN = {
     "com.amdosx.driver.AppleIGB": dict(
         name="AppleIGB", author="ayushere (fork of donatengit, from Shaneee)", license="GPLv2",
         source="https://github.com/ayushere/AppleIGB", stick="experimental",
-        status="the earlier donatengit build hung the guest on QEMU igb after link up; now built from the ayushere fork (bounded IPv6 walk, TX race fix), not boot-tested yet"),
+        status="works on QEMU igb (82576) with our MSI patch: DHCP, 16 ms ping, HTTPS, ~16 MB/s; untested on real I210/I211/I350"),
 }
 
 
