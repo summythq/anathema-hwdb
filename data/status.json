@@ -132,6 +132,14 @@
       "hardware": "untested; the BIOS must use SATA mode AHCI (RAID or Intel RST mode hides the disks)",
       "date": "2026-12-07",
       "source": "anathema QEMU boot testing"
+    },
+    {
+      "id": "wifi",
+      "title": "Wi-Fi (any PCIe card)",
+      "hardware": "effectively none on PCs",
+      "notes": "macOS 27 x86 ships Wi-Fi only through AppleBCMWLANBusInterfacePCIeMac, which matches one id, pci14e4,4425 (Broadcom BCM4378, Apple's own T2-era module). The BCM4360/94360 driver (AirPortBrcmNIC) that Fenvi-style PC cards used is gone from both KDKs, and Intel/Realtek/MediaTek cards have no Apple driver. Use Ethernet or a USB CDC-ECM adapter.",
+      "date": "2026-12-07",
+      "source": "KDK 26C5056a and 25G342 personalities"
     }
   ]
 }
