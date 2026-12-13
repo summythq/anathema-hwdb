@@ -14,10 +14,11 @@
    ],
    "in_kc": "default",
    "qemu": "works with qemu-xhci: USB keyboard, mouse and storage",
-   "hardware": "untested",
+   "hardware": "works on a Dell OptiPlex 9020 (Intel 8-series PCH): the loader takes xHCI/EHCI over from the firmware and routes PCH ports to xHCI, USB keyboard and mouse worked on the ports used. Older pipeline, other controllers untested",
    "notes": "AppleUSBXHCIPCI has a generic class match (0x0c033000) plus a list of specific ids.",
-   "date": "2026-12-07",
-   "source": "anathema QEMU boot testing"
+   "date": "2026-12-13",
+   "source": "hub #541 and #572 (native Dell OptiPlex 9020, i5-4570 Haswell). Older pipeline: predates the zero-Tahoe full4 root and AnathemaFB/GbE/HDA",
+   "result": "works"
   },
   {
    "id": "ps2",
@@ -125,9 +126,10 @@
    ],
    "in_kc": "default",
    "qemu": "works",
-   "hardware": "untested; the BIOS must use SATA mode AHCI (RAID or Intel RST mode hides the disks)",
-   "date": "2026-12-07",
-   "source": "anathema QEMU boot testing"
+   "hardware": "the Dell OptiPlex 9020 booted the stick and ran from its internal SATA disk (older pipeline). The BIOS was reported as RAID mode there, so which storage kext drove it is not recorded. Other controllers untested",
+   "date": "2026-12-13",
+   "source": "hub #541 and #572 (native Dell OptiPlex 9020, i5-4570 Haswell). Older pipeline: predates the zero-Tahoe full4 root and AnathemaFB/GbE/HDA",
+   "result": "works"
   },
   {
    "id": "wifi",
@@ -199,10 +201,11 @@
    ],
    "in_kc": "default",
    "qemu": "AnathemaFB runs on QEMU bochs (anfb boot arg): 1280x800 desktop",
-   "hardware": "untested. No GPU acceleration, software framebuffer only. Intel HD 4600 (Dell OptiPlex 9020) not yet booted",
+   "hardware": "Dell OptiPlex 9020 (Intel HD 4600) showed the login window, menu bar, Dock and desktop natively on the older pipeline: display only, no acceleration, the CPU draws everything (slow). Which framebuffer path that older pipeline used is not recorded, so AnathemaFB itself is untested on hardware",
    "notes": "Any display-class PCI device is offered to AnathemaFB. That does not mean its mode setting works: Intel graphics have their own scanout path, others only keep what the firmware left.",
    "date": "2026-12-13",
-   "source": "anathema drivers branch"
+   "source": "hub #541 and #572 (native Dell OptiPlex 9020, i5-4570 Haswell). Older pipeline: predates the zero-Tahoe full4 root and AnathemaFB/GbE/HDA",
+   "result": "works"
   },
   {
    "id": "gbe",

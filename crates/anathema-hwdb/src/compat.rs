@@ -116,7 +116,7 @@ pub fn build(db: &Db) -> Compat {
         if e.in_kc == InKc::No {
             continue;
         }
-        let result = statuses.iter().find(|s| s.result.is_some() && (s.bundles.iter().any(|b| *b == e.bundle) || e.ids.iter().any(|i| s.ids.contains(i)))).and_then(|s| from_result(s.result.as_deref().unwrap()).map(|v| (v, status_note(s))));
+        let result = statuses.iter().find(|s| s.result.is_some() && e.ids.iter().any(|i| s.ids.contains(i))).and_then(|s| from_result(s.result.as_deref().unwrap()).map(|v| (v, status_note(s))));
         let base = |note: &str| -> (Verdict, String) { result.clone().unwrap_or((Verdict::Untested, note.to_string())) };
         if !e.ids.is_empty() && !is_generic(&e.matcher) {
             let (v, note) = base(kc_note(e.in_kc));
@@ -130,7 +130,12 @@ pub fn build(db: &Db) -> Compat {
                     let Some(class) = class_digits(v, m) else { continue };
                     let st = statuses.iter().find(|s| !s.classes.is_empty() && s.bundles.iter().any(|b| *b == e.bundle) && s.classes.iter().any(|c| c.starts_with(&class) || class.starts_with(c.as_str())));
                     let (verdict, note) = match st {
-                        Some(st) => (st.result.as_deref().and_then(from_result).unwrap_or(Verdict::Untested), status_note(st)),
+                        // one machine proves one machine: a class-wide rule never claims more than `partial`
+                        Some(st) => match st.result.as_deref().and_then(from_result) {
+                            Some(Verdict::Supported) => (Verdict::Partial, format!("verified on one machine only; {}", status_note(st))),
+                            Some(v) => (v, status_note(st)),
+                            None => (Verdict::Untested, status_note(st)),
+                        },
                         None => (Verdict::Untested, format!("generic class match; {}", kc_note(e.in_kc))),
                     };
                     let key = format!("{}|{}", class, e.bundle);

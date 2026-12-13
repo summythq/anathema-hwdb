@@ -9,8 +9,8 @@
   {
    "class": "010601",
    "kext": "com.apple.driver.AppleAHCIPort",
-   "note": "qemu: works; hardware: untested; the BIOS must use SATA mode AHCI (RAID or Intel RST mode hides the disks)",
-   "v": "untested"
+   "note": "verified on one machine only; qemu: works; hardware: the Dell OptiPlex 9020 booted the stick and ran from its internal SATA disk (older pipeline). The BIOS was reported as RAID mode there, so which storage kext drove it is not recorded. Other controllers untested",
+   "v": "partial"
   },
   {
    "class": "010802",
@@ -21,8 +21,8 @@
   {
    "class": "0c0330",
    "kext": "com.apple.driver.usb.AppleUSBXHCIPCI",
-   "note": "qemu: works with qemu-xhci: USB keyboard, mouse and storage; hardware: untested; notes: AppleUSBXHCIPCI has a generic class match (0x0c033000) plus a list of specific ids.",
-   "v": "untested"
+   "note": "verified on one machine only; qemu: works with qemu-xhci: USB keyboard, mouse and storage; hardware: works on a Dell OptiPlex 9020 (Intel 8-series PCH): the loader takes xHCI/EHCI over from the firmware and routes PCH ports to xHCI, USB keyboard and mouse worked on the ports used. Older pipeline, other controllers untested; notes: AppleUSBXHCIPCI has a generic class match (0x0c033000) plus a list of specific ids.",
+   "v": "partial"
   },
   {
    "class": "0c0330",
@@ -51,8 +51,8 @@
   {
    "class": "03",
    "kext": "net.summyt.anathema.fb",
-   "note": "qemu: AnathemaFB runs on QEMU bochs (anfb boot arg): 1280x800 desktop; hardware: untested. No GPU acceleration, software framebuffer only. Intel HD 4600 (Dell OptiPlex 9020) not yet booted; notes: Any display-class PCI device is offered to AnathemaFB. That does not mean its mode setting works: Intel graphics have their own scanout path, others only keep what the firmware left.",
-   "v": "untested"
+   "note": "verified on one machine only; qemu: AnathemaFB runs on QEMU bochs (anfb boot arg): 1280x800 desktop; hardware: Dell OptiPlex 9020 (Intel HD 4600) showed the login window, menu bar, Dock and desktop natively on the older pipeline: display only, no acceleration, the CPU draws everything (slow). Which framebuffer path that older pipeline used is not recorded, so AnathemaFB itself is untested on hardware; notes: Any display-class PCI device is offered to AnathemaFB. That does not mean its mode setting works: Intel graphics have their own scanout path, others only keep what the firmware left.",
+   "v": "partial"
   }
  ],
  "cpu": [
@@ -64,9 +64,9 @@
     70
    ],
    "name": "Intel Haswell (4th gen Core)",
-   "note": "boots to the desktop under QEMU/KVM with a Haswell cpu model; real Haswell hardware (Dell OptiPlex 9020) is being brought up",
+   "note": "a Dell OptiPlex 9020 (i5-4570) booted 27.3 natively to the login window and full desktop (hub #541, #572; older pipeline). Also boots under QEMU/KVM with a Haswell cpu model. Single cpu; SMP is not working yet",
    "vendor": "intel",
-   "verdict": "untested"
+   "verdict": "supported"
   },
   {
    "family": 23,
@@ -106,8 +106,8 @@
   },
   "106b:1a0d": {
    "kext": "com.apple.driver.AppleVirtIO",
-   "note": "qemu: QEMU 10: virtio-net works (DHCP, 16 ms ping, HTTPS, ~31 MB/s); virtio-sound plays as Apple Virtual Sound Device; virtio-blk disk appears as IOMedia; virtio-keyboard and virtio-tablet attach but get no IOHIDEventDriver, so no input; hardware: n/a (virtual devices); notes: Apple's own driver, written for its Virtualization framework. Matches every 1af4 device (IOPCIPrimaryMatch 0x00001af4&0x0000FFFF).",
-   "v": "partial"
+   "note": "kext is only in the network opt-in collection (M27_NET=1); untested on hardware",
+   "v": "untested"
   },
   "106b:2002": {
    "kext": "com.apple.iokit.IONVMeFamily",

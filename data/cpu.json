@@ -2,11 +2,15 @@
  "rules": [
   {
    "family": 6,
-   "models": [60, 69, 70],
+   "models": [
+    60,
+    69,
+    70
+   ],
    "name": "Intel Haswell (4th gen Core)",
-   "note": "boots to the desktop under QEMU/KVM with a Haswell cpu model; real Haswell hardware (Dell OptiPlex 9020) is being brought up",
+   "note": "a Dell OptiPlex 9020 (i5-4570) booted 27.3 natively to the login window and full desktop (hub #541, #572; older pipeline). Also boots under QEMU/KVM with a Haswell cpu model. Single cpu; SMP is not working yet",
    "vendor": "intel",
-   "verdict": "untested"
+   "verdict": "supported"
   },
   {
    "family": 23,

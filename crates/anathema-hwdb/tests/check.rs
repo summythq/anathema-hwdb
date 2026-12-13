@@ -214,16 +214,16 @@ fn compat_matches_the_committed_file() {
 
 #[test]
 fn verdicts_never_overclaim() {
-    // nothing is verified on real hardware yet: no `supported` verdict may appear without a hand-entered result
+    // a class-wide rule is never better than partial, however good one machine's result was
     let c = compat();
-    let has_works = db().status.iter().any(|s| s.result.as_deref() == Some("works"));
-    if !has_works {
-        assert!(c.pci.values().chain(c.usb.values()).chain(c.classes.iter().map(|r| unsafe_entry(r)).collect::<Vec<_>>().iter()).all(|e| e.v != Verdict::Supported));
+    assert!(c.classes.iter().all(|r| r.v != Verdict::Supported));
+    // an exact id is only `supported` when a status entry lists that id with result "works"
+    for (id, e) in &c.pci {
+        if e.v == Verdict::Supported {
+            assert!(db().status.iter().any(|s| s.result.as_deref() == Some("works") && s.ids.contains(id)), "{id}");
+        }
     }
-}
-
-fn unsafe_entry(r: &compat::ClassRule) -> compat::Entry {
-    compat::Entry { kext: r.kext.clone(), note: r.note.clone(), v: r.v }
+    assert!(c.usb.values().all(|e| e.v != Verdict::Supported));
 }
 
 #[test]
@@ -253,7 +253,8 @@ fn class_rules() {
     let c = compat();
     // an xHCI controller no id lists: the generic class match
     let v = c.verdict(&pci(0x1022, 0x149c, Some("0c0330")));
-    assert_eq!(v.verdict, Verdict::Untested);
+    assert_eq!(v.verdict, Verdict::Partial);
+    assert!(v.note.contains("one machine"), "{}", v.note);
     assert_eq!(v.kext.as_deref(), Some("com.apple.driver.usb.AppleUSBXHCIPCI"));
     // a display class device gets the basic framebuffer, not a claim of acceleration
     let v = c.verdict(&pci(0x8086, 0x0412, Some("030000")));
@@ -270,7 +271,7 @@ fn class_rules() {
 fn cpu_and_usb() {
     let c = compat();
     let v = c.verdict(&Detected::Cpu { vendor: "GenuineIntel".into(), family: 6, model: 0x3c, name: None });
-    assert_eq!(v.verdict, Verdict::Untested);
+    assert_eq!(v.verdict, Verdict::Supported); // the Dell OptiPlex 9020 reached the desktop natively
     assert!(v.note.contains("Haswell"));
     let v = c.verdict(&Detected::Cpu { vendor: "AuthenticAMD".into(), family: 25, model: 0x21, name: None });
     assert!(v.note.contains("AMD"));
