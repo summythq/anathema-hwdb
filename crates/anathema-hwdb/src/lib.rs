@@ -9,11 +9,13 @@
 //! device works.
 
 pub mod compat;
+pub mod limits;
 pub mod matching;
 pub mod model;
 pub mod parse;
 pub mod report;
 
 pub use compat::{issue_url, Compat, Detected, MachineInfo, PartKind, PartVerdict, COMPAT_URL, REPO_URL};
+pub use limits::{Limit, Limits, LIMITS_URL};
 pub use matching::Device;
 pub use model::{Db, InKc, Verdict};

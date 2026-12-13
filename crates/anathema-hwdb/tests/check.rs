@@ -239,7 +239,8 @@ fn pci_lookup() {
     // RTL8168: only the third-party driver on the opt-in stick, nothing Apple
     let v = c.verdict(&pci(0x10ec, 0x8168, Some("020000")));
     assert_eq!(v.verdict, Verdict::Untested);
-    assert!(v.note.contains("RealtekRTL8111"), "{}", v.note);
+    assert!(v.detail.contains("RealtekRTL8111"), "{}", v.detail);
+    assert!(v.note.contains("switched off"), "{}", v.note);
     // an experimental-only driver is not support
     assert_eq!(c.verdict(&pci(0x8086, 0x15f3, None)).verdict, Verdict::Unsupported);
     // unknown id, unknown class
@@ -254,15 +255,16 @@ fn class_rules() {
     // an xHCI controller no id lists: the generic class match
     let v = c.verdict(&pci(0x1022, 0x149c, Some("0c0330")));
     assert_eq!(v.verdict, Verdict::Partial);
-    assert!(v.note.contains("one machine"), "{}", v.note);
+    assert!(v.note.contains("not widely tested") || v.note.contains("worked on a PC like yours"), "{}", v.note);
+    assert!(v.detail.contains("one machine"), "{}", v.detail);
     assert_eq!(v.kext.as_deref(), Some("com.apple.driver.usb.AppleUSBXHCIPCI"));
     // a display class device gets the basic framebuffer, not a claim of acceleration
     let v = c.verdict(&pci(0x8086, 0x0412, Some("030000")));
     assert_eq!(v.kext.as_deref(), Some("net.summyt.anathema.fb"));
-    assert!(v.note.contains("no acceleration"), "{}", v.note);
+    assert!(v.note.contains("no graphics acceleration"), "{}", v.note);
     // class only partly known: still offered, but flagged
     let v = c.verdict(&pci(0x1022, 0x149c, Some("0c03")));
-    assert!(v.note.contains("partly known"), "{}", v.note);
+    assert!(v.detail.contains("partly known"), "{}", v.detail);
     // HD audio
     assert_eq!(c.verdict(&pci(0x8086, 0x8c20, Some("040300"))).kext.as_deref(), Some("net.summyt.anathema.hda"));
 }
@@ -272,14 +274,15 @@ fn cpu_and_usb() {
     let c = compat();
     let v = c.verdict(&Detected::Cpu { vendor: "GenuineIntel".into(), family: 6, model: 0x3c, name: None });
     assert_eq!(v.verdict, Verdict::Supported); // the Dell OptiPlex 9020 reached the desktop natively
-    assert!(v.note.contains("Haswell"));
+    assert!(v.note.contains("processor is supported"));
+    assert!(v.detail.contains("Haswell"));
     let v = c.verdict(&Detected::Cpu { vendor: "AuthenticAMD".into(), family: 25, model: 0x21, name: None });
     assert!(v.note.contains("AMD"));
     let v = c.verdict(&Detected::Cpu { vendor: "GenuineIntel".into(), family: 15, model: 1, name: None });
-    assert!(v.note.contains("not in the database"));
+    assert!(v.detail.contains("not in the database"));
     let v = c.verdict(&Detected::Usb { vid: 0x1234, pid: 0x5678, name: None });
     assert_eq!(v.verdict, Verdict::Untested);
-    assert!(v.note.contains("class drivers"));
+    assert!(v.detail.contains("class drivers"));
 }
 
 #[test]
@@ -305,4 +308,15 @@ fn issue_url_stays_short() {
     let parts = c.verdicts(&devs);
     let url = compat::issue_url(compat::REPO_URL, &MachineInfo::default(), &parts);
     assert!(url.len() <= 7000, "{}", url.len());
+}
+
+#[test]
+fn notes_are_plain_words() {
+    let c = compat();
+    let all = c.pci.values().map(|e| &e.note).chain(c.usb.values().map(|e| &e.note)).chain(c.classes.iter().map(|r| &r.note)).chain(c.cpu.iter().map(|r| &r.note));
+    for n in all {
+        for bad in ["qemu", "kext", "xHCI", "AHCI", "framebuffer", "0x", "com.apple", "net.summyt", "hub #"] {
+            assert!(!n.to_ascii_lowercase().contains(&bad.to_ascii_lowercase()), "{bad} in note: {n}");
+        }
+    }
 }

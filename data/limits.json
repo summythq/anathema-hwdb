@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "limits": [
+    { "text": "No graphics acceleration", "detail": "The desktop is drawn by the processor, so it is slower than on a Mac." },
+    { "text": "No Wi-Fi or Bluetooth" },
+    { "text": "Most Ethernet ports do not work yet", "detail": "Only a few network chips have a driver, and it is off in this release." },
+    { "text": "No sound on real PCs yet" },
+    { "text": "Spotlight search and text-to-speech do not work yet" },
+    { "text": "Apple Account services do not work", "detail": "That includes iCloud, the App Store and iMessage." }
+  ]
+}

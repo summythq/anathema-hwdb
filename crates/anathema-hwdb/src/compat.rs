@@ -17,7 +17,11 @@ pub const REPO_URL: &str = "https://github.com/summythq/anathema-hwdb";
 pub struct Entry {
     /// the kext (bundle id) that would drive it, if any
     pub kext: Option<String>,
+    /// what it means for a person, in plain words
     pub note: String,
+    /// the technical story (kexts, qemu, ids), shown under Details
+    #[serde(default, skip_serializing_if = "String::is_empty")]
+    pub detail: String,
     pub v: Verdict,
 }
 
@@ -27,6 +31,8 @@ pub struct ClassRule {
     pub class: String,
     pub kext: Option<String>,
     pub note: String,
+    #[serde(default, skip_serializing_if = "String::is_empty")]
+    pub detail: String,
     pub v: Verdict,
 }
 
@@ -77,6 +83,36 @@ fn status_note(s: &Status) -> String {
     parts.join("; ")
 }
 
+/// The sentence a person reads for a verdict. Technical text never goes here: it is the entry's `detail`.
+pub fn plain(v: Verdict, kext: Option<&str>, technical: &str) -> String {
+    let k = kext.unwrap_or("");
+    let s = match (v, k) {
+        (Verdict::Partial, k) if k.ends_with(".fb") => "Shows the desktop, but there is no graphics acceleration yet",
+        (_, k) if k.ends_with(".hda") => "No sound on real hardware yet",
+        (Verdict::Partial, k) if k.contains("XHCI") => "Keyboard and mouse worked on a PC like yours. Some USB ports may not work",
+        (Verdict::Supported, k) if k.contains("XHCI") => "USB works",
+        (Verdict::Partial, k) if k.contains("AHCI") => "Works on at least one PC like yours, not widely tested",
+        (Verdict::Untested, _) if technical.contains("third-party") => "A driver exists but is switched off in this release",
+        (Verdict::Unsupported, _) if technical.contains("third-party") => "Not available in this release yet",
+        (Verdict::Supported, _) => "Works",
+        (Verdict::Partial, _) => "Works, with some limits",
+        (Verdict::Untested, _) => "Not tested on real hardware yet",
+        (Verdict::Unsupported, _) => "Not supported yet",
+    };
+    s.to_string()
+}
+
+fn plain_cpu(r: &CpuRule) -> String {
+    match r.verdict {
+        Verdict::Supported if r.detail.contains("Single cpu") => "Your processor is supported. It runs on one core for now".into(),
+        Verdict::Supported => "Your processor is supported".into(),
+        Verdict::Partial => "Your processor mostly works".into(),
+        Verdict::Untested if norm_vendor(&r.vendor) == "amd" => "Should work, but no AMD PC has been tested yet".into(),
+        Verdict::Untested => "Not tested yet".into(),
+        Verdict::Unsupported => "Your processor is too old for macOS 27".into(),
+    }
+}
+
 fn kc_note(k: InKc) -> &'static str {
     match k {
         InKc::Default => "kext is in the default kernel collection; untested on hardware",
@@ -121,7 +157,7 @@ pub fn build(db: &Db) -> Compat {
         if !e.ids.is_empty() && !is_generic(&e.matcher) {
             let (v, note) = base(kc_note(e.in_kc));
             for id in &e.ids {
-                better(&mut pci, id.clone(), Entry { kext: Some(e.bundle.clone()), note: note.clone(), v });
+                better(&mut pci, id.clone(), Entry { kext: Some(e.bundle.clone()), note: plain(v, Some(&e.bundle), &note), detail: note.clone(), v });
             }
         }
         if let Some(s) = e.matcher.get("IOPCIClassMatch") {
@@ -139,7 +175,7 @@ pub fn build(db: &Db) -> Compat {
                         None => (Verdict::Untested, format!("generic class match; {}", kc_note(e.in_kc))),
                     };
                     let key = format!("{}|{}", class, e.bundle);
-                    classes.entry(key).or_insert(ClassRule { class, kext: Some(e.bundle.clone()), note, v: verdict });
+                    classes.entry(key).or_insert(ClassRule { class, kext: Some(e.bundle.clone()), note: plain(verdict, Some(&e.bundle), &note), detail: note, v: verdict });
                 }
             }
         }
@@ -153,14 +189,15 @@ pub fn build(db: &Db) -> Compat {
             } else {
                 (Verdict::Unsupported, format!("third-party {} builds, but only in the experimental build, not on any stick; {}", t.name, t.status))
             };
-            better(&mut pci, id.clone(), Entry { kext: Some(t.bundle.clone()), note, v });
+            better(&mut pci, id.clone(), Entry { kext: Some(t.bundle.clone()), note: plain(v, Some(&t.bundle), &note), detail: note, v });
         }
     }
     // hand-entered results on ids that no kext claims (virtual devices that a driver outside the KDK serves, known failures)
     for s in statuses {
         if let Some(v) = s.result.as_deref().and_then(from_result) {
             for id in &s.ids {
-                better(&mut pci, id.clone(), Entry { kext: s.bundles.first().cloned(), note: status_note(s), v });
+                let tech = status_note(s);
+                better(&mut pci, id.clone(), Entry { kext: s.bundles.first().cloned(), note: plain(v, s.bundles.first().map(|b| b.as_str()), &tech), detail: tech, v });
             }
         }
     }
@@ -185,7 +222,7 @@ pub fn build(db: &Db) -> Compat {
             continue;
         }
         for p in pids {
-            better(&mut usb, format!("{:04x}:{:04x}", vid, p), Entry { kext: bundle.map(String::from), note: kc_note(kc).to_string(), v: Verdict::Untested });
+            better(&mut usb, format!("{:04x}:{:04x}", vid, p), Entry { kext: bundle.map(String::from), note: plain(Verdict::Untested, bundle, ""), detail: kc_note(kc).to_string(), v: Verdict::Untested });
         }
     }
 
@@ -194,7 +231,7 @@ pub fn build(db: &Db) -> Compat {
 
     Compat {
         classes,
-        cpu: db.cpu.clone(),
+        cpu: db.cpu.iter().cloned().map(|mut r| { r.detail = std::mem::take(&mut r.note); r.note = plain_cpu(&r); r }).collect(),
         meta: CompatMeta {
             kdk: db.pci.meta.kdks.join(","),
             note: "verdicts: supported = verified on real hardware, partial = works with caveats, untested = a driver is in the kernel collection but nothing is verified, unsupported = nothing drives it. A kext matching does not mean it works.".into(),
@@ -227,13 +264,16 @@ pub struct PartVerdict {
     pub kext: Option<String>,
     pub kind: PartKind,
     pub name: String,
+    /// plain outcome for a person
     pub note: String,
+    /// technical detail, for a Details disclosure and the hardware issue
+    pub detail: String,
     pub verdict: Verdict,
 }
 
 fn best_class(it: Vec<&ClassRule>) -> Option<&ClassRule> {
     let len = it.iter().map(|r| r.class.len()).max()?;
-    it.into_iter().filter(|r| r.class.len() == len).max_by_key(|r| (rank(r.v), !r.note.starts_with("generic class match")))
+    it.into_iter().filter(|r| r.class.len() == len).max_by_key(|r| (rank(r.v), !r.detail.starts_with("generic class match")))
 }
 
 fn norm_vendor(v: &str) -> &'static str {
@@ -269,26 +309,27 @@ impl Compat {
                 let name = name.clone().unwrap_or_default();
                 let hit = full.as_ref().and_then(|k| self.pci.get(k)).or_else(|| self.pci.get(&id));
                 if let Some(e) = hit {
-                    return PartVerdict { id, kext: e.kext.clone(), kind: PartKind::Pci, name, note: e.note.clone(), verdict: e.v };
+                    return PartVerdict { id, kext: e.kext.clone(), kind: PartKind::Pci, name, note: e.note.clone(), detail: e.detail.clone(), verdict: e.v };
                 }
                 if let Some(r) = class.as_deref().and_then(|c| self.pci_class(c)) {
                     let partial = class.as_deref().is_some_and(|c| c.len() < r.class.len());
-                    let note = if partial { format!("{} (class code only partly known, may not apply)", r.note) } else { r.note.clone() };
-                    return PartVerdict { id, kext: r.kext.clone(), kind: PartKind::Pci, name, note, verdict: r.v };
+                    let detail = if partial { format!("{} (class code only partly known, may not apply)", r.detail) } else { r.detail.clone() };
+                    return PartVerdict { id, kext: r.kext.clone(), kind: PartKind::Pci, name, note: r.note.clone(), detail, verdict: r.v };
                 }
-                PartVerdict { id, kext: None, kind: PartKind::Pci, name, note: "no kext in Anathema's kernel collection matches this device".into(), verdict: Verdict::Unsupported }
+                PartVerdict { id, kext: None, kind: PartKind::Pci, name, note: "Not supported yet".into(), detail: "no kext in Anathema's kernel collection matches this device".into(), verdict: Verdict::Unsupported }
             }
             Detected::Usb { vid, pid, name } => {
                 let id = format!("{:04x}:{:04x}", vid, pid);
                 let name = name.clone().unwrap_or_default();
                 match self.usb.get(&id) {
-                    Some(e) => PartVerdict { id, kext: e.kext.clone(), kind: PartKind::Usb, name, note: e.note.clone(), verdict: e.v },
+                    Some(e) => PartVerdict { id, kext: e.kext.clone(), kind: PartKind::Usb, name, note: e.note.clone(), detail: e.detail.clone(), verdict: e.v },
                     None => PartVerdict {
                         id,
                         kext: None,
                         kind: PartKind::Usb,
                         name,
-                        note: "no vid:pid entry; the class drivers in the collection (HID, hub, mass storage) may still bind it".into(),
+                        note: "Basic USB devices such as keyboards, mice and sticks usually work".into(),
+                        detail: "no vid:pid entry; the class drivers in the collection (HID, hub, mass storage) may still bind it".into(),
                         verdict: Verdict::Untested,
                     },
                 }
@@ -298,8 +339,8 @@ impl Compat {
                 let name = name.clone().unwrap_or_default();
                 let rule = self.cpu.iter().find(|r| norm_vendor(&r.vendor) == norm_vendor(vendor) && r.family == *family && (r.models.is_empty() || r.models.contains(model)));
                 match rule {
-                    Some(r) => PartVerdict { id, kext: None, kind: PartKind::Cpu, name: if name.is_empty() { r.name.clone() } else { name }, note: r.note.clone(), verdict: r.verdict },
-                    None => PartVerdict { id, kext: None, kind: PartKind::Cpu, name, note: "this cpu family and model are not in the database".into(), verdict: Verdict::Untested },
+                    Some(r) => PartVerdict { id, kext: None, kind: PartKind::Cpu, name: if name.is_empty() { r.name.clone() } else { name }, note: r.note.clone(), detail: r.detail.clone(), verdict: r.verdict },
+                    None => PartVerdict { id, kext: None, kind: PartKind::Cpu, name, note: "Not tested yet".into(), detail: "this cpu family and model are not in the database".into(), verdict: Verdict::Untested },
                 }
             }
         }

@@ -133,6 +133,9 @@ pub struct CpuRule {
     pub models: Vec<u32>,
     pub name: String,
     pub note: String,
+    /// technical detail (set when compat.json is built: the data file's own note moves here)
+    #[serde(default, skip_serializing_if = "String::is_empty")]
+    pub detail: String,
     pub vendor: String,
     pub verdict: Verdict,
 }
