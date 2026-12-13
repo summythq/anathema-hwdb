@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+members = ["crates/anathema-hwdb", "crates/hwdb"]
+
+[profile.release]
+opt-level = "s"
+lto = true

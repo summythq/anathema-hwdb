@@ -1,0 +1,30 @@
+{
+ "rules": [
+  {
+   "family": 6,
+   "models": [
+    60,
+    69,
+    70
+   ],
+   "name": "Intel Haswell (4th gen Core)",
+   "note": "a Dell OptiPlex 9020 (i5-4570) booted 27.3 natively to the login window and full desktop (hub #541, #572; older pipeline). Also boots under QEMU/KVM with a Haswell cpu model. Single cpu; SMP is not working yet",
+   "vendor": "intel",
+   "verdict": "supported"
+  },
+  {
+   "family": 23,
+   "name": "AMD Zen / Zen+ / Zen 2",
+   "note": "AMD is supported by design (no Intel-only paths in the kernel, kernel collection or loader), but no AMD machine has booted yet",
+   "vendor": "amd",
+   "verdict": "untested"
+  },
+  {
+   "family": 25,
+   "name": "AMD Zen 3 / Zen 4",
+   "note": "AMD is supported by design (no Intel-only paths in the kernel, kernel collection or loader), but no AMD machine has booted yet",
+   "vendor": "amd",
+   "verdict": "untested"
+  }
+ ]
+}
