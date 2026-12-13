@@ -206,7 +206,7 @@ fn pci(v: u16, d: u16, class: Option<&str>) -> Detected {
 
 #[test]
 fn compat_matches_the_committed_file() {
-    let committed = std::fs::read_to_string(concat!(env!("CARGO_MANIFEST_DIR"), "/../../data/compat.json")).unwrap();
+    let committed = std::fs::read_to_string(concat!(env!("CARGO_MANIFEST_DIR"), "/../../data/compat.json")).unwrap().replace("\r\n", "\n");
     let rebuilt = anathema_hwdb::model::to_json(&compat());
     assert!(committed == rebuilt, "data/compat.json is stale: run `hwdb compat`");
     assert!(compat::Compat::from_json(&committed).is_ok());
