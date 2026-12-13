@@ -259,7 +259,7 @@ fn class_rules() {
     // a display class device gets the basic framebuffer, not a claim of acceleration
     let v = c.verdict(&pci(0x8086, 0x0412, Some("030000")));
     assert_eq!(v.kext.as_deref(), Some("net.summyt.anathema.fb"));
-    assert!(v.note.contains("No GPU acceleration"), "{}", v.note);
+    assert!(v.note.contains("no acceleration"), "{}", v.note);
     // class only partly known: still offered, but flagged
     let v = c.verdict(&pci(0x1022, 0x149c, Some("0c03")));
     assert!(v.note.contains("partly known"), "{}", v.note);
