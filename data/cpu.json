@@ -1,0 +1,26 @@
+{
+ "rules": [
+  {
+   "family": 6,
+   "models": [60, 69, 70],
+   "name": "Intel Haswell (4th gen Core)",
+   "note": "boots to the desktop under QEMU/KVM with a Haswell cpu model; real Haswell hardware (Dell OptiPlex 9020) is being brought up",
+   "vendor": "intel",
+   "verdict": "untested"
+  },
+  {
+   "family": 23,
+   "name": "AMD Zen / Zen+ / Zen 2",
+   "note": "AMD is supported by design (no Intel-only paths in the kernel, kernel collection or loader), but no AMD machine has booted yet",
+   "vendor": "amd",
+   "verdict": "untested"
+  },
+  {
+   "family": 25,
+   "name": "AMD Zen 3 / Zen 4",
+   "note": "AMD is supported by design (no Intel-only paths in the kernel, kernel collection or loader), but no AMD machine has booted yet",
+   "vendor": "amd",
+   "verdict": "untested"
+  }
+ ]
+}

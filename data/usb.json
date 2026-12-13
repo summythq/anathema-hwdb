@@ -8,7 +8,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "GenesysUSB30Hubs",
@@ -22,7 +21,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "GenesysUSB30Hub-GL3520",
@@ -39,7 +37,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "ViaVL210Hubs",
@@ -72,7 +69,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBEthernetHostAQM",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBEthernetHost",
@@ -89,7 +85,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBEthernetHostAQM",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBEthernetHost2",
@@ -103,7 +98,6 @@
    "in_kc": "no",
    "ioclass": "AppleIRController",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIRController",
@@ -117,7 +111,6 @@
    "in_kc": "no",
    "ioclass": "AppleIRController",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIRController3",
@@ -131,7 +124,6 @@
    "in_kc": "no",
    "ioclass": "AppleIRController",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIRController4",
@@ -145,7 +137,6 @@
    "in_kc": "no",
    "ioclass": "AppleIRController",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIRController5",
@@ -159,7 +150,6 @@
    "in_kc": "no",
    "ioclass": "AppleIRController",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIRController6",
@@ -173,7 +163,6 @@
    "in_kc": "no",
    "ioclass": "AppleIRController",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIRController2",
@@ -187,7 +176,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleMicrotechMiiZip100Driver",
@@ -201,7 +189,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIOmega_EGo_USB30",
@@ -215,7 +202,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageUASDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleLacie_FastKey_USB30",
@@ -228,7 +214,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "IOUSBHostInterface-Valeria",
@@ -254,7 +239,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple-BLTH",
@@ -268,7 +252,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Optelec_Alva_BC640",
@@ -282,7 +265,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Bretford Cart 4-port",
@@ -296,7 +278,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBHub37149v1",
@@ -313,24 +294,10 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBHub37151v1",
    "provider": "IOUSBHostDevice"
-  },
-  {
-   "bcdDevice": 1049,
-   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
-   "idProduct": 34055,
-   "idVendor": 1452,
-   "in_kc": "default",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "Built-in iSight5-0x419",
-   "provider": "IOUSBDevice"
   },
   {
    "bcdDevice": 1061,
@@ -340,7 +307,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSB20Hub_32789",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSB20Hub_32789",
@@ -354,7 +320,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSB20Hub_32789_merge",
@@ -368,7 +333,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBTDM_AR_DenyGen2",
@@ -382,7 +346,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "MacPro6_1 BRCM20702B0 Hub",
@@ -396,49 +359,9 @@
    "in_kc": "no",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBTDM_TR_DenyGen2",
-   "provider": "IOUSBHostDevice"
-  },
-  {
-   "bcdDevice": 257,
-   "bundle": "com.apple.driver.usb.AppleUSBiBridge",
-   "idProduct": 34304,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iBridge1,1 Display IOUSBInterface",
-   "provider": "IOUSBInterface"
-  },
-  {
-   "bcdDevice": 257,
-   "bundle": "com.apple.driver.usb.AppleUSBiBridge",
-   "idProduct": 34304,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iBridge1,1 IOUSBDevice",
-   "provider": "IOUSBDevice"
-  },
-  {
-   "bcdDevice": 257,
-   "bundle": "com.apple.driver.usb.AppleUSBiBridge",
-   "idProduct": 34304,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBiBridge",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iBridge1,1 Driver",
    "provider": "IOUSBHostDevice"
   },
   {
@@ -449,7 +372,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Buffalo_1041_566",
@@ -463,63 +385,10 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBHub37152v307",
    "provider": "IOUSBHostDevice"
-  },
-  {
-   "bcdDevice": 32805,
-   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
-   "idProduct": 34064,
-   "idVendor": 1452,
-   "in_kc": "default",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "FaceTime HD Camera-0x8510",
-   "provider": "IOUSBDevice"
-  },
-  {
-   "bcdDevice": 513,
-   "bundle": "com.apple.driver.usb.AppleUSBiBridge",
-   "idProduct": 33538,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iBridge2,1 Display IOUSBHostDevice",
-   "provider": "IOUSBHostDevice"
-  },
-  {
-   "bcdDevice": 513,
-   "bundle": "com.apple.driver.usb.AppleUSBiBridge",
-   "idProduct": 33538,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iBridge2,1 Display IOUSBInterface",
-   "provider": "IOUSBInterface"
-  },
-  {
-   "bcdDevice": 537,
-   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
-   "idProduct": 34050,
-   "idVendor": 1452,
-   "in_kc": "default",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "Built-in iSight2 - 0x219",
-   "provider": "IOUSBDevice"
   },
   {
    "bcdDevice": 537,
@@ -529,23 +398,9 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "DisplayiSight - 0x219",
-   "provider": "IOUSBDevice"
-  },
-  {
-   "bcdDevice": 793,
-   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
-   "idProduct": 34053,
-   "idVendor": 1452,
-   "in_kc": "default",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "Built-in iSight3 - 0x319",
    "provider": "IOUSBDevice"
   },
   {
@@ -555,7 +410,6 @@
    "in_kc": "no",
    "ioclass": "AppleEmbeddedUSBDeviceSupport",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleEmbeddedUSBDeviceSupport",
@@ -568,7 +422,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleEmbeddedUSBCardReader",
@@ -581,166 +434,9 @@
    "in_kc": "no",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleEmbeddedUSBCardReaderPrototype",
-   "provider": "IOUSBHostDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
-   "idProduct": 4646,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iOSDFU0-Merge",
-   "provider": "IOUSBHostDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
-   "idProduct": 4646,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "IOService",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iOSDFU0-AppleEmbeddedUSBDevice",
-   "provider": "AppleEmbeddedUSBDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
-   "idProduct": 4646,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "IOService",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iOSDFU0-IOUSBHostDevice",
-   "provider": "IOUSBHostDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
-   "idProduct": 4647,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iOSDFU1-Merge",
-   "provider": "IOUSBHostDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
-   "idProduct": 4647,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "IOService",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iOSDFU1-AppleEmbeddedUSBDevice",
-   "provider": "AppleEmbeddedUSBDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
-   "idProduct": 4647,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "IOService",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iOSDFU1-IOUSBHostDevice",
-   "provider": "IOUSBHostDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
-   "idProduct": 4648,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iOSDFU2-Merge",
-   "provider": "IOUSBHostDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
-   "idProduct": 4648,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "IOService",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iOSDFU2-AppleEmbeddedUSBDevice",
-   "provider": "AppleEmbeddedUSBDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
-   "idProduct": 4648,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "IOService",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iOSDFU2-IOUSBHostDevice",
-   "provider": "IOUSBHostDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
-   "idProduct": 4649,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iOSDFU3-Merge",
-   "provider": "IOUSBHostDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
-   "idProduct": 4649,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "IOService",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iOSDFU3-AppleEmbeddedUSBDevice",
-   "provider": "AppleEmbeddedUSBDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
-   "idProduct": 4649,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "IOService",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iOSDFU3-IOUSBHostDevice",
-   "provider": "IOUSBHostDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleEmbeddedUSBHost",
-   "idProduct": 4737,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iOSRecovery-Merge",
    "provider": "IOUSBHostDevice"
   },
   {
@@ -779,7 +475,6 @@
    "in_kc": "no",
    "ioclass": "AppleIRController",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIRController-composite",
@@ -792,7 +487,6 @@
    "in_kc": "no",
    "ioclass": "AppleIRController",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIRController4-composite",
@@ -805,7 +499,6 @@
    "in_kc": "no",
    "ioclass": "AppleIRController",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIRController2-composite",
@@ -820,7 +513,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBTopCaseHIDDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBTopCaseHIDDriver Trackpad - DM - TopCase - 613",
@@ -835,7 +527,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBTopCaseHIDDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBTopCaseHIDDriver Trackpad - MT - TopCase - 613",
@@ -850,7 +541,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBTopCaseHIDDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBTopCaseHIDDriver Trackpad - TopCase - 613",
@@ -865,7 +555,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBTopCaseHIDDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBTopCaseHIDDriver Mouse - DM - TopCase - 617",
@@ -880,7 +569,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBTopCaseHIDDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBTopCaseHIDDriver Mouse - TopCase - 617",
@@ -895,7 +583,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBTopCaseHIDDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBTopCaseHIDDriver Mouse - DM - TopCase - 803",
@@ -910,7 +597,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBTopCaseHIDDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBTopCaseHIDDriver Mouse - TopCase - 803",
@@ -925,7 +611,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBTopCaseHIDDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBTopCaseHIDDriver Trackpad - DM - TopCase - 804",
@@ -940,7 +625,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBTopCaseHIDDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBTopCaseHIDDriver Trackpad - MT - TopCase - 804",
@@ -955,307 +639,10 @@
    "in_kc": "no",
    "ioclass": "AppleUSBTopCaseHIDDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBTopCaseHIDDriver Trackpad - TopCase - 804",
    "provider": "IOUSBHostInterface"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342",
-    "26C5056a"
-   ],
-   "personality": "AppleUserHIDDevice - USB Bulk - TopCase - 666",
-   "provider": "AppleUserHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342",
-    "26C5056a"
-   ],
-   "personality": "AppleUserHIDDevice - USB Bulk - TopCase - 671",
-   "provider": "AppleUserHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342",
-    "26C5056a"
-   ],
-   "personality": "AppleUserHIDDevice - USB Bulk - TopCase - 801",
-   "provider": "AppleUserHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342",
-    "26C5056a"
-   ],
-   "personality": "AppleUserHIDDevice - USB Bulk - TopCase - 802",
-   "provider": "AppleUserHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342",
-    "26C5056a"
-   ],
-   "personality": "AppleUserHIDDevice Keyboard - DM - TopCase - 666",
-   "provider": "AppleUserHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342",
-    "26C5056a"
-   ],
-   "personality": "AppleUserHIDDevice Keyboard - DM - TopCase - 668",
-   "provider": "AppleUserHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342",
-    "26C5056a"
-   ],
-   "personality": "AppleUserHIDDevice Keyboard - DM - TopCase - 671",
-   "provider": "AppleUserHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342",
-    "26C5056a"
-   ],
-   "personality": "AppleUserHIDDevice Keyboard - DM - TopCase - 800",
-   "provider": "AppleUserHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342",
-    "26C5056a"
-   ],
-   "personality": "AppleUserHIDDevice Keyboard - DM - TopCase - 801",
-   "provider": "AppleUserHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342",
-    "26C5056a"
-   ],
-   "personality": "AppleUserHIDDevice Keyboard - DM - TopCase - 802",
-   "provider": "AppleUserHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "AppleUserHIDDevice - DM - MacBookAir8,1",
-   "provider": "AppleUserHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "AppleUserHIDDevice - DM - MacBookPro15,1",
-   "provider": "AppleUserHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "AppleUserHIDDevice - DM - MacBookPro15,2",
-   "provider": "AppleUserHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "AppleUserHIDDevice - DM - MacBookPro15,4",
-   "provider": "AppleUserHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "AppleUserHIDDevice - DM - TopCase - 638",
-   "provider": "AppleUserHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "AppleUserHIDDevice - DM - TopCase - 639",
-   "provider": "AppleUserHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "AppleUserHIDDevice - DM - TopCase - 640",
-   "provider": "AppleUserHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "AppleUserHIDDevice - DM - TopCase - 832",
-   "provider": "AppleUserHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "IOUSBHostHIDDevice - DM - MacBookAir8,1",
-   "provider": "IOUSBHostHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "IOUSBHostHIDDevice - DM - MacBookPro15,1",
-   "provider": "IOUSBHostHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "IOUSBHostHIDDevice - DM - MacBookPro15,2",
-   "provider": "IOUSBHostHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "IOUSBHostHIDDevice - DM - MacBookPro15,4",
-   "provider": "IOUSBHostHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "IOUSBHostHIDDevice - DM - TopCase - 638",
-   "provider": "IOUSBHostHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "IOUSBHostHIDDevice - DM - TopCase - 639",
-   "provider": "IOUSBHostHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "IOUSBHostHIDDevice - DM - TopCase - 640",
-   "provider": "IOUSBHostHIDDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "IOUSBHostHIDDevice - DM - TopCase - 832",
-   "provider": "IOUSBHostHIDDevice"
   },
   {
    "bundle": "com.apple.driver.AppleTopCaseDriverV2",
@@ -1298,6 +685,116 @@
    "kdk": [
     "26C5056a"
    ],
+   "personality": "AppleUserHIDDevice - USB Bulk - TopCase - 666",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice - USB Bulk - TopCase - 671",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice - USB Bulk - TopCase - 801",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice - USB Bulk - TopCase - 802",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice Keyboard - DM - TopCase - 666",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice Keyboard - DM - TopCase - 668",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice Keyboard - DM - TopCase - 671",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice Keyboard - DM - TopCase - 800",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice Keyboard - DM - TopCase - 801",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
+   "personality": "AppleUserHIDDevice Keyboard - DM - TopCase - 802",
+   "provider": "AppleUserHIDDevice"
+  },
+  {
+   "bundle": "com.apple.driver.AppleTopCaseDriverV2",
+   "idVendor": 1452,
+   "in_kc": "no",
+   "ioclass": "AppleUSBHostMergeProperties",
+   "kdk": [
+    "26C5056a"
+   ],
    "personality": "IOUSBHostHIDDevice - DM - TopCase - 835_634",
    "provider": "IOUSBHostHIDDevice"
   },
@@ -1330,7 +827,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple LED Display Audio",
@@ -1343,7 +839,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBTrinityAudioDevice",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBTrinityAudioControl",
@@ -1356,7 +851,6 @@
    "in_kc": "no",
    "ioclass": "IOService",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "InterfaceDriver",
@@ -1369,7 +863,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "USB-C Earpods",
@@ -1382,7 +875,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple Studio Display",
@@ -1400,7 +892,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "LG LED Display Audio",
@@ -1416,7 +907,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple LED Display Audio #2",
@@ -1429,7 +919,6 @@
    "in_kc": "no",
    "ioclass": "com_apple_driver_AppleUSBCardReaderDriverNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple_Internal_SD_Card_Reader_1_00_Driver_Nub",
@@ -1442,7 +931,6 @@
    "in_kc": "no",
    "ioclass": "com_apple_driver_AppleUSBCardReaderInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple_Internal_SD_Card_Reader_1_00_Interface_Nub",
@@ -1455,7 +943,6 @@
    "in_kc": "no",
    "ioclass": "com_apple_driver_AppleUSBCardReaderUMC",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple_Internal_SD_Card_Reader_1_00",
@@ -1468,7 +955,6 @@
    "in_kc": "no",
    "ioclass": "com_apple_driver_AppleUSBCardReaderDriverNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple_Internal_SD_Card_Reader_2_00_Driver_Nub",
@@ -1481,7 +967,6 @@
    "in_kc": "no",
    "ioclass": "com_apple_driver_AppleUSBCardReaderInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple_Internal_SD_Card_Reader_2_00_Interface_Nub",
@@ -1494,7 +979,6 @@
    "in_kc": "no",
    "ioclass": "com_apple_driver_AppleUSBCardReaderUMC",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple_Internal_SD_Card_Reader_2_00",
@@ -1507,7 +991,6 @@
    "in_kc": "no",
    "ioclass": "com_apple_driver_AppleUSBCardReaderDriverNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple_Internal_SD_Card_Reader_3_00_Driver_Nub",
@@ -1520,7 +1003,6 @@
    "in_kc": "no",
    "ioclass": "com_apple_driver_AppleUSBCardReaderInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple_Internal_SD_Card_Reader_3_00_Interface_Nub ",
@@ -1533,7 +1015,6 @@
    "in_kc": "no",
    "ioclass": "com_apple_driver_AppleUSBCardReaderUMC",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple_Internal_SD_Card_Reader_3_00",
@@ -1546,7 +1027,6 @@
    "in_kc": "no",
    "ioclass": "com_apple_driver_AppleUSBCardReaderDriverNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple_Internal_SD_Card_Reader_4_00_Driver_Nub",
@@ -1559,7 +1039,6 @@
    "in_kc": "no",
    "ioclass": "com_apple_driver_AppleUSBCardReaderInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple_Internal_SD_Card_Reader_4_00_Interface_Nub",
@@ -1572,7 +1051,6 @@
    "in_kc": "no",
    "ioclass": "com_apple_driver_AppleUSBCardReaderUMC",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple_Internal_SD_Card_Reader_4_00",
@@ -1585,7 +1063,6 @@
    "in_kc": "no",
    "ioclass": "com_apple_driver_AppleUSBCardReaderDriverNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple_Internal_SD_Card_Reader_5_00_Driver_Nub",
@@ -1598,7 +1075,6 @@
    "in_kc": "no",
    "ioclass": "com_apple_driver_AppleUSBCardReaderInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple_Internal_SD_Card_Reader_5_00_Interface_Nub",
@@ -1611,7 +1087,6 @@
    "in_kc": "no",
    "ioclass": "com_apple_driver_AppleUSBCardReaderUMC",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple_Internal_SD_Card_Reader_5_00",
@@ -1625,7 +1100,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBDisplays",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-92xx",
@@ -1638,7 +1112,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBDisplays",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-921B-0001",
@@ -1651,7 +1124,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBDisplays",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-921C-0001",
@@ -1664,7 +1136,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBDisplays",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-921D-0001",
@@ -1677,7 +1148,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBDisplays",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-921E-0001",
@@ -1690,7 +1160,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBDisplays",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-921F-0001",
@@ -1703,7 +1172,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBDisplays",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-9220-0001",
@@ -1716,7 +1184,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBDisplays",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-9221-0001",
@@ -1729,7 +1196,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBDisplays",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-9222-0001",
@@ -1742,7 +1208,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBDisplays",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-9223-0001",
@@ -1755,7 +1220,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBDisplays",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-9227-0002",
@@ -1768,7 +1232,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBHostCompositeDevice",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-9227-composite",
@@ -1781,7 +1244,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBDisplays",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-9230-0001",
@@ -1794,7 +1256,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBDisplays",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-9231-0001",
@@ -1807,7 +1268,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBDisplays",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-9232-0001",
@@ -1820,7 +1280,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBDisplays",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-9233-0001",
@@ -1833,7 +1292,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBDisplays",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-9234-0001",
@@ -1846,7 +1304,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBDisplays",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-9235-0001",
@@ -1859,7 +1316,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBDisplays",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-9236-0002",
@@ -1872,7 +1328,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBDisplays",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "05AC-9237-0001",
@@ -1885,7 +1340,6 @@
    "in_kc": "no",
    "ioclass": "AppleHIDMouse",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "WiredMouse-1",
@@ -1898,23 +1352,10 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "eLicenser Enable Data Toggle Reset",
    "provider": "IOUSBHostInterface"
-  },
-  {
-   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
-   "idProduct": 34058,
-   "idVendor": 1452,
-   "in_kc": "default",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "FaceTime Camera (Built-in) 34058",
-   "provider": "IOUSBDevice"
   },
   {
    "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
@@ -1923,7 +1364,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "iPhoneUsbPowerSinkCapability-1000",
@@ -1936,7 +1376,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "iPhoneUsbPowerSinkCapability-2400",
@@ -1949,7 +1388,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Lightning Digital AV Adapter",
@@ -1962,7 +1400,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Lightning VGA Adapter",
@@ -1975,7 +1412,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "SIXAXIS controller",
@@ -1990,42 +1426,9 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Moshi USB 10/100/1000 LAN",
-   "provider": "IOUSBHostDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
-   "idProductArray": [
-    33795,
-    33796,
-    33798
-   ],
-   "idVendor": 1452,
-   "in_kc": "default",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "MacBookPro11,1 Card Reader",
-   "provider": "IOUSBDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
-   "idProductArray": [
-    34050,
-    34056,
-    34064
-   ],
-   "idVendor": 1452,
-   "in_kc": "default",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "Wave Camera Enable Reset",
    "provider": "IOUSBHostDevice"
   },
   {
@@ -2039,7 +1442,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple 0x9226-7 Device",
@@ -2056,7 +1458,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple 0x9226-7 Interface",
@@ -2071,7 +1472,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AnkerUsbPowerSinkCapability-3000",
@@ -2086,7 +1486,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "BelkinUsbPowerSinkCapability-1500",
@@ -2103,7 +1502,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple LED Display Audio Device",
@@ -2118,7 +1516,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUsbPowerSinkCapability-2100",
@@ -2134,7 +1531,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUsbPowerSinkCapability-800",
@@ -2151,7 +1547,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple Studio Display",
@@ -2168,7 +1563,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "iPod",
@@ -2205,7 +1599,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUsbPowerSinkCapability-1000",
@@ -2222,7 +1615,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUsbPowerSinkCapability-1500",
@@ -2247,21 +1639,6 @@
   {
    "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
    "idProductArray": [
-    5025,
-    5027
-   ],
-   "idVendor": 1452,
-   "in_kc": "default",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "AppleUsbPowerSinkCapability-700",
-   "provider": "IOUSBHostDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
-   "idProductArray": [
     523,
     524,
     525
@@ -2270,7 +1647,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple Acrylic Keyboard",
@@ -2285,7 +1661,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "LogitechUsbPowerSinkCapability-2400",
@@ -2332,7 +1707,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple WS Device",
@@ -2379,7 +1753,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple WS Interface",
@@ -2389,25 +1762,6 @@
    "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
    "idProductArray": [
     613,
-    615,
-    617,
-    620,
-    803,
-    804
-   ],
-   "idVendor": 1452,
-   "in_kc": "default",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "AppleUsbPowerSinkCapability-1300",
-   "provider": "IOUSBHostDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
-   "idProductArray": [
-    613,
     617,
     803,
     804
@@ -2419,34 +1773,6 @@
     "26C5056a"
    ],
    "personality": "AppleUsbPowerSinkCapability-1300",
-   "provider": "IOUSBHostDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
-   "idProductArray": [
-    615,
-    4610,
-    4613,
-    4618,
-    4704,
-    4706,
-    4707,
-    4709,
-    4710,
-    4711,
-    4866,
-    4867,
-    5011,
-    5028,
-    5029
-   ],
-   "idVendor": 1452,
-   "in_kc": "default",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "AppleUsbPowerSinkCapability-500",
    "provider": "IOUSBHostDevice"
   },
   {
@@ -2499,7 +1825,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUsbPowerSinkCapability-3000",
@@ -2514,7 +1839,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Linksys USB3GIGV1",
@@ -2555,50 +1879,12 @@
    "provider": "IOUSBHostDevice"
   },
   {
-   "bundle": "com.apple.driver.AppleUSBHostMergeProperties",
-   "idProductArray": [
-    666,
-    667,
-    668,
-    671,
-    800,
-    801,
-    802,
-    4116,
-    4117,
-    4762,
-    4767,
-    4770,
-    4771,
-    4772,
-    4773,
-    4774,
-    4777,
-    4779,
-    5008,
-    5013,
-    5014,
-    5016,
-    5017,
-    5124
-   ],
-   "idVendor": 1452,
-   "in_kc": "default",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "AppleUsbPowerSinkCapability-2400",
-   "provider": "IOUSBHostDevice"
-  },
-  {
    "bundle": "com.apple.driver.AppleUSBLightningAdapter",
    "idProduct": 5904,
    "idVendor": 1452,
    "in_kc": "no",
    "ioclass": "AppleUSBLightningAdapterBOS",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "A2868-EmbeddedUSB",
@@ -2611,7 +1897,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBLightningAdapterBOS",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "A2868-USB",
@@ -2624,7 +1909,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBLightningAdapterBOS",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "A2869-USB",
@@ -2637,7 +1921,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_5421_1378",
@@ -2650,7 +1933,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_5421_1400",
@@ -2663,7 +1945,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_5421_1408",
@@ -2676,7 +1957,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_5421_1411",
@@ -2689,7 +1969,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_5421_1412",
@@ -2702,7 +1981,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_8644_1743",
@@ -2715,7 +1993,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_7172_18",
@@ -2728,7 +2005,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_1356_3313",
@@ -2741,7 +2017,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_1356_3461",
@@ -2754,7 +2029,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_1211_381",
@@ -2767,7 +2041,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_12510_4096",
@@ -2780,7 +2053,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_1439_4301",
@@ -2793,7 +2065,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_1439_4320",
@@ -2806,7 +2077,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_1439_4326",
@@ -2819,7 +2089,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_4703_43338",
@@ -2832,7 +2101,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_4703_43370",
@@ -2845,7 +2113,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_5421_43386",
@@ -2858,7 +2125,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_1439_4347",
@@ -2871,7 +2137,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_1439_4366",
@@ -2884,7 +2149,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_1008_45376",
@@ -2897,7 +2161,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_1921_53198",
@@ -2910,7 +2173,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_10264_6",
@@ -2923,7 +2185,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_1041_727",
@@ -2936,7 +2197,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_1041_742",
@@ -2949,7 +2209,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_1041_745",
@@ -2962,7 +2221,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_1041_798",
@@ -2975,7 +2233,6 @@
    "in_kc": "default",
    "ioclass": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "JMicron_5118_9584",
@@ -2988,7 +2245,6 @@
    "in_kc": "no",
    "ioclass": "com_apple_driver_AppleUSBODD",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBODD",
@@ -3001,7 +2257,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBTDMMassStorageClass",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBTDMMassStorage_Lifeboat",
@@ -3014,7 +2269,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBTDMMassStorageClass",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBTDMMassStorage_Mk1",
@@ -3027,7 +2281,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriverNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "IOUSBMassStorageDriverNub_TDM_Personality",
@@ -3040,30 +2293,9 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "IOUSBMassStorageInterfaceNub_TDM_Personality",
-   "provider": "IOUSBHostInterface"
-  },
-  {
-   "bundle": "com.apple.driver.AppleUSBTopCaseDriver",
-   "idProductArray": [
-    615,
-    620,
-    626,
-    627,
-    628,
-    656,
-    657
-   ],
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBTopCaseHIDDriver",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "USBHIDDriver",
    "provider": "IOUSBHostInterface"
   },
   {
@@ -3076,7 +2308,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBTopCaseHIDDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "USBHIDDriver Magic Keyboard - DM",
@@ -3095,24 +2326,6 @@
     "26C5056a"
    ],
    "personality": "USBHIDDriver",
-   "provider": "IOUSBHostInterface"
-  },
-  {
-   "bundle": "com.apple.driver.AppleUSBTopCaseDriver",
-   "idProductArray": [
-    626,
-    627,
-    628,
-    656,
-    657
-   ],
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBTopCaseHIDDriver",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "USBHIDDriver - DM",
    "provider": "IOUSBHostInterface"
   },
   {
@@ -3150,7 +2363,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIOMega_1435_Multiple",
@@ -3163,7 +2375,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleApricornUSBProducts",
@@ -3176,7 +2387,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSymwave_7329_Multiple",
@@ -3189,7 +2399,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageCBIDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleVSTFloppyDrive",
@@ -3202,7 +2411,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleDrobo",
@@ -3215,7 +2423,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleImationUSBSuperDiskDriver",
@@ -3228,7 +2435,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIomegaZip100",
@@ -3241,7 +2447,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleDazzleUSB20MediaReader2",
@@ -3254,7 +2459,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleExcelBioFlash",
@@ -3267,7 +2471,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleTomTomGo910_1",
@@ -3280,7 +2483,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "ApplePanasonicP2CardReader_1242_10241",
@@ -3293,7 +2495,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleLacieBigDisk",
@@ -3306,7 +2507,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIomegaMiniHD",
@@ -3319,7 +2519,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleCanon_VIXIA_HG20_1193_12743",
@@ -3332,7 +2531,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleCanon_IVIS_HF11_1193_12749",
@@ -3345,7 +2543,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSeagate_98D868_560",
@@ -3358,7 +2555,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleLacie8In1MediaReader",
@@ -3371,7 +2567,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleLacieBigDisk_1317",
@@ -3384,7 +2579,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUnitcom_5421_1337",
@@ -3397,7 +2591,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleGenericInitioIHDD_5117_1344",
@@ -3410,7 +2603,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleBuffalo_USB_HS_1041_149",
@@ -3423,7 +2615,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleRiData_1539",
@@ -3436,7 +2627,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSanDiskImageMate_6_in_1_Reader_1569",
@@ -3449,7 +2639,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageCBIDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSonyDSCDriver-Driver",
@@ -3462,7 +2651,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSonyDSCDriver",
@@ -3475,7 +2663,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleMSystemDiskOnKey",
@@ -3488,7 +2675,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleChieftec_USB4500_17664",
@@ -3501,7 +2687,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleMelcoDUB-P20G",
@@ -3514,7 +2699,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSmartDriveHD3_U2",
@@ -3527,7 +2711,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "VIA_8457_1813",
@@ -3540,7 +2723,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "VIA_8457_1814",
@@ -3553,7 +2735,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriverNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleWesternDigital_MyPassport_4184_1912",
@@ -3566,7 +2747,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriverNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleWesternDigital_MyPassport_4184_1914 - 2",
@@ -3579,7 +2759,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleDrobo_6585_19728",
@@ -3592,7 +2771,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSanDiskImageMate",
@@ -3605,7 +2783,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleAmazonKindle_6473_2",
@@ -3618,7 +2795,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "ApplePlasmonUDO2_2",
@@ -3631,7 +2807,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Google_Nexus_S_6353_20001",
@@ -3644,7 +2819,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleDataTale_CR-FD21_6485_2054",
@@ -3657,7 +2831,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSamsungYP_Z5_20545",
@@ -3670,7 +2843,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleDataTale_CR-FD21_6485_2055",
@@ -3683,7 +2855,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleDataTale_CR-FD21_6485_2056",
@@ -3696,7 +2867,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSanDiskCruiser20816",
@@ -3709,7 +2879,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSanDiskCruiser20817",
@@ -3722,7 +2891,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSanDiskCruiser21510",
@@ -3735,7 +2903,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSanDiskCruiser21512",
@@ -3748,7 +2915,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSanDiskCruiser21514",
@@ -3761,7 +2927,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSony_1356_2173",
@@ -3774,7 +2939,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleAliM5637_1026_22055",
@@ -3787,7 +2951,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleAliM5637_1026_22071",
@@ -3800,7 +2963,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "ApplePalmLifeDrive_221",
@@ -3813,7 +2975,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleMelcoUSB2-SCSI-Bridge",
@@ -3826,7 +2987,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "ApplePanasonicUSBSDCameraDriver",
@@ -3839,7 +2999,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleCBM_516_24613",
@@ -3852,7 +3011,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleCBM_516_24614",
@@ -3865,7 +3023,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleAddLogix_25092",
@@ -3878,7 +3035,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleMemorex52MAX",
@@ -3891,7 +3047,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleAlcor21In1Reader_1423_25442",
@@ -3904,7 +3059,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleDigitalConcepts_CR_70R",
@@ -3917,7 +3071,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSIIG_1423_25444",
@@ -3930,7 +3083,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleGenericCFCardReader_25446",
@@ -3943,7 +3095,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleMotorola_Razr2_v8_8888_25638",
@@ -3956,7 +3107,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSonySpressaCRX100EX",
@@ -3969,7 +3119,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple_Procaster_PVR_6300C",
@@ -3982,7 +3131,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleMacAllyPHR_100AC",
@@ -3995,7 +3143,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSanyoICRecorderS290RM_267",
@@ -4008,7 +3155,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSanDiskCruiser28929",
@@ -4021,7 +3167,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIODataPortableHDD_1211_314",
@@ -4034,7 +3179,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "ApplePioneer_Inno_GEX_INNO1_315",
@@ -4047,7 +3191,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "VIA_1356_3182",
@@ -4060,7 +3203,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "SwiMP3_32768",
@@ -4073,7 +3215,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleBlackBerry_4042_32772_inf1",
@@ -4086,7 +3227,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleBlackBerry_4042_32772_inf2",
@@ -4099,7 +3239,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleBlackBerry_4042_32774_inf0",
@@ -4112,7 +3251,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleBlackBerry_4042_32775_inf1",
@@ -4125,7 +3263,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleBlackBerry_4042_32775_inf2",
@@ -4138,7 +3275,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleTascam2488_1604_32779",
@@ -4151,7 +3287,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleTascamDV_RA1000_1604_32780",
@@ -4164,7 +3299,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleTascamDP01_1604_32781",
@@ -4177,7 +3311,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleTascamDV_RA1000HD_1604_32789",
@@ -4190,7 +3323,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleTascam2488mkII_1604_32790",
@@ -4203,7 +3335,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleGTECH_18801_32791",
@@ -4216,7 +3347,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleTascamDP02_1604_32792",
@@ -4229,7 +3359,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleGTECH_18801_32793",
@@ -4242,7 +3371,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleTascam2488NEO_1604_32795",
@@ -4255,7 +3383,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleGTECH_18801_32800",
@@ -4268,7 +3395,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleGTECH_18801_32816",
@@ -4281,7 +3407,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleGTECH_18801_32820",
@@ -4294,7 +3419,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleGenericFlashDrive_1452_33794",
@@ -4307,7 +3431,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSanDisk_12_In_1_Reader_35136",
@@ -4320,7 +3443,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleBrother_MFC5840CN_1273_366",
@@ -4333,7 +3455,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSonyNetworkWalkmanMS7",
@@ -4346,7 +3467,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "StarReader_CS8819A2_110",
@@ -4359,7 +3479,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleBlackBerry_4042_4_inf1",
@@ -4372,7 +3491,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleBlackBerry_4042_4_inf2",
@@ -4385,7 +3503,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleAmazonKindle_6473_4",
@@ -4398,7 +3515,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSierraWireless_4505_4095",
@@ -4411,7 +3527,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleStorixAxis",
@@ -4424,7 +3539,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleCasioExlimEx_S500_4099",
@@ -4437,7 +3551,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleGB_PicoR_4089_4099",
@@ -4450,7 +3563,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleOWCExpress_7825_41129",
@@ -4463,7 +3575,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleHitachi_18801_4114",
@@ -4476,7 +3587,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleHitachiTouroDeskPro_18801_4115",
@@ -4489,7 +3599,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple_Duka_2",
@@ -4502,7 +3611,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageUASDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleOWCExpress_7825_41637",
@@ -4515,7 +3623,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleLaCieRugged_1439_4171",
@@ -4528,7 +3635,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageUASDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleLacie2Big_4191",
@@ -4541,7 +3647,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleBuffalo_USB_HS_1041_42",
@@ -4554,7 +3659,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleGP2XCaanoo_1317_42149",
@@ -4567,7 +3671,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageUASDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Orico_4703_42343",
@@ -4580,7 +3683,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageCBIDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleLacieCBIHDD",
@@ -4593,7 +3695,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "VIA_4703_42538",
@@ -4606,7 +3707,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "VIA_4703_42826",
@@ -4619,7 +3719,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleMelcoUSB2-IDE-Bridge",
@@ -4632,7 +3731,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleWesternDigital_MyBook_4184_4355",
@@ -4645,7 +3743,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIRiverIFP799",
@@ -4658,7 +3755,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleNECClick40",
@@ -4671,7 +3767,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageUFIDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSonyFloppy_MPF82E_ZL_1356_44",
@@ -4684,7 +3779,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSonyMSACUS1Reader",
@@ -4697,7 +3791,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleLexarRW018",
@@ -4710,7 +3803,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "VIA_16700_45154",
@@ -4723,7 +3815,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleLexarRW018RevD",
@@ -4736,7 +3827,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSonyPC110",
@@ -4749,7 +3839,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleDazzleUSB20MediaReader",
@@ -4762,7 +3851,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleGeneric_Device_1452_32774",
@@ -4775,7 +3863,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleBrother_MFC480CN_1273_475",
@@ -4788,7 +3875,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIPodShuffle_1452_4865",
@@ -4801,7 +3887,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleHumanwareVictorReaderStream_7281_49153",
@@ -4814,7 +3899,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleAgateQUSBHardDrive",
@@ -4827,7 +3911,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSonyMSGCUS10Reader",
@@ -4840,7 +3923,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIomegaUSBZip750",
@@ -4853,7 +3935,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleADSTechnologies_55349",
@@ -4866,7 +3947,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleVerbatimPortableUSB30Drive",
@@ -4879,7 +3959,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleGenericFlashDrive_2385_5635",
@@ -4892,7 +3971,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleVosonic_VP3320",
@@ -4905,7 +3983,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Kingston_2385_5775",
@@ -4918,7 +3995,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleBelkin_F5U249",
@@ -4931,7 +4007,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleCanon_MP600_1193_5912",
@@ -4944,7 +4019,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleCanon_MP600_1193_5913",
@@ -4957,7 +4031,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleCanon_MP600_1193_5914",
@@ -4970,7 +4043,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleCanon_MP970_1193_5926",
@@ -4983,7 +4055,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleBlackBerry_4042_6_inf0",
@@ -4996,7 +4067,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIomegaMDHD500_UE",
@@ -5009,7 +4079,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageCBIDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleNECFloppyDrive",
@@ -5022,7 +4091,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleMagellanMaestro4250_65535",
@@ -5035,7 +4103,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleApacerFlashDrive",
@@ -5048,7 +4115,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "ApplePQIU510_66",
@@ -5061,7 +4127,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSonyGPS_CS1KA_7424",
@@ -5074,7 +4139,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleGenericFlashDrive_5118_6656",
@@ -5087,7 +4151,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleCorsair_Voyager_6940_6659",
@@ -5100,7 +4163,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "ApplePanasonicSDCardReader",
@@ -5113,7 +4175,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Panasonic_SDXC_Reader_1242_6914",
@@ -5126,7 +4187,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleBlackBerry_4042_7_inf1",
@@ -5139,7 +4199,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleBlackBerry_4042_7_inf2",
@@ -5152,7 +4211,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSonyNetworkWalkmanMS9",
@@ -5165,7 +4223,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleOlympusMOS3390",
@@ -5178,7 +4235,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleTDK_USB_DVD_R_768_1",
@@ -5191,7 +4247,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleTDK_USB_DVD_R_768_2",
@@ -5204,7 +4259,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleGenericFlashDrive_5118_7680",
@@ -5217,7 +4271,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageInterfaceNub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "ApplePanasonicUSBSuperDiskDriver",
@@ -5230,7 +4283,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleSamsungIts80GB_769",
@@ -5243,7 +4295,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIODATAUS2-CFRW",
@@ -5256,7 +4307,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIODATAUS2-SMRW",
@@ -5269,7 +4319,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIODATAUS2-MSRW",
@@ -5282,7 +4331,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleHama_CompactFlash_8197",
@@ -5295,7 +4343,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleGarminNuvi350NA",
@@ -5308,7 +4355,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIomegaHDD_885",
@@ -5321,7 +4367,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleIomegaHDD_886",
@@ -5334,7 +4379,6 @@
    "in_kc": "no",
    "ioclass": "IOUSBMassStorageDriver",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "StarTech_InfoSafe_9016",
@@ -5350,7 +4394,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostDeviceSupport",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple USB-C Digital AV Multiport Adapter",
@@ -5376,21 +4419,6 @@
   {
    "bundle": "com.apple.driver.usb.AppleUSBHostPlatformProperties",
    "idProductArray": [
-    32777,
-    32778
-   ],
-   "idVendor": 1452,
-   "in_kc": "default",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "Mac Internal Hub Properties",
-   "provider": "IOUSBHostDevice"
-  },
-  {
-   "bundle": "com.apple.driver.usb.AppleUSBHostPlatformProperties",
-   "idProductArray": [
     32779,
     32780,
     32783,
@@ -5401,21 +4429,6 @@
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
     "26C5056a"
-   ],
-   "personality": "Mac Internal Hub Properties 2",
-   "provider": "IOUSBHostDevice"
-  },
-  {
-   "bundle": "com.apple.driver.usb.AppleUSBHostPlatformProperties",
-   "idProductArray": [
-    32779,
-    32780
-   ],
-   "idVendor": 1452,
-   "in_kc": "default",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
    ],
    "personality": "Mac Internal Hub Properties 2",
    "provider": "IOUSBHostDevice"
@@ -5446,7 +4459,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBHostiOSDevice",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBHostiOSDevice",
@@ -5459,7 +4471,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Kinesis Keyboard Hub",
@@ -5472,7 +4483,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Bretford Cart 7-port",
@@ -5485,7 +4495,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBHub37143",
@@ -5498,7 +4507,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBHub37144",
@@ -5511,7 +4519,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBHub37158",
@@ -5524,7 +4531,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBHub37159",
@@ -5537,7 +4543,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "ThunderboltDisplay2011-InternalHub",
@@ -5550,7 +4555,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBHub37174",
@@ -5563,7 +4567,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Personality1",
@@ -5576,7 +4579,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple DVI to display port hub",
@@ -5589,7 +4591,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSB20CameraKitHub",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSB20CameraKitHub",
@@ -5602,7 +4603,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleHub5678v1",
@@ -5615,7 +4615,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "USBHub8193-61699",
@@ -5632,7 +4631,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "VIA Labs VL820",
@@ -5650,7 +4648,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "LG USBC External Hub",
@@ -5666,7 +4663,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple Aluminium Keyboard Properties",
@@ -5682,7 +4678,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "AppleUSBCameraKitHub",
@@ -5698,7 +4693,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple USB-C Digital AV Multiport Adapter Properties V1",
@@ -5714,7 +4708,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple USB-C VGA Multiport Adapter Properties",
@@ -5730,7 +4723,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple USB-C Digital AV Multiport Adapter Properties V2 4.3.2",
@@ -5746,7 +4738,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple USB-C Digital AV Multiport Adapter Properties V2 4.3.3",
@@ -5768,7 +4759,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple Display Properties",
@@ -5783,7 +4773,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Lenovo VL820",
@@ -5796,7 +4785,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBOpticalMouse",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple 800 DPI Mouse",
@@ -5809,66 +4797,10 @@
    "in_kc": "no",
    "ioclass": "AppleUSBOpticalMouse",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple 2000FPS Mouse",
    "provider": "IOUSBHostInterface"
-  },
-  {
-   "bundle": "com.apple.driver.usb.AppleUSBVHCIBCE",
-   "idProduct": 34306,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBVHCIBringupDriver",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "AppleUSBVHCIBringupDriver",
-   "provider": "IOUSBHostInterface"
-  },
-  {
-   "bundle": "com.apple.driver.usb.AppleUSBiBridge",
-   "idProductArray": [
-    0,
-    256,
-    512,
-    768,
-    1024,
-    1280,
-    1536,
-    1792,
-    2048
-   ],
-   "idProductMask": 65280,
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iBridge Internal HID IOUSBHostDevice ",
-   "provider": "IOUSBHostDevice"
-  },
-  {
-   "bundle": "com.apple.driver.usb.AppleUSBiBridge",
-   "idProductArray": [
-    33026,
-    33027,
-    33331,
-    33378,
-    33379,
-    33538,
-    34068
-   ],
-   "idVendor": 1452,
-   "in_kc": "no",
-   "ioclass": "AppleUSBHostMergeProperties",
-   "kdk": [
-    "25G342"
-   ],
-   "personality": "iBridge IOUSBDevice",
-   "provider": "IOUSBDevice"
   },
   {
    "bundle": "com.apple.driver.usb.IOUSBHostHIDDeviceSafeBoot",
@@ -5877,7 +4809,6 @@
    "in_kc": "default",
    "ioclass": "IOUSBHostHIDDevice",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "SaitekP2500",
@@ -5890,7 +4821,6 @@
    "in_kc": "net-optin",
    "ioclass": "AppleUSBCDCCompositeDevice",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Medtronics HeartWare VAD Controller",
@@ -5903,7 +4833,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Multi-Tech MT5634MU Device",
@@ -5913,10 +4842,9 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 110,
    "idVendor": 1041,
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleUSBEthernetControllerAX88178",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Buffalo LUA-U2-GT",
@@ -5926,10 +4854,9 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 110,
    "idVendor": 1041,
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleUSBHostCompositeDevice",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Buffalo LUA-U2-GT Device",
@@ -5939,10 +4866,9 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 20565,
    "idVendor": 1293,
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleUSBEthernetControllerAX88178",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Belkin F5D5055",
@@ -5952,10 +4878,9 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 20565,
    "idVendor": 1293,
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleUSBHostCompositeDevice",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Belkin F5D5055 Device",
@@ -5965,10 +4890,9 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 2352,
    "idVendor": 1211,
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleUSBEthernetControllerAX88178",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "IO-DATA ETG-US2",
@@ -5978,10 +4902,9 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 2352,
    "idVendor": 1211,
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleUSBHostCompositeDevice",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "IO-DATA ETG-US2 Device",
@@ -5991,10 +4914,9 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 24,
    "idVendor": 5041,
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleUSBEthernetControllerAX88772A",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Linksys USB200M",
@@ -6004,10 +4926,9 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 24,
    "idVendor": 5041,
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleUSBHostCompositeDevice",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Linksys USB200M Device",
@@ -6017,10 +4938,9 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 30496,
    "idVendor": 2965,
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleUSBEthernetControllerAX88772A",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Asix AX88772",
@@ -6030,10 +4950,9 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 30496,
    "idVendor": 2965,
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleUSBHostCompositeDevice",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Asix AX88772 Device",
@@ -6043,10 +4962,9 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 30506,
    "idVendor": 2965,
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleUSBEthernetControllerAX88772A",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Asix AX88772a",
@@ -6056,10 +4974,9 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 30506,
    "idVendor": 2965,
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleUSBHostCompositeDevice",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Asix AX88772a Device",
@@ -6069,10 +4986,9 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 5122,
    "idVendor": 1452,
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleUSBEthernetControllerAX88772A",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple AX88772a",
@@ -6082,10 +4998,9 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 5122,
    "idVendor": 1452,
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleUSBHostCompositeDevice",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Apple AX88772a Device",
@@ -6095,10 +5010,9 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 57,
    "idVendor": 5943,
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleUSBEthernetControllerAX88178",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Linksys USB1000",
@@ -6108,10 +5022,9 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 57,
    "idVendor": 5943,
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleUSBHostCompositeDevice",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Linksys USB1000 Device",
@@ -6121,10 +5034,9 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 6016,
    "idVendor": 2965,
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleUSBEthernetControllerAX88178",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Asix AX88178",
@@ -6134,10 +5046,9 @@
    "bundle": "com.apple.driver.usb.ethernet.asix",
    "idProduct": 6016,
    "idVendor": 2965,
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleUSBHostCompositeDevice",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Asix AX88178 Device",
@@ -6150,7 +5061,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Toshiba",
@@ -6163,7 +5073,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Xiaomi",
@@ -6176,7 +5085,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Clevo",
@@ -6189,7 +5097,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Nvidia",
@@ -6202,7 +5109,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Club3D",
@@ -6215,7 +5121,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "IOI",
@@ -6228,7 +5133,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Telaum",
@@ -6241,7 +5145,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Samsung",
@@ -6254,7 +5157,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Acer",
@@ -6267,7 +5169,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Dell",
@@ -6280,7 +5181,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Twinhead",
@@ -6293,7 +5193,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Luxshare",
@@ -6306,7 +5205,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Linksys",
@@ -6322,7 +5220,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "dynabook",
@@ -6338,7 +5235,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Belkin",
@@ -6374,7 +5270,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Lenovo",
@@ -6392,7 +5287,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "TP-Link",
@@ -6409,7 +5303,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Elecom",
@@ -6427,7 +5320,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "D-Link",
@@ -6448,7 +5340,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Realtek",
@@ -6464,7 +5355,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "LG",
@@ -6481,7 +5371,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Gopod",
@@ -6497,7 +5386,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "TRENDnet",
@@ -6513,7 +5401,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Asus",
@@ -6529,7 +5416,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "PioneerDJ",
@@ -6546,7 +5432,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBRealtek8153Patcher",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Satechi",
@@ -6595,7 +5480,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBHostMergeProperties",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "personality": "Bluetooth Entitlement",
@@ -6604,9 +5488,8 @@
  ],
  "meta": {
   "kdks": [
-   "25G342",
    "26C5056a"
   ],
-  "note": "ids, names and bundle ids only. in_kc: default = in anathema's default kernel collection, net-optin = only with M27_NET=1, no = not included. A match does not mean it works."
+  "note": "ids, names and bundle ids only. Apple kexts come from the macOS 27.3 26C5056a KDK only; entries with kdk anathema are our own kexts. in_kc: default = in anathema's default kernel collection, net-optin = only with M27_NET=1, no = not included. A match does not mean it works."
  }
 }

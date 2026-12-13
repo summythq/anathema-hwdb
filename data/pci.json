@@ -6,7 +6,6 @@
    "in_kc": "no",
    "ioclass": "com_apple_driver_16X50PCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -24,7 +23,6 @@
    "in_kc": "no",
    "ioclass": "com_apple_driver_16X50PCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -39,7 +37,6 @@
    "in_kc": "default",
    "ioclass": "ASMediaAppleAHCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -56,7 +53,6 @@
    "in_kc": "default",
    "ioclass": "AppleSATAExpress",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -71,7 +67,6 @@
    "in_kc": "default",
    "ioclass": "AppleAHCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -88,7 +83,6 @@
    "in_kc": "default",
    "ioclass": "AppleAHCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -105,7 +99,6 @@
    "in_kc": "default",
    "ioclass": "AppleAHCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -122,7 +115,6 @@
    "in_kc": "default",
    "ioclass": "AppleAHCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -140,7 +132,6 @@
    "in_kc": "default",
    "ioclass": "AppleIntelPchSeriesAHCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -157,7 +148,6 @@
    "in_kc": "default",
    "ioclass": "AppleIntelPchSeriesAHCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -174,7 +164,6 @@
    "in_kc": "default",
    "ioclass": "AppleIntelPchSeriesAHCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -193,7 +182,6 @@
    "in_kc": "default",
    "ioclass": "AppleIntelPchSeriesAHCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -211,7 +199,6 @@
    "in_kc": "default",
    "ioclass": "AppleIntelPchSeriesAHCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -229,7 +216,6 @@
    "in_kc": "default",
    "ioclass": "AppleIntelPchSeriesAHCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -248,7 +234,6 @@
    "in_kc": "default",
    "ioclass": "AppleIntelPchSeriesAHCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -266,7 +251,6 @@
    "in_kc": "default",
    "ioclass": "AppleIntelPchSeriesAHCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -283,7 +267,6 @@
    "in_kc": "no",
    "ioclass": "AppleAfterburner",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -298,7 +281,6 @@
    "in_kc": "no",
    "ioclass": "AppleBCMWLANBusInterfacePCIe",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -324,25 +306,6 @@
    "provider": "IOPCIDevice"
   },
   {
-   "bundle": "com.apple.driver.AppleBCMWLANBusInterfacePCIeMac",
-   "ids": [
-    "14e4:4425",
-    "14e4:4433",
-    "14e4:4434",
-    "14e4:4464"
-   ],
-   "in_kc": "no",
-   "ioclass": "AppleBCMWLANBusInterfacePCIe",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIPrimaryMatch": "0x446414e4 0x442514e4 0x443314e4 0x443414e4"
-   },
-   "personality": "80211PCI",
-   "provider": "IOPCIDevice"
-  },
-  {
    "bundle": "com.apple.driver.AppleCentauriManager",
    "ids": [
     "106b:1900"
@@ -350,7 +313,6 @@
    "in_kc": "no",
    "ioclass": "AppleCentauriManager",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -372,7 +334,6 @@
    "in_kc": "no",
    "ioclass": "AppleConvergedPCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -394,10 +355,9 @@
     "1d6a:92b1",
     "1d6a:d107"
    ],
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleEthernetAquantiaAqtion107",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -415,10 +375,9 @@
     "1d6a:93c0",
     "1d6a:94c0"
    ],
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleEthernetAquantiaAqtion113",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -433,7 +392,6 @@
    "in_kc": "no",
    "ioclass": "AppleEthernetMLX5",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -446,10 +404,9 @@
   {
    "bundle": "com.apple.driver.AppleEthernetRL",
    "ids": [],
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "AppleEthernetRL",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -460,225 +417,11 @@
    "provider": "IOPCIDevice"
   },
   {
-   "bundle": "com.apple.driver.AppleGFXHDA",
-   "ids": [
-    "1002:aae0",
-    "1002:aaf0",
-    "1002:aaf8",
-    "1002:ab20",
-    "1002:ab28",
-    "1002:ab38",
-    "1002:abf8"
-   ],
-   "in_kc": "no",
-   "ioclass": "AppleGFXHDAEGController",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0xAAF81002 0xAAF01002 0xABF81002 0xAB201002 0xAAE01002 0xAB381002 0xAB281002"
-   },
-   "personality": "AMD",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleGFXHDA",
-   "ids": [
-    "8086:9dc8",
-    "8086:a348"
-   ],
-   "in_kc": "no",
-   "ioclass": "AppleGFXHDA8086_9DC8Controller",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x9DC88086 0xA3488086"
-   },
-   "personality": "Intel",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleGFXHDA",
-   "ids": [
-    "8086:38c8"
-   ],
-   "in_kc": "no",
-   "ioclass": "AppleGFXHDA8086_38C8Controller",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x38C88086"
-   },
-   "personality": "Intel38C8",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleGFXHDA",
-   "ids": [
-    "8086:34c8",
-    "8086:9d71"
-   ],
-   "in_kc": "no",
-   "ioclass": "AppleGFXHDA8086_9D71Controller",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x9D718086 0x34C88086"
-   },
-   "personality": "Intel9D71",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleIntelCFLGraphicsFramebuffer",
-   "ids": [
-    "8086:3e91",
-    "8086:3e92",
-    "8086:3e98",
-    "8086:3e9b",
-    "8086:3ea5",
-    "8086:3ea6",
-    "8086:9bc4",
-    "8086:9bc5",
-    "8086:9bc8"
-   ],
-   "in_kc": "no",
-   "ioclass": "AppleIntelFramebufferController",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIClassMatch": "0x03000000&0xff000000",
-    "IOPCIPrimaryMatch": "0x3E9B8086 0x3EA58086 0x3EA68086 0x3E928086 0x3E918086 0x3E988086 0x9BC88086 0x9BC58086 0x9BC48086"
-   },
-   "personality": "AppleIntelFramebufferController",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleIntelICLGraphics",
-   "ids": [
-    "8086:8a50",
-    "8086:8a51",
-    "8086:8a52",
-    "8086:8a53",
-    "8086:8a5a",
-    "8086:8a5b",
-    "8086:8a5c",
-    "8086:8a5d",
-    "8086:8a70",
-    "8086:8a71",
-    "8086:ff02",
-    "8086:ff05"
-   ],
-   "in_kc": "no",
-   "ioclass": "IntelAccelerator",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIClassMatch": "0x03000000&0xff000000",
-    "IOPCIPrimaryMatch": "0xff028086 0xff058086 0x8A508086 0x8A518086 0x8A5c8086 0x8A5d8086 0x8A528086 0x8A538086 0x8A5a8086 0x8A5b8086 0x8A708086 0x8A718086"
-   },
-   "personality": "Gen7",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleIntelICLLPGraphicsFramebuffer",
-   "ids": [
-    "8086:8a51",
-    "8086:8a52",
-    "8086:8a53",
-    "8086:8a5a",
-    "8086:8a5b",
-    "8086:8a5c",
-    "8086:8a5d",
-    "8086:8a70",
-    "8086:8a71",
-    "8086:ff05"
-   ],
-   "in_kc": "no",
-   "ioclass": "AppleIntelFramebufferController",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIClassMatch": "0x03000000&0xff000000",
-    "IOPCIPrimaryMatch": "0xff058086 0x8A708086 0x8A718086 0x8A518086 0x8A5C8086 0x8A5D8086 0x8A528086 0x8A538086 0x8A5A8086 0x8A5B8086"
-   },
-   "personality": "AppleIntelFramebufferController",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleIntelKBLGraphics",
-   "ids": [
-    "8086:3e91",
-    "8086:3e92",
-    "8086:3e98",
-    "8086:3e9b",
-    "8086:3ea5",
-    "8086:3ea6",
-    "8086:5912",
-    "8086:5916",
-    "8086:591b",
-    "8086:591c",
-    "8086:591e",
-    "8086:5923",
-    "8086:5926",
-    "8086:5927",
-    "8086:87c0",
-    "8086:9b41",
-    "8086:9bc4",
-    "8086:9bc5",
-    "8086:9bc8",
-    "8086:9bca",
-    "8086:9bcc"
-   ],
-   "in_kc": "no",
-   "ioclass": "IntelAccelerator",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIClassMatch": "0x03000000&0xff000000",
-    "IOPCIPrimaryMatch": "0x59128086 0x59168086 0x591B8086 0x591C8086 0x591E8086 0x59268086 0x59278086 0x59238086 0x87C08086 0x3E9B8086 0x3EA58086 0x3EA68086 0x3E918086 0x3E928086 0x3E988086 0x9B418086 0x9BCA8086 0x9BCC8086 0x9BC88086 0x9BC58086 0x9BC48086"
-   },
-   "personality": "Gen7",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleIntelKBLGraphicsFramebuffer",
-   "ids": [
-    "8086:5912",
-    "8086:5916",
-    "8086:591b",
-    "8086:591c",
-    "8086:591e",
-    "8086:5923",
-    "8086:5926",
-    "8086:5927",
-    "8086:87c0"
-   ],
-   "in_kc": "no",
-   "ioclass": "AppleIntelFramebufferController",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIClassMatch": "0x03000000&0xff000000",
-    "IOPCIPrimaryMatch": "0x59128086 0x59168086 0x591B8086 0x591C8086 0x591E8086 0x59268086 0x59278086 0x59238086 0x87C08086"
-   },
-   "personality": "AppleIntelFramebufferController",
-   "provider": "IOPCIDevice"
-  },
-  {
    "bundle": "com.apple.driver.AppleIntelLpssDmac",
    "ids": [],
    "in_kc": "no",
    "ioclass": "AppleIntelLpssDmac",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -694,7 +437,6 @@
    "in_kc": "no",
    "ioclass": "AppleIntelLpssGspi",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -709,7 +451,6 @@
    "in_kc": "no",
    "ioclass": "AppleIntelLpssI2C",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -729,151 +470,12 @@
    "in_kc": "no",
    "ioclass": "AppleIntelLpssUARTv0",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
     "IOPCIMatch": "0x9c638086 0x9c648086 0x9ce38086 0x9ce48086"
    },
    "personality": "LPSS 16X50 Serial Port",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleIntelPCHPMC",
-   "ids": [
-    "8086:9d21",
-    "8086:a121",
-    "8086:a1a1",
-    "8086:a2a1"
-   ],
-   "in_kc": "no",
-   "ioclass": "AppleIntelPCHPMC",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIPrimaryMatch": "0xa1218086 0x9d218086 0xa2a18086 0xa1a18086"
-   },
-   "personality": "AppleIntelPCHPMC",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleLPC",
-   "ids": [
-    "10de:0aac",
-    "10de:0aae",
-    "10de:0aaf",
-    "10de:0d80",
-    "10de:0d81",
-    "10de:0d82",
-    "10de:0d83",
-    "8086:1e44",
-    "8086:2670",
-    "8086:27b9",
-    "8086:27bd",
-    "8086:2811",
-    "8086:2815",
-    "8086:2916",
-    "8086:3a18",
-    "8086:3b00",
-    "8086:3b01",
-    "8086:3b02",
-    "8086:3b09",
-    "8086:8119"
-   ],
-   "in_kc": "no",
-   "ioclass": "AppleLPC",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIPrimaryMatch": "0x28118086 0x28158086 0x27b98086 0x27bd8086 0x26708086 0x81198086 0x29168086 0x3a188086 0x3b008086 0x3b018086 0x3b028086 0x3b098086 0x1e448086 0x0aac10de 0x0aae10de 0x0aaf10de 0x0d8010de 0x0d8110de 0x0d8210de 0x0d8310de"
-   },
-   "personality": "AppleLPC",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleLPC",
-   "ids": [
-    "8086:9c43"
-   ],
-   "in_kc": "no",
-   "ioclass": "AppleLPC",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIPrimaryMatch": "0x9c438086"
-   },
-   "personality": "AppleLPC_No_LCTL",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleLPC",
-   "ids": [
-    "8086:1c41",
-    "8086:1c42",
-    "8086:1c43",
-    "8086:1c44",
-    "8086:1c46",
-    "8086:1c47",
-    "8086:1c49",
-    "8086:1c4a",
-    "8086:1c4b",
-    "8086:1c4c",
-    "8086:1c4d",
-    "8086:1c4e",
-    "8086:1c4f",
-    "8086:1c50",
-    "8086:1c52",
-    "8086:1c54",
-    "8086:1c56",
-    "8086:1c5c",
-    "8086:1d41",
-    "8086:1e42",
-    "8086:1e43",
-    "8086:1e55",
-    "8086:1e56",
-    "8086:1e57",
-    "8086:1e58",
-    "8086:1e59",
-    "8086:1e5d",
-    "8086:8c44",
-    "8086:8c4b",
-    "8086:8cc3",
-    "8086:9c43"
-   ],
-   "in_kc": "no",
-   "ioclass": "AppleLPC",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIPrimaryMatch": "0x9c438086 0x8c448086 0x8cc38086 0x8c4b8086 0x1c428086 0x1c448086 0x1c4e8086 0x1c4c8086 0x1c508086 0x1c4a8086 0x1c468086 0x1c5c8086 0x1c528086 0x1c548086 0x1c568086 0x1c438086 0x1c4f8086 0x1c478086 0x1c4b8086 0x1c498086 0x1c418086 0x1c4d8086 0x1d418086 0x1e428086 0x1e558086 0x1e588086 0x1e578086 0x1e598086 0x1e5d8086 0x1e438086 0x1e568086"
-   },
-   "personality": "AppleLPC_SB",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleLPC",
-   "ids": [
-    "8086:9cc1",
-    "8086:9cc2",
-    "8086:9cc3",
-    "8086:9cc5",
-    "8086:9cc6",
-    "8086:9cc7",
-    "8086:9cc9"
-   ],
-   "in_kc": "no",
-   "ioclass": "AppleLPC",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIPrimaryMatch": "0x9cc18086 0x9cc28086 0x9cc38086 0x9cc58086 0x9cc68086 0x9cc78086 0x9cc98086"
-   },
-   "personality": "AppleLPC_WCP",
    "provider": "IOPCIDevice"
   },
   {
@@ -886,7 +488,6 @@
    "in_kc": "no",
    "ioclass": "AppleLSIFusionFC",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -905,7 +506,6 @@
    "in_kc": "no",
    "ioclass": "AppleLSIFusionSAS",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -922,7 +522,6 @@
    "in_kc": "no",
    "ioclass": "AppleLSIFusionSCSI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -939,27 +538,12 @@
    "in_kc": "no",
    "ioclass": "AppleVirtIOPCITransport",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
     "IOPCIPrimaryMatch": "0x1a0b106b"
    },
    "personality": "AppleM2ScalerParavirtDriver Transport",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleMCP89RootPortPM",
-   "ids": [],
-   "in_kc": "no",
-   "ioclass": "AppleMCP89RootPortPM",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIPrimaryMatch": "0x0D9810de&0xFFFCFFFF"
-   },
-   "personality": "AppleMCP89RootPortPM",
    "provider": "IOPCIDevice"
   },
   {
@@ -971,7 +555,6 @@
    "in_kc": "no",
    "ioclass": "AppleOLYHAL",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -989,7 +572,6 @@
    "in_kc": "no",
    "ioclass": "ApplePM40100Bridge",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1008,7 +590,6 @@
    "in_kc": "no",
    "ioclass": "ApplePM40100MgmtEP",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1016,39 +597,6 @@
     "IOPCIMatch": "0x400011f8 0x408411f8"
    },
    "personality": "ApplePM40100MgmtEP",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleParavirtGPU",
-   "ids": [
-    "106b:eeee"
-   ],
-   "in_kc": "no",
-   "ioclass": "AppleParavirtGPUControl",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0xEEEE106B"
-   },
-   "personality": "AppleParavirtGPUControl",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.AppleSDXC",
-   "ids": [
-    "14e4:16bc",
-    "17a0:9755"
-   ],
-   "in_kc": "no",
-   "ioclass": "AppleSDXC",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIPrimaryMatch": "0x975517a0 0x16bc14e4"
-   },
-   "personality": "AppleSDXC",
    "provider": "IOPCIDevice"
   },
   {
@@ -1073,7 +621,6 @@
    "in_kc": "no",
    "ioclass": "AppleSMBusPCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1095,7 +642,6 @@
    "in_kc": "no",
    "ioclass": "AppleSMCPDRC",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1110,7 +656,6 @@
    "in_kc": "no",
    "ioclass": "AppleThunderboltHAL",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1126,7 +671,6 @@
    "in_kc": "no",
    "ioclass": "AppleThunderboltHALType4",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1142,7 +686,6 @@
    "in_kc": "no",
    "ioclass": "AppleUIOPCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1159,7 +702,6 @@
    "in_kc": "no",
    "ioclass": "AppleVirtIOPCITransport",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1174,7 +716,6 @@
    "in_kc": "net-optin",
    "ioclass": "AppleVirtIOPCITransport",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1191,7 +732,6 @@
    "in_kc": "net-optin",
    "ioclass": "AppleVirtIOPCITransport",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1208,7 +748,6 @@
    "in_kc": "no",
    "ioclass": "AppleBochVGAFB",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1223,7 +762,6 @@
    "in_kc": "no",
    "ioclass": "AppleCirrusGD5446FB",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1241,7 +779,6 @@
    "in_kc": "no",
    "ioclass": "AppleVirtIOPCITransport",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1258,7 +795,6 @@
    "in_kc": "no",
    "ioclass": "AppleVirtIOPCITransport",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1275,7 +811,6 @@
    "in_kc": "no",
    "ioclass": "AppleVirtIOPCITransport",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1301,23 +836,6 @@
    "provider": "IOPCIDevice"
   },
   {
-   "bundle": "com.apple.driver.AppleVmxnet3Ethernet",
-   "ids": [
-    "15ad:07b0"
-   ],
-   "in_kc": "net-optin",
-   "ioclass": "AppleVMXNETController",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIClassMatch": "0x02000000&0xffff0000",
-    "IOPCIPrimaryMatch": "0x07b015ad&0xffffffff"
-   },
-   "personality": "PCI Matching",
-   "provider": "IOPCIDevice"
-  },
-  {
    "bundle": "com.apple.driver.AvpFairPlayDriver",
    "ids": [
     "106b:1a08"
@@ -1325,7 +843,6 @@
    "in_kc": "no",
    "ioclass": "AppleVirtIOPCITransport",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1343,7 +860,6 @@
    "in_kc": "no",
    "ioclass": "NVSMU",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1374,7 +890,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBEHCIPCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1391,7 +906,6 @@
    "in_kc": "no",
    "ioclass": "AppleUSBEHCIPI7C9X440SL",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1409,7 +923,6 @@
    "in_kc": "default",
    "ioclass": "AppleAMDUSBXHCIPCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1426,7 +939,6 @@
    "in_kc": "default",
    "ioclass": "AppleASMedia1042USBXHCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1441,7 +953,6 @@
    "in_kc": "default",
    "ioclass": "AppleASMediaUSBXHCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1449,41 +960,6 @@
     "IOPCIPrimaryMatch": "0x00001b21&0x0000ffff"
    },
    "personality": "AppleASMediaUSBXHCI",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.usb.AppleUSBXHCIPCI",
-   "ids": [
-    "8086:06ed",
-    "8086:9ded",
-    "8086:a36d"
-   ],
-   "in_kc": "default",
-   "ioclass": "AppleIntelCNLUSBXHCI",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIPrimaryMatch": "0x9ded8086 0xa36d8086 0x06ed8086"
-   },
-   "personality": "AppleIntelCNLUSBXHCI",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.usb.AppleUSBXHCIPCI",
-   "ids": [
-    "8086:38ed",
-    "8086:8a13"
-   ],
-   "in_kc": "default",
-   "ioclass": "AppleIntelICLUSBXHCI",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIPrimaryMatch": "0x38ed8086 0x8a138086"
-   },
-   "personality": "AppleIntelICLUSBXHCI",
    "provider": "IOPCIDevice"
   },
   {
@@ -1497,7 +973,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBXHCIAR",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1514,7 +989,6 @@
    "in_kc": "default",
    "ioclass": "AppleUSBXHCIFL1100",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1525,115 +999,16 @@
   },
   {
    "bundle": "com.apple.driver.usb.AppleUSBXHCIPCI",
-   "ids": [
-    "8086:9c31"
-   ],
-   "in_kc": "default",
-   "ioclass": "AppleUSBXHCILPT",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIPrimaryMatch": "0x9c318086"
-   },
-   "personality": "AppleUSBXHCILPT",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.usb.AppleUSBXHCIPCI",
-   "ids": [
-    "8086:8c31"
-   ],
-   "in_kc": "default",
-   "ioclass": "AppleUSBXHCILPTH",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIPrimaryMatch": "0x8c318086"
-   },
-   "personality": "AppleUSBXHCILPTH",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.usb.AppleUSBXHCIPCI",
-   "ids": [
-    "8086:8cb1"
-   ],
-   "in_kc": "default",
-   "ioclass": "AppleUSBXHCILPTHB",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIPrimaryMatch": "0x8cb18086"
-   },
-   "personality": "AppleUSBXHCILPTHB",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.usb.AppleUSBXHCIPCI",
    "ids": [],
    "in_kc": "default",
    "ioclass": "AppleUSBXHCIPCI",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
     "IOPCIClassMatch": "0x0c033000"
    },
    "personality": "AppleUSBXHCIPCI",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.usb.AppleUSBXHCIPCI",
-   "ids": [
-    "8086:1e31"
-   ],
-   "in_kc": "default",
-   "ioclass": "AppleUSBXHCIPPT",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIPrimaryMatch": "0x1e318086"
-   },
-   "personality": "AppleUSBXHCIPPT",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.usb.AppleUSBXHCIPCI",
-   "ids": [
-    "8086:a12f",
-    "8086:a1af",
-    "8086:a2af"
-   ],
-   "in_kc": "default",
-   "ioclass": "AppleUSBXHCISPT",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIPrimaryMatch": "0xa12f8086 0xa2af8086 0xa1af8086"
-   },
-   "personality": "AppleUSBXHCISPT",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.usb.AppleUSBXHCIPCI",
-   "ids": [
-    "8086:9d2f"
-   ],
-   "in_kc": "default",
-   "ioclass": "AppleUSBXHCISPTLP",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIPrimaryMatch": "0x9d2f8086"
-   },
-   "personality": "AppleUSBXHCISPTLP",
    "provider": "IOPCIDevice"
   },
   {
@@ -1647,29 +1022,12 @@
    "in_kc": "default",
    "ioclass": "AppleUSBXHCITR",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
     "IOPCIPrimaryMatch": "0x15e98086 0x15ec8086 0x15f08086 0x0b278086"
    },
    "personality": "AppleUSBXHCITR",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.driver.usb.AppleUSBXHCIPCI",
-   "ids": [
-    "8086:9cb1"
-   ],
-   "in_kc": "default",
-   "ioclass": "AppleUSBXHCIWPT",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIPrimaryMatch": "0x9cb18086"
-   },
-   "personality": "AppleUSBXHCIWPT",
    "provider": "IOPCIDevice"
   },
   {
@@ -1681,10 +1039,9 @@
     "14e4:16b0",
     "14e4:16b4"
    ],
-   "in_kc": "net-optin",
+   "in_kc": "no",
    "ioclass": "BCM5701Enet",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1701,7 +1058,6 @@
    "in_kc": "no",
    "ioclass": "AppleVirtIOPCITransport",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1718,7 +1074,6 @@
    "in_kc": "no",
    "ioclass": "AppleVirtIOPCITransport",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1735,7 +1090,6 @@
    "in_kc": "no",
    "ioclass": "AppleVirtIOPCITransport",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1752,7 +1106,6 @@
    "in_kc": "no",
    "ioclass": "IOBufferCopyController",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1767,7 +1120,6 @@
    "in_kc": "default",
    "ioclass": "IONDRVFramebuffer",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1784,7 +1136,6 @@
    "in_kc": "default",
    "ioclass": "AppleEmbeddedNVMeController",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1802,7 +1153,6 @@
    "in_kc": "default",
    "ioclass": "AppleS3ELabController",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1821,7 +1171,6 @@
    "in_kc": "default",
    "ioclass": "IONVMeController",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1836,7 +1185,6 @@
    "in_kc": "default",
    "ioclass": "IONVMeController",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1853,7 +1201,6 @@
    "in_kc": "default",
    "ioclass": "IOPCI2PCIBridge",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1868,7 +1215,6 @@
    "in_kc": "default",
    "ioclass": "IOPCI2PCIBridge",
    "kdk": [
-    "25G342",
     "26C5056a"
    ],
    "match": {
@@ -1878,665 +1224,278 @@
    "provider": "IOPCIDevice"
   },
   {
-   "bundle": "com.apple.kext.AMD10000Controller",
+   "bundle": "net.summyt.anathema.accel",
    "ids": [
-    "1002:66a0",
-    "1002:66a1",
-    "1002:66a2",
-    "1002:66a3",
-    "1002:66a7",
-    "1002:66af",
-    "1002:6860",
-    "1002:6861",
-    "1002:6862",
-    "1002:6863",
-    "1002:6864",
-    "1002:6867",
-    "1002:6868",
-    "1002:6869",
-    "1002:686a",
-    "1002:686b",
-    "1002:686c",
-    "1002:686d",
-    "1002:686e",
-    "1002:687f",
-    "1002:69a0",
-    "1002:69a1",
-    "1002:69a2",
-    "1002:69a3",
-    "1002:69af"
+    "1234:1111"
    ],
-   "in_kc": "no",
-   "ioclass": "AMD10000ControllerWrangler",
+   "in_kc": "default",
+   "ioclass": "AnathemaAGDC",
    "kdk": [
-    "25G342"
+    "anathema"
    ],
    "match": {
-    "IOPCIMatch": "0x68601002 0x68611002 0x68621002 0x68631002 0x68641002 0x68671002 0x68681002 0x68691002 0x686A1002 0x686B1002  0x686C1002 0x686D1002 0x686E1002 0x687F1002 0x69A01002 0x69A11002 0x69A21002 0x69A31002 0x69AF1002  0x66A01002 0x66A11002 0x66A21002 0x66A31002 0x66A71002 0x66AF1002"
+    "IOPCIMatch": "0x11111234&0xffffffff"
    },
-   "personality": "AtiGpuWrangler",
+   "own": true,
+   "personality": "AnathemaAGDC",
    "provider": "IOPCIDevice"
   },
   {
-   "bundle": "com.apple.kext.AMD10000Controller",
+   "bundle": "net.summyt.anathema.accel",
    "ids": [
-    "1002:66a0",
-    "1002:66a1",
-    "1002:66a2",
-    "1002:66a3",
-    "1002:66a7",
-    "1002:66af",
-    "1002:6860",
-    "1002:6861",
-    "1002:6862",
-    "1002:6863",
-    "1002:6864",
-    "1002:6867",
-    "1002:6868",
-    "1002:6869",
-    "1002:686a",
-    "1002:686b",
-    "1002:686c",
-    "1002:686d",
-    "1002:686e",
-    "1002:687f",
-    "1002:69a0",
-    "1002:69a1",
-    "1002:69a2",
-    "1002:69a3",
-    "1002:69af"
+    "1234:1111"
    ],
-   "in_kc": "no",
-   "ioclass": "AMD10000Controller",
+   "in_kc": "default",
+   "ioclass": "AnathemaGA",
    "kdk": [
-    "25G342"
+    "anathema"
    ],
    "match": {
-    "IOPCIMatch": "0x68601002 0x68611002 0x68621002 0x68631002 0x68641002 0x68671002 0x68681002 0x68691002 0x686A1002 0x686B1002  0x686C1002 0x686D1002 0x686E1002 0x687F1002 0x69A01002 0x69A11002 0x69A21002 0x69A31002 0x69AF1002  0x66A01002 0x66A11002 0x66A21002 0x66A31002 0x66A71002 0x66AF1002"
+    "IOPCIMatch": "0x11111234&0xffffffff"
    },
-   "personality": "Controller",
+   "own": true,
+   "personality": "AnathemaAccel",
    "provider": "IOPCIDevice"
   },
   {
-   "bundle": "com.apple.kext.AMD9500Controller",
-   "ids": [
-    "1002:67c0",
-    "1002:67c1",
-    "1002:67c2",
-    "1002:67c4",
-    "1002:67c7",
-    "1002:67c8",
-    "1002:67c9",
-    "1002:67ca",
-    "1002:67cc",
-    "1002:67cf",
-    "1002:67d0",
-    "1002:67df",
-    "1002:67e0",
-    "1002:67e1",
-    "1002:67e3",
-    "1002:67e7",
-    "1002:67e8",
-    "1002:67e9",
-    "1002:67eb",
-    "1002:67ef",
-    "1002:67ff"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMD9500ControllerWrangler",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x67E01002 0x67E31002 0x67E81002 0x67EB1002 0x67EF1002 0x67FF1002 0x67E11002 0x67E71002 0x67E91002 0x67C01002 0x67C11002 0x67C21002 0x67C41002 0x67C71002 0x67DF1002 0x67D01002 0x67C81002 0x67C91002 0x67CA1002 0x67CC1002 0x67CF1002"
-   },
-   "personality": "AtiGpuWrangler",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMD9500Controller",
-   "ids": [
-    "1002:67c0",
-    "1002:67c1",
-    "1002:67c2",
-    "1002:67c4",
-    "1002:67c7",
-    "1002:67c8",
-    "1002:67c9",
-    "1002:67ca",
-    "1002:67cc",
-    "1002:67cf",
-    "1002:67d0",
-    "1002:67df",
-    "1002:67e0",
-    "1002:67e1",
-    "1002:67e3",
-    "1002:67e7",
-    "1002:67e8",
-    "1002:67e9",
-    "1002:67eb",
-    "1002:67ef",
-    "1002:67ff"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMD9500Controller",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x67E01002 0x67E31002 0x67E81002 0x67EB1002 0x67EF1002 0x67FF1002 0x67E11002 0x67E71002 0x67E91002 0x67C01002 0x67C11002 0x67C21002 0x67C41002 0x67C71002 0x67DF1002 0x67D01002 0x67C81002 0x67C91002 0x67CA1002 0x67CC1002 0x67CF1002"
-   },
-   "personality": "Controller",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDRadeonX4000",
-   "ids": [
-    "1002:67e0",
-    "1002:67e1",
-    "1002:67e3",
-    "1002:67e7",
-    "1002:67e8",
-    "1002:67e9",
-    "1002:67eb",
-    "1002:67ef",
-    "1002:67ff"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMDRadeonX4000_AMDBaffinGraphicsAccelerator",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x67E01002 0x67E31002 0x67E81002 0x67EB1002 0x67EF1002 0x67FF1002 0x67E11002 0x67E71002 0x67E91002"
-   },
-   "personality": "AMDBaffinGraphicsAccelerator",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDRadeonX4000",
-   "ids": [
-    "1002:67c0",
-    "1002:67c1",
-    "1002:67c2",
-    "1002:67c4",
-    "1002:67c7",
-    "1002:67c8",
-    "1002:67c9",
-    "1002:67ca",
-    "1002:67cc",
-    "1002:67cf",
-    "1002:67d0",
-    "1002:67df"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMDRadeonX4000_AMDEllesmereGraphicsAccelerator",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x67C01002 0x67C11002 0x67C21002 0x67C41002 0x67C71002 0x67DF1002 0x67D01002 0x67C81002 0x67C91002 0x67CA1002 0x67CC1002 0x67CF1002"
-   },
-   "personality": "AMDEllesmereGraphicsAccelerator",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDRadeonX4000HWServices",
-   "ids": [
-    "1002:67c0",
-    "1002:67c1",
-    "1002:67c2",
-    "1002:67c4",
-    "1002:67c7",
-    "1002:67c8",
-    "1002:67c9",
-    "1002:67ca",
-    "1002:67cc",
-    "1002:67cf",
-    "1002:67d0",
-    "1002:67df",
-    "1002:67e0",
-    "1002:67e1",
-    "1002:67e3",
-    "1002:67e7",
-    "1002:67e8",
-    "1002:67e9",
-    "1002:67eb",
-    "1002:67ef",
-    "1002:67ff"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMDRadeonX4000_AMDRadeonHWServicesPolaris",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x67C01002 0x67C11002 0x67C21002 0x67C41002 0x67C71002 0x67DF1002 0x67D01002 0x67C81002 0x67C91002 0x67CA1002 0x67CC1002 0x67CF1002 0x67E01002 0x67E31002 0x67E81002 0x67EB1002 0x67EF1002 0x67FF1002 0x67E11002 0x67E71002 0x67E91002"
-   },
-   "personality": "AMD Radeon X4000 Polaris Services",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDRadeonX5000",
-   "ids": [
-    "1002:6860",
-    "1002:6861",
-    "1002:6862",
-    "1002:6863",
-    "1002:6864",
-    "1002:6867",
-    "1002:6868",
-    "1002:6869",
-    "1002:686a",
-    "1002:686b",
-    "1002:686c",
-    "1002:686d",
-    "1002:686e",
-    "1002:686f",
-    "1002:687f"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMDRadeonX5000_AMDVega10GraphicsAccelerator",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x68601002 0x68611002 0x68621002 0x68631002 0x68641002 0x68671002 0x68681002 0x68691002 0x686A1002 0x686B1002 0x686C1002 0x686D1002 0x686E1002 0x686F1002 0x687F1002"
-   },
-   "personality": "AMDVega10GraphicsAccelerator",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDRadeonX5000",
-   "ids": [
-    "1002:69a0",
-    "1002:69a1",
-    "1002:69a2",
-    "1002:69a3",
-    "1002:69af"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMDRadeonX5000_AMDVega12GraphicsAccelerator",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x69A01002 0x69A11002 0x69A21002 0x69A31002 0x69AF1002"
-   },
-   "personality": "AMDVega12GraphicsAccelerator",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDRadeonX5000",
-   "ids": [
-    "1002:66a0",
-    "1002:66a1",
-    "1002:66a2",
-    "1002:66a3",
-    "1002:66a7",
-    "1002:66af"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMDRadeonX5000_AMDVega20GraphicsAccelerator",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x66A01002 0x66A11002 0x66A21002 0x66A31002 0x66A71002 0x66AF1002"
-   },
-   "personality": "AMDVega20GraphicsAccelerator",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDRadeonX5000HWServices",
-   "ids": [
-    "1002:66a0",
-    "1002:66a1",
-    "1002:66a2",
-    "1002:66a3",
-    "1002:66a7",
-    "1002:66af",
-    "1002:6860",
-    "1002:6861",
-    "1002:6862",
-    "1002:6863",
-    "1002:6864",
-    "1002:6867",
-    "1002:6868",
-    "1002:6869",
-    "1002:686a",
-    "1002:686b",
-    "1002:686c",
-    "1002:686d",
-    "1002:686e",
-    "1002:686f",
-    "1002:687f",
-    "1002:69a0",
-    "1002:69a1",
-    "1002:69a2",
-    "1002:69a3",
-    "1002:69af"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMDRadeonX5000_AMDRadeonHWServicesVega",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x68601002 0x68611002 0x68621002 0x68631002 0x68641002 0x68671002 0x68681002 0x68691002 0x686A1002 0x686B1002  0x686C1002 0x686D1002 0x686E1002 0x686F1002 0x687F1002 0x69A01002 0x69A11002 0x69A21002 0x69A31002 0x69AF1002 0x66A01002 0x66A11002 0x66A21002 0x66A31002 0x66A71002 0x66AF1002"
-   },
-   "personality": "AMD Radeon X5000 HW Services",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDRadeonX6000",
-   "ids": [
-    "1002:7310",
-    "1002:7312",
-    "1002:7318",
-    "1002:7319",
-    "1002:731a",
-    "1002:731b",
-    "1002:731f"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMDRadeonX6000_AMDNavi10GraphicsAccelerator",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x73101002 0x73121002 0x73181002 0x73191002 0x731A1002 0x731B1002 0x731F1002"
-   },
-   "personality": "AMDNavi10GraphicsAccelerator",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDRadeonX6000",
-   "ids": [
-    "1002:7360"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMDRadeonX6000_AMDNavi12GraphicsAccelerator",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x73601002"
-   },
-   "personality": "AMDNavi12GraphicsAccelerator",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDRadeonX6000",
-   "ids": [
-    "1002:7340",
-    "1002:7341",
-    "1002:7343",
-    "1002:7347",
-    "1002:734f"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMDRadeonX6000_AMDNavi14GraphicsAccelerator",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x73401002 0x73411002 0x73431002 0x73471002 0x734F1002"
-   },
-   "personality": "AMDNavi14GraphicsAccelerator",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDRadeonX6000",
-   "ids": [
-    "1002:73a2",
-    "1002:73a3",
-    "1002:73ab",
-    "1002:73bf"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMDRadeonX6000_AMDNavi21GraphicsAccelerator",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x73A21002 0x73AB1002 0x73BF1002 0x73A31002"
-   },
-   "personality": "AMDNavi21GraphicsAccelerator",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDRadeonX6000",
-   "ids": [
-    "1002:73e0",
-    "1002:73e3",
-    "1002:73ff"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMDRadeonX6000_AMDNavi23GraphicsAccelerator",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x73E31002 0x73FF1002 0x73E01002"
-   },
-   "personality": "AMDNavi23GraphicsAccelerator",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDRadeonX6000Framebuffer",
-   "ids": [
-    "1002:7310",
-    "1002:7312",
-    "1002:7318",
-    "1002:7319",
-    "1002:731a",
-    "1002:731b",
-    "1002:731f",
-    "1002:7340",
-    "1002:7341",
-    "1002:7343",
-    "1002:7347",
-    "1002:734f",
-    "1002:7360",
-    "1002:7362",
-    "1002:73a0",
-    "1002:73a2",
-    "1002:73a3",
-    "1002:73ab",
-    "1002:73ae",
-    "1002:73af",
-    "1002:73bf",
-    "1002:73e0",
-    "1002:73e3",
-    "1002:73ff"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMDRadeonX6000_AmdGpuWrangler",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x73101002 0x73121002 0x73181002 0x73191002 0x731A1002 0x731B1002 0x731F1002 0x73BF1002 0x73601002 0x73621002 0x73401002 0x73411002 0x73431002 0x73471002 0x734F1002 0x73A01002 0x73A21002 0x73A31002 0x73AB1002 0x73AE1002 0x73AF1002 0x73BF1002 0x73E01002 0x73E31002 0x73FF1002"
-   },
-   "personality": "AMDGPUWrangler",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDRadeonX6000Framebuffer",
-   "ids": [
-    "1002:7310",
-    "1002:7312",
-    "1002:7318",
-    "1002:7319",
-    "1002:731a",
-    "1002:731b",
-    "1002:731f",
-    "1002:73bf"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMDRadeonX6000_AmdRadeonControllerNavi10",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x73101002 0x73121002 0x73181002 0x73191002 0x731A1002 0x731B1002 0x731F1002 0x73BF1002"
-   },
-   "personality": "AMDRadeonNavi10Controller",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDRadeonX6000Framebuffer",
-   "ids": [
-    "1002:7360",
-    "1002:7362"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMDRadeonX6000_AmdRadeonControllerNavi12",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x73601002 0x73621002"
-   },
-   "personality": "AMDRadeonNavi12Controller",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDRadeonX6000Framebuffer",
-   "ids": [
-    "1002:7340",
-    "1002:7341",
-    "1002:7343",
-    "1002:7347",
-    "1002:734f"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMDRadeonX6000_AmdRadeonControllerNavi14",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x73401002 0x73411002 0x73431002 0x73471002 0x734F1002"
-   },
-   "personality": "AMDRadeonNavi14Controller",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDRadeonX6000Framebuffer",
-   "ids": [
-    "1002:73a0",
-    "1002:73a2",
-    "1002:73a3",
-    "1002:73ab",
-    "1002:73ae",
-    "1002:73af",
-    "1002:73bf"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMDRadeonX6000_AmdRadeonControllerNavi21",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x73A01002 0x73A21002 0x73A31002 0x73AB1002 0x73AE1002 0x73AF1002 0x73BF1002"
-   },
-   "personality": "AMDRadeonNavi21Controller",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDRadeonX6000Framebuffer",
-   "ids": [
-    "1002:73e0",
-    "1002:73e3",
-    "1002:73ff"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMDRadeonX6000_AmdRadeonControllerNavi23",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x73E01002 0x73E31002 0x73FF1002"
-   },
-   "personality": "AMDRadeonNavi23Controller",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDRadeonX6000HWServices",
-   "ids": [
-    "1002:7310",
-    "1002:7312",
-    "1002:7318",
-    "1002:7319",
-    "1002:731a",
-    "1002:731b",
-    "1002:731f",
-    "1002:7340",
-    "1002:7341",
-    "1002:7343",
-    "1002:7347",
-    "1002:734f",
-    "1002:7360",
-    "1002:73a2",
-    "1002:73a3",
-    "1002:73ab",
-    "1002:73bf",
-    "1002:73e0",
-    "1002:73e3",
-    "1002:73ff"
-   ],
-   "in_kc": "no",
-   "ioclass": "AMDRadeonX6000_AMDRadeonHWServicesNavi",
-   "kdk": [
-    "25G342"
-   ],
-   "match": {
-    "IOPCIMatch": "0x73101002 0x73121002 0x73181002 0x73191002 0x731A1002 0x731B1002 0x731F1002 0x73401002 0x73411002 0x73431002 0x73471002 0x734F1002 0x73601002 0x73A21002 0x73AB1002 0x73BF1002 0x73A31002 0x73E31002 0x73FF1002 0x73E01002"
-   },
-   "personality": "AMD Radeon X6000 HW Services",
-   "provider": "IOPCIDevice"
-  },
-  {
-   "bundle": "com.apple.kext.AMDSupport",
+   "bundle": "net.summyt.anathema.fb",
    "ids": [],
-   "in_kc": "no",
-   "ioclass": "AMDSupport",
+   "in_kc": "default",
+   "ioclass": "AnathemaFB",
    "kdk": [
-    "25G342"
+    "anathema"
    ],
    "match": {
-    "IOPCIClassMatch": "0x03000000&0xFF000000",
-    "IOPCIMatch": "0x00001002&0x0000FFFF"
+    "IOPCIClassMatch": "0x03000000&0xff000000"
    },
-   "personality": "ATI Support",
+   "own": true,
+   "personality": "AnathemaFB",
    "provider": "IOPCIDevice"
   },
   {
-   "bundle": "com.promise.driver.stex",
+   "bundle": "net.summyt.anathema.gbe",
    "ids": [
-    "105a:8760",
-    "105a:8870",
-    "105a:8871"
+    "8086:0d4c",
+    "8086:0d4d",
+    "8086:0d4e",
+    "8086:0d4f",
+    "8086:0d53",
+    "8086:0d55",
+    "8086:10d3",
+    "8086:10f6",
+    "8086:153a",
+    "8086:153b",
+    "8086:1559",
+    "8086:155a",
+    "8086:156f",
+    "8086:1570",
+    "8086:15a0",
+    "8086:15a1",
+    "8086:15a2",
+    "8086:15a3",
+    "8086:15b7",
+    "8086:15b8",
+    "8086:15b9",
+    "8086:15bb",
+    "8086:15bc",
+    "8086:15bd",
+    "8086:15be",
+    "8086:15d6",
+    "8086:15d7",
+    "8086:15d8",
+    "8086:15df",
+    "8086:15e0",
+    "8086:15e1",
+    "8086:15e2",
+    "8086:15e3"
    ],
-   "in_kc": "no",
-   "ioclass": "PromiseSTEX",
+   "in_kc": "default",
+   "ioclass": "AnathemaGbE",
    "kdk": [
-    "25G342"
+    "anathema"
    ],
    "match": {
-    "IOPCIPrimaryMatch": "0x8760105a 0x8870105a 0x8871105a"
+    "IOPCIMatch": "0x153a8086 0x153b8086 0x155a8086 0x15598086 0x15a08086 0x15a18086 0x15a28086 0x15a38086 0x156f8086 0x15708086 0x15b78086 0x15b88086 0x15b98086 0x15d68086 0x15d78086 0x15d88086 0x15e38086 0x15bb8086 0x15bc8086 0x15bd8086 0x15be8086 0x15df8086 0x15e08086 0x15e18086 0x15e28086 0x0d4c8086 0x0d4d8086 0x0d4e8086 0x0d4f8086 0x0d538086 0x0d558086 0x10d38086 0x10f68086"
    },
-   "personality": "Banff",
+   "own": true,
+   "personality": "AnathemaGbE",
+   "provider": "IOPCIDevice"
+  },
+  {
+   "bundle": "net.summyt.anathema.hda",
+   "ids": [],
+   "in_kc": "default",
+   "ioclass": "AnathemaHDADevice",
+   "kdk": [
+    "anathema"
+   ],
+   "match": {
+    "IOPCIClassMatch": "0x04030000&0xffff0000"
+   },
+   "own": true,
+   "personality": "AnathemaHDA",
+   "provider": "IOPCIDevice"
+  },
+  {
+   "bundle": "net.summyt.anathema.i2chid",
+   "ids": [
+    "8086:02c5",
+    "8086:02c6",
+    "8086:02e8",
+    "8086:02e9",
+    "8086:02ea",
+    "8086:02eb",
+    "8086:06e8",
+    "8086:06e9",
+    "8086:06ea",
+    "8086:06eb",
+    "8086:31ac",
+    "8086:31ae",
+    "8086:31b0",
+    "8086:31b2",
+    "8086:34c5",
+    "8086:34c6",
+    "8086:34e8",
+    "8086:34e9",
+    "8086:34ea",
+    "8086:34eb",
+    "8086:43ad",
+    "8086:43ae",
+    "8086:43e8",
+    "8086:43e9",
+    "8086:51c5",
+    "8086:51c6",
+    "8086:51e8",
+    "8086:51e9",
+    "8086:51ea",
+    "8086:51eb",
+    "8086:54c5",
+    "8086:54c6",
+    "8086:54e8",
+    "8086:54e9",
+    "8086:54ea",
+    "8086:54eb",
+    "8086:5aac",
+    "8086:5aae",
+    "8086:5ab0",
+    "8086:5ab2",
+    "8086:7a4c",
+    "8086:7a4d",
+    "8086:7a4e",
+    "8086:7a4f",
+    "8086:7acc",
+    "8086:7acd",
+    "8086:7e50",
+    "8086:7e51",
+    "8086:7e78",
+    "8086:7e79",
+    "8086:7e7a",
+    "8086:7e7b",
+    "8086:9d60",
+    "8086:9d61",
+    "8086:9d62",
+    "8086:9d63",
+    "8086:9d64",
+    "8086:9d65",
+    "8086:9dc5",
+    "8086:9dc6",
+    "8086:9de8",
+    "8086:9de9",
+    "8086:9dea",
+    "8086:9deb",
+    "8086:a0c5",
+    "8086:a0c6",
+    "8086:a0e8",
+    "8086:a0e9",
+    "8086:a0ea",
+    "8086:a0eb",
+    "8086:a160",
+    "8086:a161",
+    "8086:a162",
+    "8086:a163",
+    "8086:a2e0",
+    "8086:a2e1",
+    "8086:a2e2",
+    "8086:a2e3",
+    "8086:a368",
+    "8086:a369",
+    "8086:a36a",
+    "8086:a36b"
+   ],
+   "in_kc": "no",
+   "ioclass": "AnathemaI2CHID",
+   "kdk": [
+    "anathema"
+   ],
+   "match": {
+    "IOPCIPrimaryMatch": "0x9d608086 0x9d618086 0x9d628086 0x9d638086 0x9d648086 0x9d658086 0xa1608086 0xa1618086 0xa1628086 0xa1638086 0xa2e08086 0xa2e18086 0xa2e28086 0xa2e38086 0x9dc58086 0x9dc68086 0x9de88086 0x9de98086 0x9dea8086 0x9deb8086 0xa3688086 0xa3698086 0xa36a8086 0xa36b8086 0x02e88086 0x02e98086 0x02ea8086 0x02eb8086 0x02c58086 0x02c68086 0x06e88086 0x06e98086 0x06ea8086 0x06eb8086 0x34c58086 0x34c68086 0x34e88086 0x34e98086 0x34ea8086 0x34eb8086 0xa0c58086 0xa0c68086 0xa0e88086 0xa0e98086 0xa0ea8086 0xa0eb8086 0x43ad8086 0x43ae8086 0x43e88086 0x43e98086 0x51c58086 0x51c68086 0x51e88086 0x51e98086 0x51ea8086 0x51eb8086 0x54c58086 0x54c68086 0x54e88086 0x54e98086 0x54ea8086 0x54eb8086 0x7a4c8086 0x7a4d8086 0x7a4e8086 0x7a4f8086 0x7acc8086 0x7acd8086 0x7e508086 0x7e518086 0x7e788086 0x7e798086 0x7e7a8086 0x7e7b8086 0x31ac8086 0x31ae8086 0x31b08086 0x31b28086 0x5aac8086 0x5aae8086 0x5ab08086 0x5ab28086"
+   },
+   "own": true,
+   "personality": "AnathemaI2CHID Intel",
+   "provider": "IOPCIDevice"
+  },
+  {
+   "bundle": "net.summyt.anathema.usbmap",
+   "ids": [],
+   "in_kc": "default",
+   "ioclass": "AnathemaUSBMap",
+   "kdk": [
+    "anathema"
+   ],
+   "match": {
+    "IOPCIClassMatch": "0x0c033000"
+   },
+   "own": true,
+   "personality": "AnathemaUSBMap",
+   "provider": "IOPCIDevice"
+  },
+  {
+   "bundle": "net.summyt.anathema.wifi",
+   "ids": [
+    "8086:02f0",
+    "8086:06f0",
+    "8086:08b1",
+    "8086:08b2",
+    "8086:095a",
+    "8086:095b",
+    "8086:24f3",
+    "8086:24fd",
+    "8086:2526",
+    "8086:2723",
+    "8086:2725",
+    "8086:30dc",
+    "8086:31dc",
+    "8086:34f0",
+    "8086:3df0",
+    "8086:43f0",
+    "8086:4df0",
+    "8086:51f0",
+    "8086:51f1",
+    "8086:54f0",
+    "8086:7a70",
+    "8086:7af0",
+    "8086:9df0",
+    "8086:a0f0",
+    "8086:a370"
+   ],
+   "in_kc": "no",
+   "ioclass": "AnathemaWiFi",
+   "kdk": [
+    "anathema"
+   ],
+   "match": {
+    "IOPCIMatch": "0x08b18086 0x08b28086 0x095a8086 0x095b8086 0x24f38086 0x24fd8086 0x25268086 0x9df08086 0xa3708086 0x31dc8086 0x30dc8086 0x27238086 0x02f08086 0x06f08086 0x34f08086 0x3df08086 0x43f08086 0x4df08086 0xa0f08086 0x27258086 0x51f08086 0x51f18086 0x54f08086 0x7a708086 0x7af08086"
+   },
+   "own": true,
+   "personality": "AnathemaWiFi",
    "provider": "IOPCIDevice"
   }
  ],
  "meta": {
   "kdks": [
-   "25G342",
    "26C5056a"
   ],
-  "note": "ids, names and bundle ids only. in_kc: default = in anathema's default kernel collection, net-optin = only with M27_NET=1, no = not included. A match does not mean it works."
+  "note": "ids, names and bundle ids only. Apple kexts come from the macOS 27.3 26C5056a KDK only; entries with kdk anathema are our own kexts. in_kc: default = in anathema's default kernel collection, net-optin = only with M27_NET=1, no = not included. A match does not mean it works."
  },
  "vendors": {
   "1002": "AMD/ATI",

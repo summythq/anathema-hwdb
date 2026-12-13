@@ -1,0 +1,16 @@
+[package]
+name = "hwdb"
+version = "0.2.0"
+edition = "2021"
+license = "MIT"
+description = "gen and check for the Anathema hardware database"
+publish = false
+
+[[bin]]
+name = "hwdb"
+path = "src/main.rs"
+
+[dependencies]
+anathema-hwdb = { path = "../anathema-hwdb" }
+serde_json = "1"
+plist = "1"

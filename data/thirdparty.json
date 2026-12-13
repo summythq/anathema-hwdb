@@ -277,7 +277,8 @@
       "license": "GPLv2; firmware under Intel's iwlwifi license",
       "source": "https://github.com/OpenIntelWireless/itlwm",
       "stick": "experimental",
-      "status": "builds and links into a 27.3 collection; untested (QEMU has no Wi-Fi). Joining a network needs WiFiConfig entries or a client app; none ship"
+      "status": "builds and links into a 27.3 collection; untested (QEMU has no Wi-Fi). Joining a network needs WiFiConfig entries or a client app; none ship",
+      "fixed_ids": true
     }
   ]
 }
